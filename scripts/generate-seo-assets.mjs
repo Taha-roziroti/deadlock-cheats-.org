@@ -4,7 +4,13 @@ import sharp from 'sharp';
 
 const root = process.cwd();
 const ogDir = path.join(root, 'public', 'og');
-const heroSource = path.join(root, 'public', 'images', 'placeholder.svg');
+const placeholderSvg = path.join(root, 'public', 'images', 'placeholder.svg');
+const heroWebp = path.join(root, 'public', 'images', 'hero', 'fragpunk-hero.webp');
+const heroSource = fs.existsSync(placeholderSvg)
+  ? placeholderSvg
+  : fs.existsSync(heroWebp)
+    ? heroWebp
+    : null;
 
 const outputs = [
   'default.jpg',
@@ -16,8 +22,10 @@ const outputs = [
   'faq.jpg',
 ];
 
-if (!fs.existsSync(heroSource)) {
-  console.error('generate-seo-assets: missing placeholder at', heroSource);
+if (!heroSource) {
+  console.error(
+    'generate-seo-assets: need public/images/placeholder.svg or public/images/hero/fragpunk-hero.webp',
+  );
   process.exit(1);
 }
 

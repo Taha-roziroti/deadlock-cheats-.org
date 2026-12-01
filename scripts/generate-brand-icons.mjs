@@ -5,12 +5,11 @@ import sharp from 'sharp';
 const root = process.cwd();
 const publicDir = path.join(root, 'public');
 const source = path.join(publicDir, 'brand', 'favicon-source.png');
-const legacySource = path.join(publicDir, 'brand', 'abi-logo-source.webp');
-const iconSource = fs.existsSync(source) ? source : legacySource;
+const iconSource = source;
 
 /** Matches logo plate and site.webmanifest theme_color. */
 const ICON_BG = { r: 0, g: 0, b: 0, alpha: 1 };
-const BRAND_LABEL = 'ARC Raiders';
+const BRAND_LABEL = 'FragPunk';
 
 if (!fs.existsSync(iconSource)) {
   console.error('generate-brand-icons: missing source at', iconSource);

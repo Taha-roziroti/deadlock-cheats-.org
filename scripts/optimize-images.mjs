@@ -6,6 +6,16 @@ const root = process.cwd();
 const widths = [320, 400, 512, 640, 960];
 const dirs = ['public/images/showcase', 'public/images/hero'];
 
+/** Cloudflare Pages sets CF_PAGES=1; skip heavy sharp pass when variants are already committed. */
+const skipOnCi =
+  process.env.CF_PAGES === '1' ||
+  process.env.CLOUDFLARE_PAGES === '1' ||
+  process.env.SKIP_IMAGE_OPTIMIZE === '1';
+
+function variantsExist(dir, base) {
+  return widths.every((w) => fs.existsSync(path.join(dir, `${base}-${w}.webp`)));
+}
+
 async function optimizeDir(relativeDir, { pngOnly = true } = {}) {
   const dir = path.join(root, relativeDir);
   if (!fs.existsSync(dir)) return;
@@ -19,6 +29,10 @@ async function optimizeDir(relativeDir, { pngOnly = true } = {}) {
   for (const file of files) {
     const input = path.join(dir, file);
     const base = file.replace(/\.(png|webp)$/i, '');
+
+    if (skipOnCi && variantsExist(dir, base)) {
+      continue;
+    }
 
     for (const width of widths) {
       const output = path.join(dir, `${base}-${width}.webp`);
@@ -36,4 +50,8 @@ for (const dir of dirs) {
   await optimizeDir(dir, { pngOnly });
 }
 
-console.log('Image optimization complete.');
+if (skipOnCi) {
+  console.log('Image optimization: CI/Pages fast path (existing -{width}.webp kept).');
+} else {
+  console.log('Image optimization complete.');
+}
