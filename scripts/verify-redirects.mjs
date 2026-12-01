@@ -59,6 +59,17 @@ if (!fs.existsSync(redirectsFile)) {
       errors.push(`_redirects missing checkout ${from} → ${to}`);
     }
   }
+
+  const seen = new Map();
+  for (const raw of text.split('\n')) {
+    const line = raw.trim();
+    if (!line || line.startsWith('#')) continue;
+    const from = line.split(/\s+/)[0];
+    seen.set(from, (seen.get(from) ?? 0) + 1);
+  }
+  for (const [from, count] of seen) {
+    if (count > 1) errors.push(`_redirects duplicate rule for ${from} (${count}x)`);
+  }
 }
 
 if (errors.length) {

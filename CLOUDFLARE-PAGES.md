@@ -1,8 +1,8 @@
 # Cloudflare (static Astro)
 
-This repo builds a **static** site to `dist/`. Use **Cloudflare Pages**, not Workers + `wrangler deploy`.
+This repo builds a **static** site to `dist/`. Do **not** let Wrangler run `astro add cloudflare` or a second `npm run build` on deploy.
 
-## Recommended (Git → Pages)
+## Classic Pages (Git integration)
 
 | Setting | Value |
 |--------|--------|
@@ -10,16 +10,32 @@ This repo builds a **static** site to `dist/`. Use **Cloudflare Pages**, not Wor
 | **Build command** | `npm run build` |
 | **Build output directory** | `dist` |
 | **Deploy command** | *(leave empty)* |
-| **Node.js version** | `22.23.4` (from `.nvmrc`) |
+| **Node.js version** | `22.23.4` (`.nvmrc`) |
 
-Pages uploads `dist/` after a successful build. An extra **Deploy command** of `npx wrangler deploy` makes Wrangler treat the project as a Worker, runs `astro add cloudflare`, and fails the pipeline.
+## Workers Builds (build + deploy commands)
 
-## If you must have a deploy command
+Your failure log shows **`Executing user deploy command: npx wrangler deploy`**. That bare command triggers Wrangler’s Astro **auto-setup** (Worker adapter, second build, compatibility-date errors).
 
-Use Pages deploy only:
+**Change the deploy command to:**
+
+```bash
+npm run deploy
+```
+
+This uses committed [`wrangler.toml`](wrangler.toml) (static **assets only** in `dist/`) and **does not** reinstall or reconfigure the project.
+
+| Setting | Value |
+|--------|--------|
+| **Build command** | `npm run build` |
+| **Deploy command** | `npm run deploy` |
+| **Node.js version** | `22.23.4` |
+
+Do **not** use `npx wrangler deploy` alone unless `wrangler.toml` is already in the repo (it is now).
+
+## Optional manual CLI
 
 ```bash
 npm run deploy:pages
 ```
 
-Do **not** use `npx wrangler deploy` for this static site.
+Classic Pages-only upload; use when you deploy from your machine, not Workers Builds.
