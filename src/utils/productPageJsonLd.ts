@@ -1,6 +1,7 @@
 import {
   cloudDmaOffer,
   CLOUD_DMA_CHECKOUT,
+  faceitVersionOffers,
   hwidSpooferOffer,
   HWID_SPOOFER_CHECKOUT,
   MAIN_PRODUCT_CHECKOUT,
@@ -14,8 +15,7 @@ import { productSchema } from './schema';
 import { ABI_PAGE_PREVIEW } from '../data/abiImages';
 
 const ROUTE_PRODUCT_IMAGE: Record<string, string> = {
-  '/arc-raiders-esp/': ABI_PAGE_PREVIEW['/arc-raiders-esp/']!,
-  '/arc-raiders-aimbot/': ABI_PAGE_PREVIEW['/arc-raiders-aimbot/']!,
+  '/cloud-dma/': ABI_PAGE_PREVIEW['/cloud-dma/']!,
 };
 
 export function productJsonLdForRoute(
@@ -27,9 +27,26 @@ export function productJsonLdForRoute(
   const image = ROUTE_PRODUCT_IMAGE[route];
   if (!image) return null;
 
+  if (route === '/fragpunk-competitive/') {
+    return productSchema({
+      name: 'Fragpunk competitive variant (placeholder)',
+      description,
+      url: route,
+      offerUrl: MAIN_PRODUCT_CHECKOUT,
+      sku: 'fragpunk-competitive',
+      image,
+      productId: `${SITE_URL}${route}#product`,
+      offers: faceitVersionOffers.map((o) => ({
+        name: o.name,
+        priceUsd: o.priceUsd,
+        url: o.url,
+      })),
+    });
+  }
+
   if (checkout === 'cloud-dma') {
     return productSchema({
-      name: 'Add-on product (placeholder)',
+      name: 'FragPunk Cloud DMA',
       description,
       url: route,
       offerUrl: CLOUD_DMA_CHECKOUT,

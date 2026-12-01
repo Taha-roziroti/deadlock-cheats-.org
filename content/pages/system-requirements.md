@@ -1,68 +1,104 @@
 ---
-route: "/guides/system-requirements/"
-seoTitle: "ARC Raiders PC Requirements Guide | Win 10/11 64-bit"
-metaDescription: "Windows PC requirements checklist for ARC Raiders modules, with gameplay stills showing HUD load. Confirm CPU, RAM, and GPU before purchase."
-schemaTypes: ["WebPage", "Article"]
-layout: "article"
-articlePublished: "2026-01-01"
-heroImage:
-  src: "/images/showcase/arc-gameplay-outdoor.webp"
-  alt: "Outdoor gameplay HUD used as requirements guide hero"
-ogImage: "/images/showcase/arc-gameplay-outdoor-640.webp"
+title: "FragPunk Cheat Requirements | Windows 10/11"
+description: "Check the listed Windows 10/11, security, memory, graphics, and virtualization requirements before buying the FragPunk product."
+slug: "/system-requirements/"
 ---
 
-# System requirements
+# FragPunk Cheat Requirements for Windows 10 and 11
 
-Use this checklist before you open checkout. Vendor pages list the binding CPU, GPU, and driver minimums; we pair each row with outdoor and menu stills so you know how dense overlays look on a typical mid-range PC.
+Before paying for anything, check the FragPunk cheat requirements against your actual PC setup.
 
-![Outdoor session with HUD elements visible](/images/showcase/arc-gameplay-outdoor.webp)
+The product listing supports Windows 10 and Windows 11, but there are several Windows security settings you'll need to check as well. Cloud DMA has additional requirements, so it's worth keeping those separate rather than mixing everything into one confusing checklist.
 
-## Hardware baseline
+Here's what the supplied listings actually say.
 
-| Area | What to verify before install |
-|------|-------------------------------|
-| OS | 64-bit Windows 10 (22H2+) or Windows 11 — note your build in support tickets |
-| CPU | Modern quad-core or better; vendor docs name exact models |
-| RAM | 16 GB minimum; close heavy browser tabs before launching overlays |
-| GPU | DirectX 11 class GPU that already runs ARC Raiders at your target resolution |
-| Storage | Fast SSD with space for the client plus vendor loader |
+## FragPunk cheat requirements before you buy
 
-If the base game stutters before you install anything, fix that first. ESP layers, skeleton draws, and menu tabs add draw calls on top of normal gameplay.
+The main FragPunk product page names these operating systems:
 
-## Display and input
+- Windows 10.
+- Windows 11.
 
-Run the client in borderless or fullscreen borderless when overlays must stay aligned with the camera. Exclusive fullscreen can break overlay positioning until you restart.
+It also lists the following required settings:
 
-Set Windows scaling to 100% when possible while testing. Mixed DPI (125% on a laptop panel, 100% on an external monitor) can shift HUD anchors until you match the vendor troubleshooting steps.
+| Setting | Listed requirement |
+|---|---|
+| HVCI | Enabled |
+| Core Isolation | Enabled |
+| TPM | Enabled |
+| Secure Boot | Enabled |
 
-Disable Game Bar capture overlays during first login. Third-party recorders that inject their own HUD can fight for the same screen space as loot filters.
+These aren't optional recommendations in the product's listed system requirements. They're presented as required settings.
 
-## Security software
+The product FAQ also names 8 GB RAM as the minimum and says a dedicated GPU is required.
 
-Add the vendor folder to Windows Defender exclusions only after you verify the download hash on the official checkout page. Blind exclusions are risky; follow the receipt-linked guide instead of random mirrors.
+An exact GPU model or minimum graphics specification isn't provided.
 
-Close kernel-level anti-cheat tools from other titles before testing ARC Raiders modules. Some utilities stay resident after you exit those games and can block injection until a reboot.
+## Windows 10 and Windows 11 compatibility
 
-## Proof from our still set
+The supplied product listing explicitly names both Windows 10 and Windows 11 as supported operating systems.
 
-Outdoor screenshots show player markers and distance readouts layered on terrain. If your GPU struggles with foliage pop-in, expect ESP boxes to flicker when frames dip below your usual average.
+The Cloud DMA listing further specifies 64-bit Windows 10 or Windows 11.
 
-The inventory still documents menu density. Inventory and loot tabs should open without halving FPS; if they do, lower in-game graphics before enabling container highlights.
+Don't assume an older Windows version is supported just because your PC happens to run the game itself.
 
-## Plans and checkout
+The vendor's provided product information doesn't name Windows 7, Windows 8 or other operating systems as supported.
 
-Homepage pricing previews show **$35 monthly** and **$150 lifetime** for the core ARC Raiders bundle. Those figures help you budget RAM and GPU upgrades; the vendor page shows tax, coupons, and the final USD charge.
+## Memory and graphics requirements
 
-Optional add-ons such as Cloud DMA or HWID utilities have their own requirement rows. Read the [Cloud DMA setup article](/guides/cloud-dma-setup/) only when your cart includes that line item.
+The FragPunk product FAQ gives an 8 GB RAM minimum and lists a dedicated GPU as required.
 
-## FAQ-style checks
+That's the information available on the supplied page.
 
-**Will overlays run on a laptop GPU?** Many shoppers use RTX 3060 Mobile or RX 6700M class chips. Match vendor minimums and test in a private lobby before you enable loot filters in a raid.
+It doesn't name a specific NVIDIA or AMD model, a VRAM requirement, or a minimum graphics benchmark.
 
-**Do I need a second monitor?** Not for standard ESP, but some DMA workflows documented separately expect passthrough hardware. That path is optional and not required for the screenshots on this domain.
+Those details are [NEEDS INFO].
 
-**Where do refunds live?** Billing disputes go through the vendor named on your receipt. This site publishes guides and affiliate links; it does not hold license keys.
+![FragPunk industrial hallway during a live round with HUD overlays](/images/showcase/match-industrial-hallway.webp)
 
-## Next steps
+*Typical indoor lane with full HUD — if ESP and radar look wrong here, recheck GPU drivers and in-game resolution before blaming the loader.*
 
-Compare module depth on the [ESP stills article](/arc-raiders-esp/) and [aim smoothing field guide](/arc-raiders-aimbot/). When hardware passes this list, continue through the [affiliate checkout bridge](/go/) so pricing and key delivery stay on the official cart.
+The Cloud DMA page also specifies at least 8 GB RAM, with 16 GB recommended. Keep in mind that this is the Cloud DMA listing's requirement, not a more detailed GPU specification.
+
+## Cloud DMA and CPU virtualization
+
+Cloud DMA adds its own requirements.
+
+The vendor describes its setup as a single-PC Hyper-V environment. The listing names Intel VT-x or AMD-V CPU virtualization as required, with the relevant setting enabled in firmware.
+
+It also says you need to be able to enable the Hyper-V role during the guided setup.
+
+Windows Pro, Enterprise and Education editions are recommended by the supplied page. The vendor advises following the installer notes for your Windows edition.
+
+Other listed requirements include stable broadband internet and the same HVCI, Core Isolation, TPM and Secure Boot settings.
+
+For the full breakdown, see [FragPunk Cloud DMA setup information](/cloud-dma/).
+
+![FragPunk bombsite with toxic gas and defensive ESP layout](/images/showcase/match-toxic-gas-room.webp)
+
+*Site defense with a moving gas volume — a heavier scene for judging frame stability with virtualization enabled.*
+
+## Quick checklist before checkout
+
+Run through this list before purchasing:
+
+- [ ] You're using Windows 10 or Windows 11.
+- [ ] Your PC has at least 8 GB RAM.
+- [ ] You have a dedicated GPU.
+- [ ] HVCI is enabled.
+- [ ] Core Isolation is enabled.
+- [ ] TPM is enabled.
+- [ ] Secure Boot is enabled.
+- [ ] You've checked CPU virtualization if using Cloud DMA.
+- [ ] You've checked whether your Windows edition supports the required Hyper-V setup.
+- [ ] You've reviewed the additional Cloud DMA purchase requirements, where applicable.
+
+If something on this list isn't available on your PC, don't assume you can skip it. The product page lists these settings for a reason.
+
+## Still unsure about compatibility?
+
+The vendor listing includes product support through its site ticket system and Discord. It says customers can include their order ID when asking for help with loader setup and configuration.
+
+You can also check the [FragPunk product details](/) and the [FAQ page](/faq/) before ordering.
+
+A quick compatibility check now beats paying first and discovering a missing setting later.

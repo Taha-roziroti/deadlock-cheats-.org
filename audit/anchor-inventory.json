@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-15T10:43:46.042Z",
-  "count": 445,
+  "generatedAt": "2026-12-01T20:46:53.953Z",
+  "count": 383,
   "anchors": [
     {
       "page": "/about/",
       "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
+      "text": "FragPunk Cheat",
+      "normalized": "fragpunk cheat",
       "href": "/",
       "rel": ""
     },
@@ -15,31 +15,31 @@
       "region": "header",
       "text": "Features primary nav",
       "normalized": "features primary nav",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -55,31 +55,31 @@
       "region": "header",
       "text": "Features mobile menu",
       "normalized": "features mobile menu",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -103,7 +103,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Farc-cheats.net%2Fabout%2F&amp;text=About%20ARC%20Cheats%20%7C%20Independent%20Product%20Guide%20Publisher",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fabout%2F&amp;text=About%20FragPunk%20Cheat%20%7C%20Guides%20%26%20Affiliate%20Disclosure",
       "rel": "noopener noreferrer"
     },
     {
@@ -111,7 +111,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farc-cheats.net%2Fabout%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fabout%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -119,7 +119,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Farc-cheats.net%2Fabout%2F&amp;text=About%20ARC%20Cheats%20%7C%20Independent%20Product%20Guide%20Publisher",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fabout%2F&amp;text=About%20FragPunk%20Cheat%20%7C%20Guides%20%26%20Affiliate%20Disclosure",
       "rel": "noopener noreferrer"
     },
     {
@@ -127,7 +127,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Farc-cheats.net%2Fabout%2F&amp;title=About%20ARC%20Cheats%20%7C%20Independent%20Product%20Guide%20Publisher",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fabout%2F&amp;title=About%20FragPunk%20Cheat%20%7C%20Guides%20%26%20Affiliate%20Disclosure",
       "rel": "noopener noreferrer"
     },
     {
@@ -135,14 +135,14 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=About%20ARC%20Cheats%20%7C%20Independent%20Product%20Guide%20Publisher%20https%3A%2F%2Farc-cheats.net%2Fabout%2F",
+      "href": "https://wa.me/?text=About%20FragPunk%20Cheat%20%7C%20Guides%20%26%20Affiliate%20Disclosure%20https%3A%2F%2Ffragpunk-cheat.com%2Fabout%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
+      "text": "FragPunk Cheat site footer",
+      "normalized": "fragpunk cheat site footer",
       "href": "/",
       "rel": ""
     },
@@ -151,31 +151,31 @@
       "region": "breadcrumb",
       "text": "Features",
       "normalized": "features",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements",
+      "normalized": "requirements",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -251,47 +251,47 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
+      "text": "FragPunk Cheat",
+      "normalized": "fragpunk cheat",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "Features primary nav",
       "normalized": "features primary nav",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "FAQ primary nav",
       "normalized": "faq primary nav",
@@ -299,39 +299,39 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "Features mobile menu",
       "normalized": "features mobile menu",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "header",
       "text": "FAQ mobile menu",
       "normalized": "faq mobile menu",
@@ -339,7 +339,7 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Home",
       "normalized": "home",
@@ -347,463 +347,127 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "support tickets",
-      "normalized": "support tickets",
-      "href": "/contact/",
+      "text": "FragPunk cheat features page",
+      "normalized": "fragpunk cheat features page",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "marker stills from the ESP gallery",
-      "normalized": "marker stills from the esp gallery",
-      "href": "/arc-raiders-esp/",
+      "text": "main FragPunk compatibility checklist",
+      "normalized": "main fragpunk compatibility checklist",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "aim module smoothing write-up",
-      "normalized": "aim module smoothing write-up",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Arc Raiders licensing FAQ",
-      "normalized": "arc raiders licensing faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "ESP screenshots",
-      "normalized": "esp screenshots",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "View Arc Raiders product information",
-      "normalized": "view arc raiders product information",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Explore the Arc Raiders ESP feature overview",
-      "normalized": "explore the arc raiders esp feature overview",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Contact our support team",
-      "normalized": "contact our support team",
-      "href": "/contact/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Farc-cheats.net%2Farc-raiders-account-vs-hardware-ban%2F&amp;text=Arc%20Raiders%20Hardware%20Ban%20Guide%20%7C%20Account%20vs%20Device%20Ban",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farc-cheats.net%2Farc-raiders-account-vs-hardware-ban%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Farc-cheats.net%2Farc-raiders-account-vs-hardware-ban%2F&amp;text=Arc%20Raiders%20Hardware%20Ban%20Guide%20%7C%20Account%20vs%20Device%20Ban",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Farc-cheats.net%2Farc-raiders-account-vs-hardware-ban%2F&amp;title=Arc%20Raiders%20Hardware%20Ban%20Guide%20%7C%20Account%20vs%20Device%20Ban",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Arc%20Raiders%20Hardware%20Ban%20Guide%20%7C%20Account%20vs%20Device%20Ban%20https%3A%2F%2Farc-cheats.net%2Farc-raiders-account-vs-hardware-ban%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/#features",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-account-vs-hardware-ban/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/#features",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/#features",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "breadcrumb",
-      "text": "Arc Raiders ESP documentation",
-      "normalized": "arc raiders esp documentation",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "breadcrumb",
-      "text": "Arc Raiders aim module requirements sheet",
-      "normalized": "arc raiders aim module requirements sheet",
-      "href": "/guides/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "breadcrumb",
-      "text": "Explore the complete Arc Raiders cheats product",
-      "normalized": "explore the complete arc raiders cheats product",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "breadcrumb",
-      "text": "Discover Arc Raiders ESP features",
-      "normalized": "discover arc raiders esp features",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "breadcrumb",
-      "text": "Arc Raiders account vs hardware ban guide",
-      "normalized": "arc raiders account vs hardware ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "breadcrumb",
-      "text": "Arc Raiders ESP tour",
-      "normalized": "arc raiders esp tour",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "breadcrumb",
-      "text": "PC tuning notes for Arc Raiders",
-      "normalized": "pc tuning notes for arc raiders",
-      "href": "/guides/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-aimbot/",
-      "region": "breadcrumb",
-      "text": "Continue to checkout",
-      "normalized": "continue to checkout",
+      "text": "Check the current Cloud DMA listing",
+      "normalized": "check the current cloud dma listing",
       "href": "/go/main-product/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
+      "region": "breadcrumb",
+      "text": "addon billing help",
+      "normalized": "addon billing help",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
+      "region": "breadcrumb",
+      "text": "installation and Hyper-V checklist",
+      "normalized": "installation and hyper-v checklist",
+      "href": "/guides/cloud-dma-setup/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Farc-cheats.net%2Farc-raiders-aimbot%2F&amp;text=Arc%20Raiders%20Aimbot%20Guide%20%7C%20FOV%2C%20Features%20%26%20Plan%20Facts",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fcloud-dma%2F&amp;text=FragPunk%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farc-cheats.net%2Farc-raiders-aimbot%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fcloud-dma%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Farc-cheats.net%2Farc-raiders-aimbot%2F&amp;text=Arc%20Raiders%20Aimbot%20Guide%20%7C%20FOV%2C%20Features%20%26%20Plan%20Facts",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fcloud-dma%2F&amp;text=FragPunk%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Farc-cheats.net%2Farc-raiders-aimbot%2F&amp;title=Arc%20Raiders%20Aimbot%20Guide%20%7C%20FOV%2C%20Features%20%26%20Plan%20Facts",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fcloud-dma%2F&amp;title=FragPunk%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Arc%20Raiders%20Aimbot%20Guide%20%7C%20FOV%2C%20Features%20%26%20Plan%20Facts%20https%3A%2F%2Farc-cheats.net%2Farc-raiders-aimbot%2F",
+      "href": "https://wa.me/?text=FragPunk%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements%20https%3A%2F%2Ffragpunk-cheat.com%2Fcloud-dma%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
+      "text": "FragPunk Cheat site footer",
+      "normalized": "fragpunk cheat site footer",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Features",
       "normalized": "features",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements",
+      "normalized": "requirements",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "FAQ",
       "normalized": "faq",
@@ -811,7 +475,7 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
@@ -819,7 +483,7 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "All products",
       "normalized": "all products",
@@ -827,7 +491,7 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Hyper-V setup guide",
       "normalized": "hyper-v setup guide",
@@ -835,7 +499,7 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "PC requirements",
       "normalized": "pc requirements",
@@ -843,7 +507,7 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Support",
       "normalized": "support",
@@ -851,7 +515,7 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Who publishes this site",
       "normalized": "who publishes this site",
@@ -859,7 +523,7 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Analytics and cookie notice",
       "normalized": "analytics and cookie notice",
@@ -867,311 +531,7 @@
       "rel": ""
     },
     {
-      "page": "/arc-raiders-aimbot/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/#features",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/#features",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Arc Raiders cheats homepage",
-      "normalized": "arc raiders cheats homepage",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "View the complete Arc Raiders cheats product",
-      "normalized": "view the complete arc raiders cheats product",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Explore Arc Raiders aimbot features",
-      "normalized": "explore arc raiders aimbot features",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Read the Arc Raiders hardware ban guide",
-      "normalized": "read the arc raiders hardware ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Windows compatibility checklist",
-      "normalized": "windows compatibility checklist",
-      "href": "/guides/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Arc Raiders cheats",
-      "normalized": "arc raiders cheats",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Continue to checkout",
-      "normalized": "continue to checkout",
-      "href": "/go/main-product/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Farc-cheats.net%2Farc-raiders-esp%2F&amp;text=Arc%20Raiders%20ESP%20Guide%20%7C%20Player%2C%20Loot%20%26%20Container%20Markers",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farc-cheats.net%2Farc-raiders-esp%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Farc-cheats.net%2Farc-raiders-esp%2F&amp;text=Arc%20Raiders%20ESP%20Guide%20%7C%20Player%2C%20Loot%20%26%20Container%20Markers",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Farc-cheats.net%2Farc-raiders-esp%2F&amp;title=Arc%20Raiders%20ESP%20Guide%20%7C%20Player%2C%20Loot%20%26%20Container%20Markers",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Arc%20Raiders%20ESP%20Guide%20%7C%20Player%2C%20Loot%20%26%20Container%20Markers%20https%3A%2F%2Farc-cheats.net%2Farc-raiders-esp%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/#features",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/arc-raiders-esp/",
+      "page": "/cloud-dma/",
       "region": "breadcrumb",
       "text": "Purchase and refund rules",
       "normalized": "purchase and refund rules",
@@ -1181,8 +541,8 @@
     {
       "page": "/contact/",
       "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
+      "text": "FragPunk Cheat",
+      "normalized": "fragpunk cheat",
       "href": "/",
       "rel": ""
     },
@@ -1191,31 +551,31 @@
       "region": "header",
       "text": "Features primary nav",
       "normalized": "features primary nav",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/contact/",
       "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/contact/",
       "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/contact/",
       "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -1231,31 +591,31 @@
       "region": "header",
       "text": "Features mobile menu",
       "normalized": "features mobile menu",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/contact/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/contact/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/contact/",
       "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -1295,7 +655,7 @@
       "region": "breadcrumb",
       "text": "loot and player markers",
       "normalized": "loot and player markers",
-      "href": "/arc-raiders-esp/",
+      "href": "/fragpunk-esp/",
       "rel": ""
     },
     {
@@ -1311,7 +671,7 @@
       "region": "breadcrumb",
       "text": "account strike versus HWID explainer",
       "normalized": "account strike versus hwid explainer",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "href": "/best-fragpunk-cheats/",
       "rel": ""
     },
     {
@@ -1343,7 +703,7 @@
       "region": "breadcrumb",
       "text": "loot marker coverage",
       "normalized": "loot marker coverage",
-      "href": "/arc-raiders-esp/",
+      "href": "/fragpunk-esp/",
       "rel": ""
     },
     {
@@ -1357,8 +717,8 @@
     {
       "page": "/contact/",
       "region": "breadcrumb",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
+      "text": "FragPunk Cheat site footer",
+      "normalized": "fragpunk cheat site footer",
       "href": "/",
       "rel": ""
     },
@@ -1367,31 +727,31 @@
       "region": "breadcrumb",
       "text": "Features",
       "normalized": "features",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/contact/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/contact/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/contact/",
       "region": "breadcrumb",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements",
+      "normalized": "requirements",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -1469,8 +829,8 @@
     {
       "page": "/faq/",
       "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
+      "text": "FragPunk Cheat",
+      "normalized": "fragpunk cheat",
       "href": "/",
       "rel": ""
     },
@@ -1479,31 +839,31 @@
       "region": "header",
       "text": "Features primary nav",
       "normalized": "features primary nav",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -1519,31 +879,31 @@
       "region": "header",
       "text": "Features mobile menu",
       "normalized": "features mobile menu",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -1565,105 +925,33 @@
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "loot and player marker guide",
-      "normalized": "loot and player marker guide",
-      "href": "/arc-raiders-esp/",
+      "text": "full feature breakdown",
+      "normalized": "full feature breakdown",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "PC requirements walkthrough",
-      "normalized": "pc requirements walkthrough",
-      "href": "/guides/system-requirements/",
+      "text": "main FragPunk product page",
+      "normalized": "main fragpunk product page",
+      "href": "/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "ban explainer page",
-      "normalized": "ban explainer page",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "monthly and lifetime prices",
+      "normalized": "monthly and lifetime prices",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "Hyper-V DMA prep walkthrough",
-      "normalized": "hyper-v dma prep walkthrough",
-      "href": "/guides/cloud-dma-setup/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "pre-checkout support article",
-      "normalized": "pre-checkout support article",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "checkout label contact form",
-      "normalized": "checkout label contact form",
-      "href": "/contact/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "contact routing article",
-      "normalized": "contact routing article",
-      "href": "/contact/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "ARC product picker",
-      "normalized": "arc product picker",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Embark Studios ban policy primer",
-      "normalized": "embark studios ban policy primer",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Arc Raiders overlay PC requirements",
-      "normalized": "arc raiders overlay pc requirements",
-      "href": "/guides/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Arc Raiders ESP stills",
-      "normalized": "arc raiders esp stills",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "aimbot control notes",
-      "normalized": "aimbot control notes",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Embark ban enforcement primer",
-      "normalized": "embark ban enforcement primer",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Cloud DMA requirements",
+      "normalized": "cloud dma requirements",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
@@ -1671,7 +959,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Farc-cheats.net%2Ffaq%2F&amp;text=ARC%20Raiders%20Cheats%20FAQ%20%7C%20Plans%2C%20Checkout%20%26%20DMA%20Help",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffaq%2F&amp;text=FragPunk%20Cheat%20Updates%20%7C%20FAQ%20%26%20Support",
       "rel": "noopener noreferrer"
     },
     {
@@ -1679,7 +967,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farc-cheats.net%2Ffaq%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Ffaq%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -1687,7 +975,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Farc-cheats.net%2Ffaq%2F&amp;text=ARC%20Raiders%20Cheats%20FAQ%20%7C%20Plans%2C%20Checkout%20%26%20DMA%20Help",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffaq%2F&amp;text=FragPunk%20Cheat%20Updates%20%7C%20FAQ%20%26%20Support",
       "rel": "noopener noreferrer"
     },
     {
@@ -1695,7 +983,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Farc-cheats.net%2Ffaq%2F&amp;title=ARC%20Raiders%20Cheats%20FAQ%20%7C%20Plans%2C%20Checkout%20%26%20DMA%20Help",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffaq%2F&amp;title=FragPunk%20Cheat%20Updates%20%7C%20FAQ%20%26%20Support",
       "rel": "noopener noreferrer"
     },
     {
@@ -1703,14 +991,14 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=ARC%20Raiders%20Cheats%20FAQ%20%7C%20Plans%2C%20Checkout%20%26%20DMA%20Help%20https%3A%2F%2Farc-cheats.net%2Ffaq%2F",
+      "href": "https://wa.me/?text=FragPunk%20Cheat%20Updates%20%7C%20FAQ%20%26%20Support%20https%3A%2F%2Ffragpunk-cheat.com%2Ffaq%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
+      "text": "FragPunk Cheat site footer",
+      "normalized": "fragpunk cheat site footer",
       "href": "/",
       "rel": ""
     },
@@ -1719,31 +1007,31 @@
       "region": "breadcrumb",
       "text": "Features",
       "normalized": "features",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/faq/",
       "region": "breadcrumb",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements",
+      "normalized": "requirements",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -1819,47 +1107,47 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
+      "text": "FragPunk Cheat",
+      "normalized": "fragpunk cheat",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "header",
       "text": "Features primary nav",
       "normalized": "features primary nav",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "header",
       "text": "FAQ primary nav",
       "normalized": "faq primary nav",
@@ -1867,39 +1155,39 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "header",
       "text": "Features mobile menu",
       "normalized": "features mobile menu",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "header",
       "text": "FAQ mobile menu",
       "normalized": "faq mobile menu",
@@ -1907,7 +1195,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Home",
       "normalized": "home",
@@ -1915,135 +1203,111 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
-      "text": "ARC Raiders PC requirements checklist",
-      "normalized": "arc raiders pc requirements checklist",
-      "href": "/guides/system-requirements/",
+      "text": "Cloud DMA page",
+      "normalized": "cloud dma page",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
-      "text": "account versus hardware ban primer",
-      "normalized": "account versus hardware ban primer",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "listed PC and security requirements",
+      "normalized": "listed pc and security requirements",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
-      "text": "corridor aim smoothing guide",
-      "normalized": "corridor aim smoothing guide",
-      "href": "/arc-raiders-aimbot/",
+      "text": "View the current FragPunk product and features",
+      "normalized": "view the current fragpunk product and features",
+      "href": "/go/main-product/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
-      "region": "breadcrumb",
-      "text": "about publisher notes",
-      "normalized": "about publisher notes",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/guides/cloud-dma-setup/",
-      "region": "breadcrumb",
-      "text": "support channel list",
-      "normalized": "support channel list",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/guides/cloud-dma-setup/",
-      "region": "breadcrumb",
-      "text": "site homepage",
-      "normalized": "site homepage",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Farc-cheats.net%2Fguides%2Fcloud-dma-setup%2F&amp;text=Arc%20Raiders%20Cloud%20DMA%20Setup%20Guide%20%7C%20Windows%20PC%20Steps",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffeatures%2F&amp;text=FragPunk%20Cheat%20Features%20%7C%20Aimbot%2C%20ESP%20%26%20Radar",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farc-cheats.net%2Fguides%2Fcloud-dma-setup%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Ffeatures%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Farc-cheats.net%2Fguides%2Fcloud-dma-setup%2F&amp;text=Arc%20Raiders%20Cloud%20DMA%20Setup%20Guide%20%7C%20Windows%20PC%20Steps",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffeatures%2F&amp;text=FragPunk%20Cheat%20Features%20%7C%20Aimbot%2C%20ESP%20%26%20Radar",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Farc-cheats.net%2Fguides%2Fcloud-dma-setup%2F&amp;title=Arc%20Raiders%20Cloud%20DMA%20Setup%20Guide%20%7C%20Windows%20PC%20Steps",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffeatures%2F&amp;title=FragPunk%20Cheat%20Features%20%7C%20Aimbot%2C%20ESP%20%26%20Radar",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Arc%20Raiders%20Cloud%20DMA%20Setup%20Guide%20%7C%20Windows%20PC%20Steps%20https%3A%2F%2Farc-cheats.net%2Fguides%2Fcloud-dma-setup%2F",
+      "href": "https://wa.me/?text=FragPunk%20Cheat%20Features%20%7C%20Aimbot%2C%20ESP%20%26%20Radar%20https%3A%2F%2Ffragpunk-cheat.com%2Ffeatures%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
+      "text": "FragPunk Cheat site footer",
+      "normalized": "fragpunk cheat site footer",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Features",
       "normalized": "features",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements",
+      "normalized": "requirements",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "FAQ",
       "normalized": "faq",
@@ -2051,7 +1315,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
@@ -2059,7 +1323,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "All products",
       "normalized": "all products",
@@ -2067,7 +1331,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Hyper-V setup guide",
       "normalized": "hyper-v setup guide",
@@ -2075,7 +1339,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "PC requirements",
       "normalized": "pc requirements",
@@ -2083,7 +1347,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Support",
       "normalized": "support",
@@ -2091,7 +1355,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Who publishes this site",
       "normalized": "who publishes this site",
@@ -2099,7 +1363,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Analytics and cookie notice",
       "normalized": "analytics and cookie notice",
@@ -2107,7 +1371,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/cloud-dma-setup/",
+      "page": "/features/",
       "region": "breadcrumb",
       "text": "Purchase and refund rules",
       "normalized": "purchase and refund rules",
@@ -2115,47 +1379,47 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
+      "text": "FragPunk Cheat",
+      "normalized": "fragpunk cheat",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "header",
       "text": "Features primary nav",
       "normalized": "features primary nav",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "header",
       "text": "FAQ primary nav",
       "normalized": "faq primary nav",
@@ -2163,39 +1427,39 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "header",
       "text": "Features mobile menu",
       "normalized": "features mobile menu",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "header",
       "text": "FAQ mobile menu",
       "normalized": "faq mobile menu",
@@ -2203,7 +1467,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Home",
       "normalized": "home",
@@ -2211,127 +1475,119 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
-      "text": "Plans",
-      "normalized": "plans",
-      "href": "/#products",
+      "text": "View the current FragPunk product prices",
+      "normalized": "view the current fragpunk product prices",
+      "href": "/go/main-product/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
-      "text": "Cloud DMA setup article",
-      "normalized": "cloud dma setup article",
-      "href": "/guides/cloud-dma-setup/",
+      "text": "FragPunk feature guide",
+      "normalized": "fragpunk feature guide",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
-      "text": "ESP stills article",
-      "normalized": "esp stills article",
-      "href": "/arc-raiders-esp/",
+      "text": "Cloud DMA setup and requirements",
+      "normalized": "cloud dma setup and requirements",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
-      "text": "aim smoothing field guide",
-      "normalized": "aim smoothing field guide",
-      "href": "/arc-raiders-aimbot/",
+      "text": "See the current FragPunk pricing and access options",
+      "normalized": "see the current fragpunk pricing and access options",
+      "href": "/go/main-product/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
-      "region": "breadcrumb",
-      "text": "affiliate checkout bridge",
-      "normalized": "affiliate checkout bridge",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Farc-cheats.net%2Fguides%2Fsystem-requirements%2F&amp;text=ARC%20Raiders%20PC%20Requirements%20Guide%20%7C%20Win%2010%2F11%2064-bit",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffragpunk-cheats-pricing%2F&amp;text=FragPunk%20Cheats%20Price%20%7C%20Monthly%20%26%20Lifetime",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farc-cheats.net%2Fguides%2Fsystem-requirements%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Ffragpunk-cheats-pricing%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Farc-cheats.net%2Fguides%2Fsystem-requirements%2F&amp;text=ARC%20Raiders%20PC%20Requirements%20Guide%20%7C%20Win%2010%2F11%2064-bit",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffragpunk-cheats-pricing%2F&amp;text=FragPunk%20Cheats%20Price%20%7C%20Monthly%20%26%20Lifetime",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Farc-cheats.net%2Fguides%2Fsystem-requirements%2F&amp;title=ARC%20Raiders%20PC%20Requirements%20Guide%20%7C%20Win%2010%2F11%2064-bit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffragpunk-cheats-pricing%2F&amp;title=FragPunk%20Cheats%20Price%20%7C%20Monthly%20%26%20Lifetime",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=ARC%20Raiders%20PC%20Requirements%20Guide%20%7C%20Win%2010%2F11%2064-bit%20https%3A%2F%2Farc-cheats.net%2Fguides%2Fsystem-requirements%2F",
+      "href": "https://wa.me/?text=FragPunk%20Cheats%20Price%20%7C%20Monthly%20%26%20Lifetime%20https%3A%2F%2Ffragpunk-cheat.com%2Ffragpunk-cheats-pricing%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
+      "text": "FragPunk Cheat site footer",
+      "normalized": "fragpunk cheat site footer",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Features",
       "normalized": "features",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements",
+      "normalized": "requirements",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "FAQ",
       "normalized": "faq",
@@ -2339,7 +1595,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
@@ -2347,7 +1603,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "All products",
       "normalized": "all products",
@@ -2355,7 +1611,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Hyper-V setup guide",
       "normalized": "hyper-v setup guide",
@@ -2363,7 +1619,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "PC requirements",
       "normalized": "pc requirements",
@@ -2371,7 +1627,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Support",
       "normalized": "support",
@@ -2379,7 +1635,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Who publishes this site",
       "normalized": "who publishes this site",
@@ -2387,7 +1643,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Analytics and cookie notice",
       "normalized": "analytics and cookie notice",
@@ -2395,7 +1651,7 @@
       "rel": ""
     },
     {
-      "page": "/guides/system-requirements/",
+      "page": "/fragpunk-cheats-pricing/",
       "region": "breadcrumb",
       "text": "Purchase and refund rules",
       "normalized": "purchase and refund rules",
@@ -2403,10 +1659,26 @@
       "rel": ""
     },
     {
+      "page": "/guides/cloud-dma-setup/",
+      "region": "body",
+      "text": "Redirecting from /guides/cloud-dma-setup/ to /cloud-dma/",
+      "normalized": "redirecting from /guides/cloud-dma-setup/ to /cloud-dma/",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/guides/system-requirements/",
+      "region": "body",
+      "text": "Redirecting from /guides/system-requirements/ to /system-requirements/",
+      "normalized": "redirecting from /guides/system-requirements/ to /system-requirements/",
+      "href": "/system-requirements/",
+      "rel": ""
+    },
+    {
       "page": "/",
       "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
+      "text": "FragPunk Cheat",
+      "normalized": "fragpunk cheat",
       "href": "/",
       "rel": ""
     },
@@ -2415,31 +1687,31 @@
       "region": "header",
       "text": "Features primary nav",
       "normalized": "features primary nav",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -2455,31 +1727,31 @@
       "region": "header",
       "text": "Features mobile menu",
       "normalized": "features mobile menu",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -2493,9 +1765,129 @@
     {
       "page": "/",
       "region": "header",
-      "text": "ARC Raiders Cheats",
-      "normalized": "arc raiders cheats",
+      "text": "FragPunk Cheats",
+      "normalized": "fragpunk cheats",
       "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "FragPunk Cloud DMA",
+      "normalized": "fragpunk cloud dma",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Ranked &amp; custom match modules",
+      "normalized": "ranked &amp; custom match modules",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Cloud DMA information page",
+      "normalized": "cloud dma information page",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "full FragPunk price comparison",
+      "normalized": "full fragpunk price comparison",
+      "href": "/fragpunk-cheats-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Check the current FragPunk product listing",
+      "normalized": "check the current fragpunk product listing",
+      "href": "/go/main-product/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "FragPunk system requirements page",
+      "normalized": "fragpunk system requirements page",
+      "href": "/system-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "updates and FAQ page",
+      "normalized": "updates and faq page",
+      "href": "/faq/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Share on X",
+      "normalized": "share on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2F&amp;text=FragPunk%20Cheats%20for%20PC%20%7C%20Features%20%26%20Access",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Share on Facebook",
+      "normalized": "share on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Share on Telegram",
+      "normalized": "share on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2F&amp;text=FragPunk%20Cheats%20for%20PC%20%7C%20Features%20%26%20Access",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Share on Reddit",
+      "normalized": "share on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2F&amp;title=FragPunk%20Cheats%20for%20PC%20%7C%20Features%20%26%20Access",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Share on WhatsApp",
+      "normalized": "share on whatsapp",
+      "href": "https://wa.me/?text=FragPunk%20Cheats%20for%20PC%20%7C%20Features%20%26%20Access%20https%3A%2F%2Ffragpunk-cheat.com%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "FragPunk Cheat site footer",
+      "normalized": "fragpunk cheat site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Features",
+      "normalized": "features",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
@@ -2503,175 +1895,15 @@
       "region": "header",
       "text": "Cloud DMA",
       "normalized": "cloud dma",
-      "href": "/guides/cloud-dma-setup/",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "HWID spoofer",
-      "normalized": "hwid spoofer",
-      "href": "/products/dota-2-cheats/hwid-spoofer/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Explore ARC Raiders ESP features",
-      "normalized": "explore arc raiders esp features",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "View Arc Raiders aimbot options",
-      "normalized": "view arc raiders aimbot options",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Understand Arc Raiders hardware bans",
-      "normalized": "understand arc raiders hardware bans",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "View plans and checkout",
-      "normalized": "view plans and checkout",
-      "href": "/go/main-product/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Windows PC requirements checklist",
-      "normalized": "windows pc requirements checklist",
-      "href": "/guides/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "checkout routing FAQ",
-      "normalized": "checkout routing faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "order support desk",
-      "normalized": "order support desk",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "player marker walkthrough",
-      "normalized": "player marker walkthrough",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "indoor aim tuning write-up",
-      "normalized": "indoor aim tuning write-up",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "hardware versus account ban fact sheet",
-      "normalized": "hardware versus account ban fact sheet",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Farc-cheats.net%2F&amp;text=Arc%20Raiders%20Cheats%20%7C%20ESP%2C%20Aimbot%20%26%20Feature%20Details",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farc-cheats.net%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Farc-cheats.net%2F&amp;text=Arc%20Raiders%20Cheats%20%7C%20ESP%2C%20Aimbot%20%26%20Feature%20Details",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Farc-cheats.net%2F&amp;title=Arc%20Raiders%20Cheats%20%7C%20ESP%2C%20Aimbot%20%26%20Feature%20Details",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Arc%20Raiders%20Cheats%20%7C%20ESP%2C%20Aimbot%20%26%20Feature%20Details%20https%3A%2F%2Farc-cheats.net%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/#features",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements",
+      "normalized": "requirements",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -2749,8 +1981,8 @@
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
+      "text": "FragPunk Cheat",
+      "normalized": "fragpunk cheat",
       "href": "/",
       "rel": ""
     },
@@ -2759,31 +1991,31 @@
       "region": "header",
       "text": "Features primary nav",
       "normalized": "features primary nav",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -2799,31 +2031,31 @@
       "region": "header",
       "text": "Features mobile menu",
       "normalized": "features mobile menu",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -2847,7 +2079,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Farc-cheats.net%2Fprivacy%2F&amp;text=Privacy%20Policy%20%7C%20Analytics%2C%20Email%20%26%20Checkout%20Records",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fprivacy%2F&amp;text=Privacy%20Policy%20%7C%20FragPunk%20Cheat%20Site%20Data%20Use",
       "rel": "noopener noreferrer"
     },
     {
@@ -2855,7 +2087,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farc-cheats.net%2Fprivacy%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fprivacy%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -2863,7 +2095,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Farc-cheats.net%2Fprivacy%2F&amp;text=Privacy%20Policy%20%7C%20Analytics%2C%20Email%20%26%20Checkout%20Records",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fprivacy%2F&amp;text=Privacy%20Policy%20%7C%20FragPunk%20Cheat%20Site%20Data%20Use",
       "rel": "noopener noreferrer"
     },
     {
@@ -2871,7 +2103,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Farc-cheats.net%2Fprivacy%2F&amp;title=Privacy%20Policy%20%7C%20Analytics%2C%20Email%20%26%20Checkout%20Records",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fprivacy%2F&amp;title=Privacy%20Policy%20%7C%20FragPunk%20Cheat%20Site%20Data%20Use",
       "rel": "noopener noreferrer"
     },
     {
@@ -2879,14 +2111,14 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Privacy%20Policy%20%7C%20Analytics%2C%20Email%20%26%20Checkout%20Records%20https%3A%2F%2Farc-cheats.net%2Fprivacy%2F",
+      "href": "https://wa.me/?text=Privacy%20Policy%20%7C%20FragPunk%20Cheat%20Site%20Data%20Use%20https%3A%2F%2Ffragpunk-cheat.com%2Fprivacy%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
+      "text": "FragPunk Cheat site footer",
+      "normalized": "fragpunk cheat site footer",
       "href": "/",
       "rel": ""
     },
@@ -2895,31 +2127,31 @@
       "region": "breadcrumb",
       "text": "Features",
       "normalized": "features",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements",
+      "normalized": "requirements",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -2997,8 +2229,8 @@
     {
       "page": "/support/",
       "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
+      "text": "FragPunk Cheat",
+      "normalized": "fragpunk cheat",
       "href": "/",
       "rel": ""
     },
@@ -3007,31 +2239,31 @@
       "region": "header",
       "text": "Features primary nav",
       "normalized": "features primary nav",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -3047,31 +2279,31 @@
       "region": "header",
       "text": "Features mobile menu",
       "normalized": "features mobile menu",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -3119,7 +2351,7 @@
       "region": "breadcrumb",
       "text": "player and loot marker guide",
       "normalized": "player and loot marker guide",
-      "href": "/arc-raiders-esp/",
+      "href": "/fragpunk-esp/",
       "rel": ""
     },
     {
@@ -3149,8 +2381,8 @@
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "contact routing article",
-      "normalized": "contact routing article",
+      "text": "pre-checkout support walkthrough",
+      "normalized": "pre-checkout support walkthrough",
       "href": "/contact/",
       "rel": ""
     },
@@ -3167,7 +2399,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Farc-cheats.net%2Fsupport%2F&amp;text=ARC%20Raiders%20Support%20%7C%20Checkout%2C%20License%20%26%20Setup%20Help",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsupport%2F&amp;text=FragPunk%20Cheat%20Support%20%7C%20Orders%20%26%20Setup%20Help",
       "rel": "noopener noreferrer"
     },
     {
@@ -3175,7 +2407,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farc-cheats.net%2Fsupport%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fsupport%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -3183,7 +2415,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Farc-cheats.net%2Fsupport%2F&amp;text=ARC%20Raiders%20Support%20%7C%20Checkout%2C%20License%20%26%20Setup%20Help",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsupport%2F&amp;text=FragPunk%20Cheat%20Support%20%7C%20Orders%20%26%20Setup%20Help",
       "rel": "noopener noreferrer"
     },
     {
@@ -3191,7 +2423,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Farc-cheats.net%2Fsupport%2F&amp;title=ARC%20Raiders%20Support%20%7C%20Checkout%2C%20License%20%26%20Setup%20Help",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsupport%2F&amp;title=FragPunk%20Cheat%20Support%20%7C%20Orders%20%26%20Setup%20Help",
       "rel": "noopener noreferrer"
     },
     {
@@ -3199,14 +2431,14 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=ARC%20Raiders%20Support%20%7C%20Checkout%2C%20License%20%26%20Setup%20Help%20https%3A%2F%2Farc-cheats.net%2Fsupport%2F",
+      "href": "https://wa.me/?text=FragPunk%20Cheat%20Support%20%7C%20Orders%20%26%20Setup%20Help%20https%3A%2F%2Ffragpunk-cheat.com%2Fsupport%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
+      "text": "FragPunk Cheat site footer",
+      "normalized": "fragpunk cheat site footer",
       "href": "/",
       "rel": ""
     },
@@ -3215,31 +2447,31 @@
       "region": "breadcrumb",
       "text": "Features",
       "normalized": "features",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements",
+      "normalized": "requirements",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -3315,10 +2547,282 @@
       "rel": ""
     },
     {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "FragPunk Cheat",
+      "normalized": "fragpunk cheat",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Features primary nav",
+      "normalized": "features primary nav",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/fragpunk-cheats-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/system-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "FAQ primary nav",
+      "normalized": "faq primary nav",
+      "href": "/faq/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Features mobile menu",
+      "normalized": "features mobile menu",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/fragpunk-cheats-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/system-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "FAQ mobile menu",
+      "normalized": "faq mobile menu",
+      "href": "/faq/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "FragPunk Cloud DMA setup information",
+      "normalized": "fragpunk cloud dma setup information",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "FragPunk product details",
+      "normalized": "fragpunk product details",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "FAQ page",
+      "normalized": "faq page",
+      "href": "/faq/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Share on X",
+      "normalized": "share on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsystem-requirements%2F&amp;text=FragPunk%20Cheat%20Requirements%20%7C%20Windows%2010%2F11",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Share on Facebook",
+      "normalized": "share on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fsystem-requirements%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Share on Telegram",
+      "normalized": "share on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsystem-requirements%2F&amp;text=FragPunk%20Cheat%20Requirements%20%7C%20Windows%2010%2F11",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Share on Reddit",
+      "normalized": "share on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsystem-requirements%2F&amp;title=FragPunk%20Cheat%20Requirements%20%7C%20Windows%2010%2F11",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Share on WhatsApp",
+      "normalized": "share on whatsapp",
+      "href": "https://wa.me/?text=FragPunk%20Cheat%20Requirements%20%7C%20Windows%2010%2F11%20https%3A%2F%2Ffragpunk-cheat.com%2Fsystem-requirements%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "FragPunk Cheat site footer",
+      "normalized": "fragpunk cheat site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Features",
+      "normalized": "features",
+      "href": "/features/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/fragpunk-cheats-pricing/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Requirements",
+      "normalized": "requirements",
+      "href": "/system-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "FAQ",
+      "normalized": "faq",
+      "href": "/faq/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "All products",
+      "normalized": "all products",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Hyper-V setup guide",
+      "normalized": "hyper-v setup guide",
+      "href": "/guides/cloud-dma-setup/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "PC requirements",
+      "normalized": "pc requirements",
+      "href": "/guides/system-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
+      "rel": ""
+    },
+    {
       "page": "/terms/",
       "region": "header",
-      "text": "ARC Cheats",
-      "normalized": "arc cheats",
+      "text": "FragPunk Cheat",
+      "normalized": "fragpunk cheat",
       "href": "/",
       "rel": ""
     },
@@ -3327,31 +2831,31 @@
       "region": "header",
       "text": "Features primary nav",
       "normalized": "features primary nav",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "ESP primary nav",
-      "normalized": "esp primary nav",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Aimbot primary nav",
-      "normalized": "aimbot primary nav",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Ban guide primary nav",
-      "normalized": "ban guide primary nav",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements primary nav",
+      "normalized": "requirements primary nav",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -3367,31 +2871,31 @@
       "region": "header",
       "text": "Features mobile menu",
       "normalized": "features mobile menu",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "ESP mobile menu",
-      "normalized": "esp mobile menu",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Aimbot mobile menu",
-      "normalized": "aimbot mobile menu",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Ban guide mobile menu",
-      "normalized": "ban guide mobile menu",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements mobile menu",
+      "normalized": "requirements mobile menu",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -3415,7 +2919,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Farc-cheats.net%2Fterms%2F&amp;text=Terms%20of%20Service%20%7C%20Licenses%2C%20Pricing%20%26%20Refund%20Rules",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fterms%2F&amp;text=Terms%20of%20Service%20%7C%20FragPunk%20Cheat%20Site%20Guides",
       "rel": "noopener noreferrer"
     },
     {
@@ -3423,7 +2927,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farc-cheats.net%2Fterms%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fterms%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -3431,7 +2935,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Farc-cheats.net%2Fterms%2F&amp;text=Terms%20of%20Service%20%7C%20Licenses%2C%20Pricing%20%26%20Refund%20Rules",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fterms%2F&amp;text=Terms%20of%20Service%20%7C%20FragPunk%20Cheat%20Site%20Guides",
       "rel": "noopener noreferrer"
     },
     {
@@ -3439,7 +2943,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Farc-cheats.net%2Fterms%2F&amp;title=Terms%20of%20Service%20%7C%20Licenses%2C%20Pricing%20%26%20Refund%20Rules",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fterms%2F&amp;title=Terms%20of%20Service%20%7C%20FragPunk%20Cheat%20Site%20Guides",
       "rel": "noopener noreferrer"
     },
     {
@@ -3447,14 +2951,14 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Terms%20of%20Service%20%7C%20Licenses%2C%20Pricing%20%26%20Refund%20Rules%20https%3A%2F%2Farc-cheats.net%2Fterms%2F",
+      "href": "https://wa.me/?text=Terms%20of%20Service%20%7C%20FragPunk%20Cheat%20Site%20Guides%20https%3A%2F%2Ffragpunk-cheat.com%2Fterms%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "ARC Cheats site footer",
-      "normalized": "arc cheats site footer",
+      "text": "FragPunk Cheat site footer",
+      "normalized": "fragpunk cheat site footer",
       "href": "/",
       "rel": ""
     },
@@ -3463,31 +2967,31 @@
       "region": "breadcrumb",
       "text": "Features",
       "normalized": "features",
-      "href": "/#features",
+      "href": "/features/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "ESP",
-      "normalized": "esp",
-      "href": "/arc-raiders-esp/",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/fragpunk-cheats-pricing/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Aimbot",
-      "normalized": "aimbot",
-      "href": "/arc-raiders-aimbot/",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Ban guide",
-      "normalized": "ban guide",
-      "href": "/arc-raiders-account-vs-hardware-ban/",
+      "text": "Requirements",
+      "normalized": "requirements",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {

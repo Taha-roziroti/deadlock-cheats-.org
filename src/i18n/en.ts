@@ -4,7 +4,7 @@ import { PRODUCT_BASE, SITE_DOMAIN, SUPPORT_EMAIL } from '../config/site';
 import { PLACEHOLDER_COPY } from '../data/placeholders';
 
 /** Product detail routes (distinct from PRODUCT_BASE redirects). */
-const catalogBase = '/products/dota-2-cheats/';
+const catalogBase = '/products/fragpunk-cheats/';
 
 const featureBento = [
   'sm:col-span-2 lg:col-span-12 lg:col-start-1 lg:row-start-1',
@@ -32,103 +32,103 @@ export const en: Translations = {
   site: {
     name: PLACEHOLDER_COPY.siteName,
     domain: SITE_DOMAIN,
-    title: 'Arc Raiders Cheats | ESP, Aimbot & Feature Details',
-    description:
-      'ARC Raiders software with player ESP, loot markers, and menu previews on PC. Compare modules, screenshots, and checkout paths before you buy.',
+    title: PLACEHOLDER_COPY.title,
+    description: PLACEHOLDER_COPY.subtitle,
     discord: PRIMARY_CHECKOUT_PATH,
   },
   nav: [
-    { href: '/#features', label: 'Features' },
-    { href: '/arc-raiders-esp/', label: 'ESP' },
-    { href: '/arc-raiders-aimbot/', label: 'Aimbot' },
-    { href: '/arc-raiders-account-vs-hardware-ban/', label: 'Ban guide' },
+    { href: '/features/', label: 'Features' },
+    { href: '/fragpunk-cheats-pricing/', label: 'Pricing' },
+    { href: '/cloud-dma/', label: 'Cloud DMA' },
+    { href: '/system-requirements/', label: 'Requirements' },
     { href: '/faq/', label: 'FAQ' },
   ],
   hero: {
     status: 'Windows 10 and 11',
     eyebrow: PLACEHOLDER_COPY.eyebrow,
-    titleLine1: 'Arc Raiders Cheats',
-    titleLine2: 'ESP, Aimbot & Feature Details · arc cheats',
+    titleLine1: 'FragPunk Cheats for Windows PC',
+    titleLine2: 'Aimbot, ESP, radar, and listed access options',
     subtitle: PLACEHOLDER_COPY.subtitle,
     ctaPrimary: PLACEHOLDER_COPY.cta,
-    ctaDiscord: 'Ban guide',
+    ctaDiscord: 'FragPunk cheat pricing',
     modesLabel: 'Supported clients',
-    modes: ['Steam on PC'],
+    modes: ['FragPunk (PC)', 'Windows 10/11'],
     metrics: [
-      { label: 'Monthly', strong: '$35' },
+      { label: '30 days', strong: '$35' },
       { label: 'Lifetime', strong: '$150' },
-      { label: 'Access', strong: '31 days' },
-      { label: 'Market', strong: 'United States' },
+      { label: 'Cloud DMA', strong: '$50' },
+      { label: 'Market', strong: 'USD' },
     ],
   },
   features: {
-    eyebrow: 'Modules',
-    title: 'ESP, loot radar, and menu panels',
-    subtitle: 'Each card matches a still from the on-page gallery and hero slider.',
+    eyebrow: 'Features',
+    title: 'What the listed build shows in-game',
+    subtitle:
+      'Screenshots sit next to each card so you can match soft aim, ESP, radar, and overlay options with real HUD stills from the vendor build.',
     items: [
-      {
-        title: 'Player ESP',
-        subtitle: 'Bones & boxes',
-        desc: 'Skeleton hitboxes, distance tags, and nameplates as shown in the hero slider.',
-        bullets: ['Bone ESP preview', 'Box and reticle alignment', 'Meter readouts on target'],
-        tags: ['esp', 'bones', 'pvp'],
-        bento: featureBento[0]!,
-      },
-      {
-        title: 'Loot radar',
-        subtitle: 'Containers & items',
-        desc: 'Colored loot and container markers across interiors and open world lines.',
-        bullets: ['Item category colors', 'Drone indicators', 'Long-range rooftop tags'],
-        tags: ['loot', 'containers', 'map'],
-        bento: featureBento[1]!,
-      },
-      {
-        title: 'Loadout menu',
-        subtitle: 'Inventory UI',
-        desc: 'Backpack grid, weapons, and quick-use row from the in-game menu still.',
-        bullets: ['Weapon cards', 'Quick-use strip', 'Safe pocket slot'],
-        tags: ['menu', 'inventory', 'ui'],
-        bento: featureBento[2]!,
-      },
+      featureShot(
+        0,
+        'Soft aim settings',
+        'FOV, smoothing, bones',
+        'The listing’s soft aim group covers enable toggles, aim key, FOV ring, smoothing, bone priority, visible check, and teammate filters.',
+        ['Adjustable FOV and draw ring', 'Head, chest, or closest bone', 'Visible check and distance cap'],
+        ['soft-aim', 'match'],
+      ),
+      featureShot(
+        1,
+        'Player ESP',
+        'Boxes, skeleton, health',
+        'A live match lane read with nameplates and weapon info—use it to picture box styles, skeletons, and health bars together.',
+        ['Corner or full box styles', 'Skeleton and head markers', 'Distance and weapon tags'],
+        ['esp', 'players'],
+      ),
+      featureShot(
+        2,
+        'Site awareness',
+        'Radar plus zone reads',
+        'Useful when you combine 2D radar markers with site info—gas zones and objective calls stay readable on one frame.',
+        ['Player markers on 2D radar', 'Range and zoom sliders', 'Separate from ESP toggles'],
+        ['radar', 'objectives'],
+      ),
       featureShot(
         3,
-        'Indoor ESP',
-        'Facility CQB',
-        'Wireframe targets and container dots in a dark interior from the showcase set.',
-        ['Close-range silhouettes', 'Container callouts', 'Low-light readability'],
-        ['indoor', 'cqb'],
+        'Squad timing',
+        'Reload windows & spacing',
+        'Shows how ESP overlays behave during a reload or choke-point fight—handy for judging how busy the HUD gets in scrims.',
+        ['Teammate and squad filters', 'Out-of-screen arrows listed', 'Color presets for visible/hidden'],
+        ['esp', 'comms'],
       ),
       featureShot(
         4,
-        'Area radar',
-        'Wide map view',
-        'Name tags, loot clusters, and drone markers across the full tactical view.',
-        ['Multi-target labels', 'Loot density', 'Distance text'],
-        ['radar', 'map'],
+        'Close-range ESP',
+        'Skeleton at contact range',
+        'Tight angles where skeleton ESP matters most—compare this still with the training-range shots on the feature guide.',
+        ['Bone highlight at close range', 'Health bars in duels', 'Panic and menu keys listed separately'],
+        ['esp', 'close'],
       ),
       featureShot(
         5,
-        'Open world HUD',
-        'Outdoor run',
-        'Third-person traversal with compass and overlay spacing on rocky terrain.',
-        ['Compass layout', 'Traversal HUD', 'Extraction context'],
-        ['outdoor', 'hud'],
+        'Recoil & overlay',
+        'Misc settings group',
+        'No recoil, no spread, full bright, custom crosshair, and stream-proof overlay live in the miscellaneous section of the vendor list.',
+        ['Stream-proof overlay toggle', 'Save and load configs', 'Custom menu and panic keys'],
+        ['misc', 'overlay'],
       ),
       featureShot(
         6,
-        'Rooftop tags',
-        'Long sight lines',
-        'Elevated vantage with distant structure markers during multi-level fights.',
-        ['Height stress test', 'Structure labels', 'Long-range dots'],
-        ['rooftop', 'range'],
+        'Cloud DMA notice',
+        'Separate lifetime license',
+        'The main listing calls out Cloud DMA for full functionality. That layer is Hyper-V on one PC—not a second rig or DMA card.',
+        ['$50 lifetime on its own SKU', 'See the Cloud DMA page', 'GREENWARD / static server extra'],
+        ['cloud-dma', 'infra'],
       ),
       featureShot(
         7,
-        'Breaching HUD',
-        'Timer and light',
-        'Indoor breach with flashlight cone, weapon light, and extraction timer text.',
-        ['Timer readout', 'Flashlight cone', 'Confined room'],
-        ['breach', 'timer'],
+        'Windows compatibility',
+        'Security + GPU notes',
+        'Windows 10/11 with HVCI, Core Isolation, TPM, and Secure Boot listed as required; 8 GB RAM minimum and dedicated GPU in the FAQ.',
+        ['Steam and official client', '64-bit Windows for DMA', 'Requirements article for detail'],
+        ['windows', 'security'],
       ),
     ],
   },
@@ -136,18 +136,21 @@ export const en: Translations = {
     eyebrow: 'Why us',
     title: 'What you see before checkout',
     subtitle: 'How this site differs from a bare product listing.',
-    usLabel: 'ARC Cheats',
+    usLabel: PLACEHOLDER_COPY.siteName,
     otherLabel: 'Generic listing',
     rows: [
-      { title: 'Screenshot proof', desc: 'Every module links to a still from the gallery on this domain.' },
-      { title: 'Listed USD plans', desc: 'Monthly and lifetime prices sit in the hero before you open checkout.' },
-      { title: 'Indexed guides', desc: 'Requirements, DMA setup, and feature articles stay in the sitemap.' },
-      { title: 'Named bridges', desc: 'Core, Cloud DMA, and HWID each use a separate /go/ handoff.' },
+      {
+        title: 'Product screenshots',
+        desc: 'Hero slider, gallery, and bento cards each use different match stills so one page never repeats the same shot.',
+      },
+      { title: 'Plan metrics', desc: 'Hero metrics are marked TBD — wire real prices before launch.' },
+      { title: 'Indexed guides', desc: 'Guide routes stay in the sitemap with neutral shell copy.' },
+      { title: 'Checkout bridges', desc: 'Each SKU can use its own /go/ handoff when URLs are configured.' },
     ],
     metrics: [
-      { value: '$35', title: 'Monthly plan', desc: '31-day access—confirm on checkout before paying.' },
-      { value: '$150', title: 'Lifetime plan', desc: 'One-time USD purchase while the product remains listed.' },
-      { value: 'PC', title: 'Windows build', desc: 'Steam client on 64-bit Windows 10 or 11.' },
+      { value: 'TBD', title: 'Plan A', desc: 'Replace with your primary plan label and terms.' },
+      { value: 'TBD', title: 'Plan B', desc: 'Replace with your secondary plan label and terms.' },
+      { value: 'TBD', title: 'Platform', desc: 'Replace with supported OS or client notes.' },
     ],
   },
   setup: {
@@ -163,7 +166,7 @@ export const en: Translations = {
       {
         step: 'Step 1',
         title: 'Check requirements',
-        desc: 'Match Steam, GPU, and OS notes on the Windows compatibility article.',
+        desc: 'Match client, GPU, and OS notes on the Windows compatibility article.',
       },
       {
         step: 'Step 2',
@@ -183,7 +186,7 @@ export const en: Translations = {
     subtitle: 'Build targets for the listed modules.',
     items: [
       'Windows 10 and 11',
-      '64-bit Steam client',
+      'FragPunk PC client',
       'Player and loot ESP',
       'Cloud DMA option',
       'HWID utility SKU',
@@ -219,7 +222,7 @@ export const en: Translations = {
   products: {
     eyebrow: 'Utilities',
     title: 'Plans and add-ons',
-    subtitle: 'Core license plus optional Cloud DMA and HWID utilities.',
+    subtitle: 'Main FragPunk access, priced separately from Cloud DMA.',
     viewAll: 'View utilities',
     get: 'Get',
     explore: 'Explore',
@@ -227,13 +230,13 @@ export const en: Translations = {
       {
         category: 'Core',
         title: PLACEHOLDER_COPY.productName,
-        subtitle: 'ESP, loot radar, menu UI',
-        desc: 'Main license documented across the homepage and feature guides.',
+        subtitle: '30 days or lifetime',
+        desc: 'The main FragPunk package. Cloud DMA is not included in this price.',
         features: [
-          'Monthly at $35 in hero metrics',
-          'Lifetime at $150 in hero metrics',
-          'Screenshots on every money page',
-          'Checkout hub at /go/',
+          '$35 for 30 days',
+          '$150 lifetime',
+          'Aimbot, ESP, radar, and recoil controls',
+          'Checkout asks which product you want',
         ],
         more: 0,
         href: PRIMARY_CHECKOUT_PATH,
@@ -241,30 +244,16 @@ export const en: Translations = {
       {
         category: 'Add-on',
         title: 'Cloud DMA',
-        subtitle: 'Remote memory path',
-        desc: 'Optional hardware lane with its own setup article and bridge.',
+        subtitle: 'Single-PC Hyper-V',
+        desc: 'Separate $50 lifetime license. GREENWARD, Static Server, and AWS are extra.',
         features: [
-          'Hyper-V setup guide',
-          '/go/cloud-dma/ bridge',
-          'Separate from core ESP cart',
-          'Windows host required',
+          '$50 lifetime license only',
+          'No second PC and no DMA box in this listing',
+          '8 GB RAM minimum, 16 GB recommended',
+          'Direct checkout from the Cloud DMA page',
         ],
         more: 0,
-        href: '/guides/cloud-dma-setup/',
-      },
-      {
-        category: 'Utility',
-        title: 'HWID spoofer',
-        subtitle: 'Standalone utility',
-        desc: 'Utility SKU with a product detail route and dedicated checkout.',
-        features: [
-          'Product detail page',
-          '/go/hwid-spoofer/ bridge',
-          'Linked from checkout picker',
-          'Windows-only',
-        ],
-        more: 0,
-        href: `${catalogBase}hwid-spoofer/`,
+        href: '/cloud-dma/',
       },
     ],
   },
@@ -336,7 +325,7 @@ export const en: Translations = {
     eyebrow: 'Notes',
     title: 'Publisher notes',
     items: [
-      { num: '01', title: 'Independence', desc: 'Not affiliated with the game publisher; ARC Raiders is named descriptively.' },
+      { num: '01', title: 'Independence', desc: 'Not affiliated with the game publisher; your product is named descriptively.' },
       { num: '02', title: 'Pricing', desc: 'Hero metrics show list prices—confirm totals on checkout.' },
       { num: '03', title: 'Risk', desc: 'Third-party software may violate client terms; read the review page before paying.' },
     ],
@@ -379,7 +368,7 @@ export const en: Translations = {
     ticketItems: [
       { title: 'Order email', desc: 'The address used at checkout and any receipt ID you received.' },
       { title: 'Product name', desc: 'Core license, Cloud DMA, or HWID utility as shown on your invoice.' },
-      { title: 'Windows build', desc: 'OS version, Steam install path, and a short description of the error text.' },
+      { title: 'Windows build', desc: 'OS version, client install path, and a short description of the error text.' },
     ],
   },
   faq: {
@@ -395,24 +384,24 @@ export const en: Translations = {
       {
         num: '02',
         q: 'How do prices work?',
-        a: 'Hero metrics show $35 monthly and $150 lifetime—confirm the live total on the vendor page.',
+        a: 'Hero metrics show TBD plan labels—confirm the live total on the vendor page before launch.',
       },
       {
         num: '03',
         q: 'What PC do I need?',
-        a: 'Use the Windows compatibility checklist for Steam, OS, and GPU notes.',
+        a: 'Use the Windows compatibility checklist for client, OS, and GPU notes.',
       },
     ],
   },
   footer: {
     explore: 'Explore',
-    tagline: `Independent ARC Raiders guides, screenshots, and checkout paths on ${SITE_DOMAIN}.`,
+    tagline: `Independent product guides, image slots, and checkout paths on ${SITE_DOMAIN}.`,
     exploreLinks: [
-      { href: '/#features', label: 'Features', ariaLabel: 'Features' },
-      { href: '/arc-raiders-esp/', label: 'ESP', ariaLabel: 'Arc Raiders ESP' },
-      { href: '/arc-raiders-aimbot/', label: 'Aimbot', ariaLabel: 'Arc Raiders aimbot' },
-      { href: '/arc-raiders-account-vs-hardware-ban/', label: 'Ban guide', ariaLabel: 'Account vs hardware ban' },
-      { href: '/faq/', label: 'FAQ', ariaLabel: 'FAQ' },
+      { href: '/features/', label: 'Features', ariaLabel: 'Explore all FragPunk cheat features' },
+      { href: '/fragpunk-cheats-pricing/', label: 'Pricing', ariaLabel: 'FragPunk cheat pricing' },
+      { href: '/cloud-dma/', label: 'Cloud DMA', ariaLabel: 'FragPunk Cloud DMA' },
+      { href: '/system-requirements/', label: 'Requirements', ariaLabel: 'Check the system requirements' },
+      { href: '/faq/', label: 'FAQ', ariaLabel: 'FragPunk cheat updates and FAQ' },
     ],
     support: 'Support',
     legal: 'Legal',
@@ -422,14 +411,14 @@ export const en: Translations = {
   },
   legalPages: {
     about: {
-      title: 'About ARC Cheats | Independent Product Publisher',
+      title: 'About FragPunk Cheat',
       description: `Who publishes ${SITE_DOMAIN}, how we test screenshots, and how affiliate checkout works.`,
       sections: [
         {
           heading: 'Publisher',
           paragraphs: [
-            `${PLACEHOLDER_COPY.siteName} is an independent editorial site. We document ARC Raiders ESP, aim modules, and ban-risk context with dated screenshots—not developer patches or private binaries.`,
-            'We are not endorsed by Embark Studios or any anti-cheat vendor. Vendor licenses ship only after you finish payment on the affiliate checkout bridge.',
+            `${PLACEHOLDER_COPY.siteName} is an independent editorial site. We document your product ESP, aim modules, and ban-risk context with dated screenshots—not developer patches or private binaries.`,
+            'We are not endorsed by the game publisher or any anti-cheat vendor. Vendor licenses ship only after you finish payment on the affiliate checkout bridge.',
           ],
         },
         {
@@ -450,8 +439,8 @@ export const en: Translations = {
           heading: 'Proof we show shoppers',
           paragraphs: [
             'Each module page links to full-resolution stills with alt text describing what is visible—distance readouts, loot filters, menu tabs, and indoor breach lighting.',
-            'We list monthly and lifetime figures in the hero ($35 / $150) as previews; the vendor checkout shows the binding USD total.',
-            'When Embark ships a lighting or UI change, we replace stills and adjust copy instead of leaving outdated claims live.',
+            'We list monthly and lifetime figures in the hero (TBD / TBD) as previews; the vendor checkout shows the binding USD total.',
+            'When the game publisher ships a lighting or UI change, we replace stills and adjust copy instead of leaving outdated claims live.',
           ],
         },
         {
@@ -480,7 +469,7 @@ export const en: Translations = {
         {
           heading: 'Publisher identity',
           paragraphs: [
-            'About ARC Cheats documents who publishes arc-cheats.net, how we earn from affiliate checkout, and which modules we screenshot on PC test rigs.',
+            `About ${PLACEHOLDER_COPY.siteName} documents who publishes ${SITE_DOMAIN}, how we earn from affiliate checkout, and which modules we screenshot on test rigs.`,
             'We are a publisher of independent product guides—not a game studio, anti-cheat vendor, or license reseller.',
           ],
         },
@@ -495,7 +484,7 @@ export const en: Translations = {
           paragraphs: [
             'Anonymous analytics may record page views, referrers, and device class so we know which guides load on phones versus desktops.',
             'Support email collects only what you send: address, subject, body, and attachments you choose to include.',
-            'Checkout partners receive order data when you complete payment on their site; we do not store full card numbers on arc-cheats.net.',
+            `Checkout partners receive order data when you complete payment on their site; we do not store full card numbers on ${SITE_DOMAIN}.`,
           ],
         },
         {
@@ -516,7 +505,7 @@ export const en: Translations = {
         {
           heading: 'Plan previews versus checkout',
           paragraphs: [
-            'Homepage copy may cite $35 monthly or $150 lifetime figures as budgeting previews only.',
+            'Homepage copy may cite TBD monthly or TBD lifetime figures as budgeting previews only.',
             'Payment instruments, billing ZIP, and tax lines are collected on the vendor cart, not on this domain.',
           ],
         },
@@ -525,13 +514,13 @@ export const en: Translations = {
           paragraphs: [
             'Use a direct vendor URL instead of affiliate links if you prefer not to attribute the sale.',
             'Browser extensions and DNS filters can block analytics scripts; core guide pages remain readable without them.',
-            'Email support@arc-cheats.net to request deletion of a message you sent by mistake, subject to backup retention limits.',
+            `Email support@${SITE_DOMAIN} to request deletion of a message you sent by mistake, subject to backup retention limits.`,
           ],
         },
         {
           heading: 'Children and regional notices',
           paragraphs: [
-            'This site targets adult PC shoppers researching Arc Raiders modules.',
+            'This site targets adult PC shoppers researching your product modules.',
             'Visitors outside the United States should read vendor privacy policies in their jurisdiction before checkout.',
           ],
         },
@@ -546,7 +535,7 @@ export const en: Translations = {
         {
           heading: 'Checkout proof we do not store',
           paragraphs: [
-            'We do not cache card numbers, CVV codes, or vendor passwords on arc-cheats.net servers.',
+            `We do not cache card numbers, CVV codes, or vendor passwords on ${SITE_DOMAIN} servers.`,
             'Screenshot attachments you email for corrections are deleted after the guide is updated unless you ask us to retain them for an open ticket.',
           ],
         },
@@ -567,7 +556,7 @@ export const en: Translations = {
         {
           heading: 'Offers shown in copy',
           paragraphs: [
-            'Plan previews such as $35 monthly or $150 lifetime are not binding quotes until the vendor cart displays the total.',
+            'Plan previews such as TBD monthly or TBD lifetime are not binding quotes until the vendor cart displays the total.',
             'Optional DMA or HWID utilities bill separately when listed in your cart; refunds follow that SKU’s vendor policy.',
           ],
         },
@@ -582,7 +571,7 @@ export const en: Translations = {
           heading: 'Acceptable use of guides',
           paragraphs: [
             'Do not scrape automated traffic through checkout bridges in ways that mimic fraud checks.',
-            'Do not imply arc-cheats.net endorses ban evasion; read the ban primer for enforcement facts.',
+            `Do not imply ${SITE_DOMAIN} endorses ban evasion; read the support article for enforcement facts.`,
           ],
         },
         {
@@ -615,7 +604,7 @@ export const en: Translations = {
         {
           heading: 'Offers referenced in guides',
           paragraphs: [
-            'Preview prices such as $35 monthly or $150 lifetime appear in hero and FAQ copy only.',
+            'Preview prices such as TBD monthly or TBD lifetime appear in hero and FAQ copy only.',
             'Coupons, bundles, and regional tax are applied on the vendor cart—the figures here are not invoices.',
             'Optional SKUs (DMA, HWID utilities) are governed by the refund paragraph on that line item.',
           ],

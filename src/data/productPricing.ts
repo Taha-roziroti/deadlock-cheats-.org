@@ -1,5 +1,5 @@
 /** Single source of truth for monthly access length (FAQ and plan selector). Matches Zadeyo listing. */
-export const MONTHLY_ACCESS_DAYS = 31;
+export const MONTHLY_ACCESS_DAYS = 30;
 
 export type ProductPlanId = 'monthly' | 'lifetime' | 'onetime';
 
@@ -33,8 +33,8 @@ const cloudDmaPlans: ProductPlan[] = [
   {
     id: 'lifetime',
     label: 'Lifetime license',
-    priceUsd: 0,
-    priceNote: 'USD · license only (see add-ons)',
+    priceUsd: 50,
+    priceNote: 'USD · Cloud DMA license only; GREENWARD, Static Server, and AWS are separate',
   },
 ];
 

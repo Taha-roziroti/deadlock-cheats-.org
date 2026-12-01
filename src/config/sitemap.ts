@@ -26,6 +26,16 @@ function pathnameFromUrl(url: string): string {
 export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
   const path = pathnameFromUrl(item.url);
 
+  const indexable = new Set([
+    '/',
+    '/fragpunk-cheats-pricing/',
+    '/features/',
+    '/cloud-dma/',
+    '/system-requirements/',
+    '/faq/',
+  ]);
+  if (!indexable.has(path)) return undefined;
+
   if (path.includes('/404') || path.startsWith('/go/') || path.includes('/rss.xml')) {
     return undefined;
   }
@@ -44,7 +54,7 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
 
   if (
     path.startsWith('/products/') &&
-    path !== '/products/dota-2-cheats/hwid-spoofer/'
+    path !== '/products/fragpunk-cheats/hwid-spoofer/'
   ) {
     return undefined;
   }
@@ -54,6 +64,24 @@ export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
   if (path === '/') {
     item.priority = 1;
     item.changefreq = 'weekly';
+    return item;
+  }
+
+  if (path === '/fragpunk-cheats-pricing/' || path === '/features/') {
+    item.priority = 0.9;
+    item.changefreq = 'weekly';
+    return item;
+  }
+
+  if (path === '/cloud-dma/' || path === '/system-requirements/') {
+    item.priority = 0.8;
+    item.changefreq = 'monthly';
+    return item;
+  }
+
+  if (path === '/faq/') {
+    item.priority = 0.7;
+    item.changefreq = 'monthly';
     return item;
   }
 

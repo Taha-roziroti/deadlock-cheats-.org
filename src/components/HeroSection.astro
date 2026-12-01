@@ -4,10 +4,8 @@ import { PRIMARY_CHECKOUT_PATH } from '../config/checkout';
 import { heroSlides } from '../data/landingData';
 import { compatibilityIcons, heroStatIcons, heroStatusPills } from '../data/sectionIcons';
 import ImageSlider from './ImageSlider.astro';
-import ResponsiveImage from './ResponsiveImage.astro';
 import { HERO_SECTION_BACKGROUND } from '../data/showcaseImages';
 import { HERO_BACKGROUND_ALT } from '../utils/imageAlt';
-import { HERO_IMAGE_WIDTHS } from '../utils/responsiveImage';
 import Icon from './icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
 import { Badge } from '@/components/starwind/badge';
@@ -29,16 +27,15 @@ const heroMarqueePills = [
   aria-labelledby="hero-title"
 >
   <div class="pointer-events-none absolute inset-0" aria-hidden="true">
-    <ResponsiveImage
+    <img
       src={HERO_SECTION_BACKGROUND}
       alt={HERO_BACKGROUND_ALT}
-      width={1024}
-      height={576}
-      widths={HERO_IMAGE_WIDTHS}
-      sizes="100vw"
+      width={3840}
+      height={2160}
       loading="eager"
-      fetchPriority="high"
-      class="absolute inset-0 h-full w-full object-cover object-[center_38%] brightness-[0.92] saturate-[1.12]"
+      decoding="async"
+      fetchpriority="high"
+      class="absolute inset-0 h-full w-full object-cover object-[center_18%] brightness-[0.92] saturate-[1.12]"
     />
     <div class="absolute inset-0 bg-background/40" />
     <div
@@ -77,7 +74,7 @@ const heroMarqueePills = [
           </Button>
           <Button
             as="a"
-            href="/arc-raiders-account-vs-hardware-ban/"
+            href="/fragpunk-cheats-pricing/"
             variant="secondary"
             size="lg"
             class="rounded-xl"
@@ -85,6 +82,9 @@ const heroMarqueePills = [
             {h.ctaDiscord}
           </Button>
         </div>
+        <p class="max-w-xl text-xs leading-relaxed text-muted-foreground">
+          Affiliate disclosure: some checkout links are paid referrals. This site is independent and is not operated or endorsed by FragPunk.
+        </p>
       </div>
 
       <div class="mx-auto flex w-full max-w-xl flex-col items-center gap-5 lg:mx-0 lg:max-w-none lg:items-end">

@@ -50,3 +50,24 @@ export function faqItemsFromMarkdown(body: string): MarkdownFaqItem[] {
 
   return items;
 }
+
+/** Parse `### N. Question?` blocks from raw MD bodies (e.g. FAQ page). */
+export function faqItemsFromNumberedHeadings(body: string): MarkdownFaqItem[] {
+  const sections = body.split(/^###\s+\d+\.\s+/m);
+  if (sections.length <= 1) return [];
+
+  const items: MarkdownFaqItem[] = [];
+
+  for (let i = 1; i < sections.length; i++) {
+    const block = sections[i] ?? '';
+    const firstBreak = block.indexOf('\n');
+    const q = (firstBreak >= 0 ? block.slice(0, firstBreak) : block).trim();
+    let a = (firstBreak >= 0 ? block.slice(firstBreak + 1) : '').trim();
+    const nextH2 = a.search(/^##\s/m);
+    if (nextH2 >= 0) a = a.slice(0, nextH2).trim();
+    a = a.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\s+/g, ' ').trim();
+    if (q && a) items.push({ q, a });
+  }
+
+  return items;
+}

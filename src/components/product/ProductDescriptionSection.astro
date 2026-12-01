@@ -27,7 +27,9 @@ const { overviewTitle, blocks, showToggle } = Astro.props;
       title={overviewTitle ?? 'Product description'}
       desc="How this build fits ranked, Turbo, and patch-day workflows."
       titleId="product-description-title"
+      titleAs="h2"
       wide
+      motionReveal="up"
     />
 
     <div class:list={['desc-wrap product-detail__narrow mt-8', showToggle && 'collapsible']} data-desc-wrap>

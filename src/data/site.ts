@@ -16,36 +16,45 @@ export const TITLE_PREFIX = PLACEHOLDER_COPY.title;
 export const PRODUCT_ID = `${SITE_URL}/#product`;
 
 export const SITE_PURPOSE =
-  'Independent ARC Raiders guides, showcase screenshots, and named checkout bridges on arc-cheats.net.';
+  'Independent FragPunk product guides, in-game showcase screenshots, and affiliate checkout bridges for Windows PC shoppers.';
 
 export const SITE_ABOUT = ['Product guides', 'Feature pages', 'Checkout paths', 'Support', 'Windows PC'] as const;
 
 export const LISTED_PRICES = {
-  monthlyUsd: 35,
-  lifetimeUsd: 150,
+  monthlyUsd: 0,
+  lifetimeUsd: 0,
   cloudDmaLifetimeUsd: 0,
 } as const;
 
 export const SEO_ROUTE_INTENTS: Record<string, string> = {
-  '/': 'arc raiders cheats, esp, aimbot, plans',
-  '/arc-raiders-esp/': 'arc raiders esp, player esp, loot esp, container esp',
-  '/arc-raiders-aimbot/': 'arc raiders aimbot, fov, smoothing',
-  '/arc-raiders-account-vs-hardware-ban/': 'arc raiders account ban, hardware ban, hwid ban',
-  '/faq/': 'arc raiders cheats faq, checkout',
-  '/support/': 'arc raiders support, checkout help',
+  '/': 'FragPunk cheats',
+  '/fragpunk-cheats-pricing/': 'FragPunk cheats price',
+  '/features/': 'FragPunk cheat features',
+  '/cloud-dma/': 'FragPunk Cloud DMA',
+  '/system-requirements/': 'FragPunk cheat requirements',
+  '/faq/': 'FragPunk cheat updates',
 };
 
 export { INDEXABLE_MONEY_ROUTES } from '../../config/site.mjs';
 
+const og = (file: string) => `/og/${file}`;
+
 export const OG_IMAGES: Record<string, string> = {
-  '/': '/og/home.jpg',
-  '/arc-raiders-esp/': '/og/home.jpg',
-  '/arc-raiders-aimbot/': '/og/default.jpg',
-  '/arc-raiders-account-vs-hardware-ban/': '/og/pricing.jpg',
-  '/faq/': '/og/faq.jpg',
-  '/guides/system-requirements/': '/og/requirements.jpg',
-  '/guides/cloud-dma-setup/': '/og/cloud-dma-setup.jpg',
-  default: '/og/default.jpg',
+  '/': og('home.jpg'),
+  '/fragpunk-cheats-pricing/': og('pricing.jpg'),
+  '/features/': og('default.jpg'),
+  '/cloud-dma/': og('cloud-dma.jpg'),
+  '/system-requirements/': og('requirements.jpg'),
+  '/faq/': og('faq.jpg'),
+  '/fragpunk-esp/': og('default.jpg'),
+  '/fragpunk-aimbot/': og('default.jpg'),
+  '/fragpunk-triggerbot/': og('default.jpg'),
+  '/fragpunk-competitive/': og('default.jpg'),
+  '/best-fragpunk-cheats/': og('pricing.jpg'),
+  '/cloud-dma-fragpunk/': og('cloud-dma.jpg'),
+  '/guides/system-requirements/': og('requirements.jpg'),
+  '/guides/cloud-dma-setup/': og('cloud-dma-setup.jpg'),
+  default: og('default.jpg'),
 };
 
 export function ogImageForPath(pathname: string): string {
@@ -55,22 +64,35 @@ export function ogImageForPath(pathname: string): string {
 
 export const SITEMAP_IMAGES = buildSitemapImages(SITE_URL) as Record<string, { loc: string; title: string }[]>;
 
+/**
+ * Legacy keyword paths → canonical FragPunk routes (sync with scripts/verify-redirects.mjs).
+ * Canonical Cloud DMA guide: /cloud-dma/ (not /cloud-dma-fragpunk/).
+ */
 export const KEYWORD_REDIRECTS: [string, string][] = [
-  ['/pricing', '/#products'],
-  ['/pricing/', '/#products'],
-  ['/arena-breakout-infinite-esp/', '/arc-raiders-esp/'],
-  ['/arena-breakout-infinite-aimbot/', '/arc-raiders-aimbot/'],
-  ['/dota-2-maphack/', '/arc-raiders-esp/'],
-  ['/dota-2-hero-esp/', '/arc-raiders-esp/'],
-  ['/dota-2-scripts/', '/arc-raiders-aimbot/'],
-  ['/dota-2-cheats-review/', '/arc-raiders-account-vs-hardware-ban/'],
-  ['/arena-breakout-infinite-cheats-pricing/', '/#products'],
-  ['/cloud-dma-for-arena-breakout-infinite/', '/'],
-  ['/arena-breakout-infinite-hwid-spoofer/', '/products/dota-2-cheats/hwid-spoofer/'],
-  ['/cloud-dma/', '/'],
-  ['/hwid-spoofer/', '/products/dota-2-cheats/hwid-spoofer/'],
+  ['/pricing', '/fragpunk-cheats-pricing/'],
+  ['/pricing/', '/fragpunk-cheats-pricing/'],
+  ['/hwid-spoofer', '/'],
+  ['/hwid-spoofer/', '/'],
+  ['/guides/borderlands-3-cheat-system-requirements', '/system-requirements/'],
+  ['/guides/borderlands-3-cheat-system-requirements/', '/system-requirements/'],
+  ['/cloud-dma-setup', '/cloud-dma/'],
+  ['/cloud-dma-setup/', '/cloud-dma/'],
+  ['/guides/cloud-dma-setup', '/cloud-dma/'],
+  ['/guides/cloud-dma-setup/', '/cloud-dma/'],
   ['/sitemap-index.xml', '/sitemap.xml'],
   ['/sitemap-0.xml', '/sitemap.xml'],
-  ['/dota-2-vac-ban-risk', '/arc-raiders-account-vs-hardware-ban/'],
-  ['/dota-2-vac-ban-risk/', '/arc-raiders-account-vs-hardware-ban/'],
+  ['/dota-2-vac-ban-risk', '/fragpunk-cheats-pricing/'],
+  ['/dota-2-vac-ban-risk/', '/fragpunk-cheats-pricing/'],
+  ['/dota-2-maphack', '/features/'],
+  ['/dota-2-maphack/', '/features/'],
+  ['/dota-2-hero-esp', '/features/'],
+  ['/dota-2-hero-esp/', '/features/'],
+  ['/dota-2-scripts', '/features/'],
+  ['/dota-2-scripts/', '/features/'],
+  ['/dota-2-cheats-review', '/fragpunk-cheats-pricing/'],
+  ['/dota-2-cheats-review/', '/fragpunk-cheats-pricing/'],
+  ['/arena-breakout-infinite-esp/', '/features/'],
+  ['/arena-breakout-infinite-aimbot/', '/features/'],
+  ['/arc-raiders-esp/', '/features/'],
+  ['/arc-raiders-aimbot/', '/features/'],
 ];

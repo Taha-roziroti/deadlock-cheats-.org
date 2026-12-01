@@ -57,7 +57,7 @@ export interface ProductPage {
   relatedBlogSlugs: string[];
 }
 
-const productBase = '/products/dota-2-cheats/';
+const productBase = '/products/fragpunk-cheats/';
 
 const showcaseSlide = (index: number): ProductSlide => {
   const s = SHOWCASE_SHOTS[index % SHOWCASE_SHOTS.length]!;
@@ -68,6 +68,25 @@ const showcaseSlide = (index: number): ProductSlide => {
     captionDesc: s.captionDesc ?? s.alt,
   };
 };
+
+/** Per-SKU carousel — avoid repeating the homepage hero slider (indices 0–3). */
+const TIER_PRODUCT_GALLERY: Record<string, number[]> = {
+  elite: [8, 9, 10],
+};
+
+const UTILITY_PRODUCT_GALLERY: Record<string, number[]> = {
+  'hwid-spoofer': [5, 6, 11],
+};
+
+function galleryForSlug(slug: string, kind: 'tier' | 'utility'): ProductSlide[] {
+  const indices =
+    (kind === 'tier' ? TIER_PRODUCT_GALLERY[slug] : UTILITY_PRODUCT_GALLERY[slug]) ?? [
+      1,
+      5,
+      7,
+    ];
+  return indices.map((i) => showcaseSlide(i));
+}
 
 const placeholderParagraphs = [
   'Overview placeholder — describe what this product offers when your listing is ready.',
@@ -115,11 +134,13 @@ function buildTierPages(): ProductPage[] {
       more: cheat.more,
       variant: cheat.variant,
       buyUrl: checkoutForSlug(slug),
-      images: [showcaseSlide(0), showcaseSlide(1)],
+      images: galleryForSlug(slug, 'tier'),
       overview: { title: `${cheat.title} overview`, paragraphs: placeholderParagraphs },
       acquisition: acquisitionFor(cheat.title),
-      goodToKnow: 'Placeholder good-to-know text — add patch and support guidance here.',
-      limitations: 'Placeholder limitations and risk disclaimer — replace before launch.',
+      goodToKnow:
+        'Loader access is tied to your order email. Check FragPunk patch notes before a ranked session and join Discord if the build flag flips after an update.',
+      limitations:
+        'Third-party tools carry ban and account risk. Use only on accounts you accept losing, and follow the listing’s stated compatibility.',
       fullFeatures: cheat.features,
       systemRequirements: sharedRequirements,
       about: [{ type: 'p', text: 'About section placeholder for tier products.' }],
@@ -151,11 +172,13 @@ function buildUtilityPages(): ProductPage[] {
         features: product.features,
         more: product.more,
         buyUrl: checkoutForSlug(slug),
-        images: [showcaseSlide(2)],
+        images: galleryForSlug(slug, 'utility'),
         overview: { title: `${product.title} overview`, paragraphs: placeholderParagraphs },
         acquisition: acquisitionFor(product.title),
-        goodToKnow: 'Placeholder good-to-know text for utility products.',
-        limitations: 'Placeholder limitations for utility products.',
+        goodToKnow:
+          'Utility modules follow the same patch-day rules as the main build—confirm the SKU matches your FragPunk client before checkout.',
+        limitations:
+          'Cosmetic or convenience utilities do not remove ban risk. Read the SKU notes on pricing before buying.',
         fullFeatures: product.features,
         systemRequirements: sharedRequirements,
         body: sharedBody,
@@ -182,8 +205,6 @@ export function getAllProductSlugs() {
 export function getAllCheatSlugs() {
   return cheatPages.map((p) => p.slug);
 }
-
-export const heroSlides: ProductSlide[] = [showcaseSlide(0), showcaseSlide(1), showcaseSlide(2)];
 
 export const productHub = {
   path: productBase,

@@ -1,0 +1,21 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { itemListSchema } from '../../utils/schema';
+
+const extraJsonLd = [
+  itemListSchema([
+    { name: 'FragPunk cheats — 30 days — $35', url: '/go/main-product/' },
+    { name: 'FragPunk cheats — lifetime — $150', url: '/go/main-product/' },
+    { name: 'FragPunk Cloud DMA — lifetime — $50', url: '/go/cloud-dma/' },
+  ]),
+];
+---
+
+<MarkdownSeoPage
+  id="fragpunk-cheats-pricing"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Pricing', path: '/fragpunk-cheats-pricing/' },
+  ]}
+  extraJsonLd={extraJsonLd}
+/>

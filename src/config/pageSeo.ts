@@ -1,6 +1,6 @@
 /**
  * Central titles/descriptions (mirrors content/pages frontmatter).
- * Length targets: title 50–60 chars (external audits), description 110–165 chars (verify-seo.mjs).
+ * Length targets: title ≤60 chars, description ≤155 chars (verify-seo.mjs).
  */
 
 export interface PageSeoEntry {
@@ -10,79 +10,119 @@ export interface PageSeoEntry {
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'Arc Raiders Cheats | ESP, Aimbot & Feature Details',
+    title: 'FragPunk Cheats for PC | Features & Access',
     description:
-      'Compare Arc Raiders ESP, aimbot options, system requirements, and current plans. Review the full feature list before choosing an access option.',
+      'Explore the FragPunk cheat feature set, PC requirements, and current access options. Review the details and view the available offer.',
   },
-  '/arc-raiders-esp/': {
-    title: 'Arc Raiders ESP Guide | Player, Loot & Container Markers',
+  '/fragpunk-cheats-pricing/': {
+    title: 'FragPunk Cheats Price | Monthly & Lifetime',
     description:
-      'See Arc Raiders ESP: player overlays, loot filters, containers, ARC markers and extraction points. Compare features before checkout.',
+      'Compare the 30-day and lifetime FragPunk cheat options, plus the separate Cloud DMA cost. Check current pricing before you buy.',
   },
-  '/arc-raiders-aimbot/': {
-    title: 'Arc Raiders Aimbot Guide | FOV, Features & Plan Facts',
+  '/features/': {
+    title: 'FragPunk Cheat Features | Aimbot, ESP & Radar',
     description:
-      'Review Arc Raiders aimbot controls, including FOV, smoothing, speed, stickiness and visibility checks. See the feature list and current plan details.',
+      'See how the FragPunk aimbot, player ESP, 2D radar, recoil settings, and overlay options are presented. Review the full feature list.',
   },
-  '/arc-raiders-account-vs-hardware-ban/': {
-    title: 'Arc Raiders Hardware Ban Guide | Account vs Device Ban',
+  '/cloud-dma/': {
+    title: 'FragPunk Cloud DMA | Setup & Requirements',
     description:
-      'Learn how Arc Raiders account and hardware bans differ, review official enforcement details, and check the facts before contacting support.',
+      'See what Cloud DMA does for FragPunk, its single-PC Hyper-V setup, required components, and current listed price. Check compatibility first.',
   },
-  '/dota-2-scripts/': {
-    title: 'ARC Raiders HUD Tools: Timers, Breach & Indoor ESP',
+  '/system-requirements/': {
+    title: 'FragPunk Cheat Requirements | Windows 10 & 11',
     description:
-      'HUD and indoor assist screenshots for ARC Raiders, including breach lighting and timer overlays. Pair visuals with your vendor feature list.',
+      'Check the listed Windows 10/11, security, virtualization, and memory requirements for the FragPunk product before purchase.',
+  },
+  '/fragpunk-aimbot/': {
+    title: 'Fragpunk Aimbot | Placeholder Feature Page',
+    description:
+      'Placeholder aimbot route for Fragpunk. Add listed settings, screenshots, and checkout context before launch.',
+  },
+  '/fragpunk-esp/': {
+    title: 'Fragpunk ESP | Placeholder Feature Page',
+    description:
+      'Placeholder ESP route for Fragpunk. Add overlay details, screenshot slots, and requirements before launch.',
+  },
+  '/fragpunk-triggerbot/': {
+    title: 'Fragpunk Triggerbot | Placeholder Feature Page',
+    description:
+      'Placeholder triggerbot route for Fragpunk. Replace with real module copy and imagery when ready.',
+  },
+  '/fragpunk-competitive/': {
+    title: 'Fragpunk Competitive | Placeholder Variant Page',
+    description:
+      'Placeholder competitive or ranked variant page for Fragpunk listings. Add vendor notes and imagery later.',
+  },
+  '/best-fragpunk-cheats/': {
+    title: 'Best Fragpunk Cheats | Placeholder Compare Page',
+    description:
+      'Placeholder comparison page for Fragpunk plans and modules. Add tables, screenshots, and pricing before launch.',
+  },
+  '/cloud-dma-fragpunk/': {
+    title: 'Cloud DMA for Fragpunk | Placeholder Setup Page',
+    description:
+      'Placeholder Cloud DMA guide for Fragpunk. Document Hyper-V requirements and add diagrams when ready.',
   },
   '/faq/': {
-    title: 'ARC Raiders Cheats FAQ | Plans, Checkout & DMA Help',
+    title: 'FragPunk Cheat Updates & FAQ | Support',
     description:
-      'FAQ for ARC Raiders plans, Cloud DMA add-ons, HWID utilities, and how checkout routes through the on-site product picker.',
+      'Find answers about FragPunk cheat updates, supported clients, setup questions, requirements, and where to get product support.',
   },
   '/support/': {
-    title: 'ARC Raiders Support | Checkout, License & Setup Help',
+    title: 'FragPunk Cheat Support | Orders & Setup Help',
     description:
-      'Support channels for ARC Raiders orders, license delivery, and Windows setup via email, FAQ, and setup guides.',
+      'Get help with FragPunk checkout links, Cloud DMA setup context, Windows requirements, and where to contact the vendor after purchase.',
   },
   '/about/': {
-    title: 'About ARC Cheats | Independent Product Guide Publisher',
+    title: 'About FragPunk Cheat | Guides & Affiliate Disclosure',
     description:
-      'How arc-cheats.net publishes independent ARC Raiders guides, screenshots, and affiliate checkout paths for informed PC shoppers.',
+      'Learn who publishes FragPunk cheat guides on this domain, how showcase screenshots are used, and how affiliate checkout bridges work.',
   },
   '/guides/system-requirements/': {
-    title: 'ARC Raiders PC Requirements Guide | Win 10/11 64-bit',
+    title: 'Fragpunk PC Requirements | Placeholder',
     description:
-      'Windows PC requirements checklist for ARC Raiders modules, with gameplay stills showing HUD load. Confirm CPU, RAM, and GPU before purchase.',
+      'Placeholder Windows checklist for Fragpunk modules. Add CPU, RAM, and GPU notes before launch.',
   },
   '/guides/cloud-dma-setup/': {
-    title: 'Arc Raiders Cloud DMA Setup Guide | Windows PC Steps',
+    title: 'Cloud DMA Setup Guide | Placeholder',
     description:
-      'Cloud DMA preparation guide with indoor breach screenshots. Hyper-V and firmware steps belong here after vendor documentation is wired in.',
+      'Legacy setup route — see Cloud DMA for Fragpunk for current infrastructure placeholders.',
   },
   '/privacy/': {
-    title: 'Privacy Policy | Analytics, Email & Checkout Records',
+    title: 'Privacy Policy | FragPunk Cheat Site Data Use',
     description:
-      'Privacy policy for arc-cheats.net covering analytics, support email, and checkout partner data when you contact us or complete an order.',
+      'How fragpunk-cheat.com uses analytics, support email, cookies on affiliate checkout, and static showcase images. Vendor carts have separate policies.',
   },
   '/terms/': {
-    title: 'Terms of Service | Licenses, Pricing & Refund Rules',
+    title: 'Terms of Service | FragPunk Cheat Site Guides',
     description:
-      'Terms and acceptable-use notes for plans listed on arc-cheats.net. Vendor checkout terms apply when you complete a purchase.',
+      'Terms for using FragPunk product guides and affiliate checkout on this domain. Binding license and refund rules apply on the vendor checkout page.',
   },
   '/contact/': {
-    title: 'Contact ARC Cheats Support | Orders & License Help',
+    title: 'Contact Fragpunk Cheat Support | Placeholder',
     description:
-      'Contact arc-cheats.net for order questions, license delivery, and Windows setup help before you open vendor checkout.',
+      'Placeholder contact page for Fragpunk order questions and setup help before vendor checkout.',
   },
   '/blog/': {
-    title: 'ARC Cheats Blog | Arc Raiders Guides & Patch Notes',
+    title: 'Fragpunk Cheat Blog | Placeholder',
     description:
-      'Editorial notes on Arc Raiders modules, screenshot updates, and checkout changes published on arc-cheats.net for US PC shoppers.',
+      'Blog shell for Fragpunk editorial notes. Posts appear when you add entries in src/data/blog/posts.ts.',
   },
   '/forum/': {
-    title: 'ARC Cheats Forum | Arc Raiders Community Q&A Pages',
+    title: 'Fragpunk Cheat Forum | Placeholder',
     description:
-      'Community-style Q&A indexed from site guides: plans, ESP proof stills, and where vendor support handles licenses.',
+      'Forum shell with placeholder threads. Replace with real Fragpunk community topics when you launch.',
+  },
+  '/products/fragpunk-cheats/': {
+    title: 'Fragpunk Products | Placeholder Catalog',
+    description:
+      'Placeholder catalog for Fragpunk tiers and utilities. Wire SKUs, checkout bridges, and screenshots before launch.',
+  },
+  '/products/fragpunk-cheats/utilities/': {
+    title: 'Fragpunk Utilities | Placeholder Compare',
+    description:
+      'Placeholder utility comparison for HWID and add-on SKUs. Add Fragpunk use cases before launch.',
   },
 };
 

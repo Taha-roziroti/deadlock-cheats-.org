@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CheckoutProductChooser from '../../components/checkout/CheckoutProductChooser.astro';
+import { GO_CHECKOUT_INTRO } from '../../data/checkoutChooserIntro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 ---
 
@@ -24,7 +25,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
         </p>
       </header>
       <div class="mt-8">
-        <CheckoutProductChooser />
+        <CheckoutProductChooser intro={GO_CHECKOUT_INTRO} />
       </div>
     </div>
   </article>

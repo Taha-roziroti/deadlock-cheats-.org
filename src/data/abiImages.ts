@@ -12,9 +12,11 @@ export const ABI_HERO_SLIDES: ProductSlide[] = SHOWCASE_SHOTS.slice(0, 6).map((s
 
 export const ABI_GALLERY = SHOWCASE_SHOTS.map((s) => ({ src: s.src, alt: s.alt }));
 
-/** Feature-page hero previews (must match `src` in showcaseImages). */
+/** One unique hero still per guide — must not repeat inline figures on the same URL. */
 export const ABI_PAGE_PREVIEW: Record<string, string> = {
-  '/arc-raiders-esp/': SHOWCASE_SHOTS[1]!.src,
-  '/arc-raiders-aimbot/': SHOWCASE_SHOTS[2]!.src,
-  '/arc-raiders-account-vs-hardware-ban/': SHOWCASE_SHOTS[5]!.src,
+  '/features/': SHOWCASE_SHOTS[8]!.src,
+  '/fragpunk-cheats-pricing/': SHOWCASE_SHOTS[9]!.src,
+  '/cloud-dma/': SHOWCASE_SHOTS[10]!.src,
+  '/system-requirements/': SHOWCASE_SHOTS[5]!.src,
+  '/faq/': SHOWCASE_SHOTS[7]!.src,
 };

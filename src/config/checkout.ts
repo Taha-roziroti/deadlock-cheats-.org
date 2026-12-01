@@ -52,12 +52,12 @@ export function checkoutForSlug(slug: string): string {
       return checkoutPath('hwidSpoofer');
     case 'cloud-dma':
       return checkoutPath('cloudDma');
-    case 'lite':
-    case 'pro':
-    case 'elite':
     case 'main-product':
     case 'borderlands-3':
       return checkoutPath('mainProduct');
+    case 'lite':
+    case 'pro':
+    case 'elite':
     case 'unlock-all':
     case 'ugc':
     case 'account-recovery':
@@ -110,10 +110,10 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('ugc');
   }
   if (
-    href.includes('%2Fproducts%2Farc-raiders') ||
-    href.includes('/products/arc-raiders') ||
-    href.includes('%2Fproducts%2Fdota-2') ||
-    href.includes('/products/dota-2')
+    href.includes('%2Fproducts%2Ffragpunk') ||
+    href.includes('/products/fragpunk') ||
+    href.includes('fragpunk-novaxware') ||
+    (href.includes('/go/TAHA') && href.includes('sf=zadeyo'))
   ) {
     return checkoutPath('mainProduct');
   }

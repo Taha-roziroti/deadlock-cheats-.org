@@ -18,8 +18,8 @@ const { overview, acquisition, buyUrl } = Astro.props;
 
 <div class="grid gap-10 lg:grid-cols-2">
   <div class="space-y-4 text-left">
-    <p class="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Overview</p>
-    <h1 class="text-3xl font-bold uppercase md:text-4xl">{overview.title}</h1>
+    <p class="text-xs font-medium text-muted-foreground">Overview</p>
+    <h1 class="text-3xl font-semibold normal-case leading-tight md:text-4xl">{overview.title}</h1>
     {overview.paragraphs.map((p) => (
       <p class="text-muted-foreground leading-relaxed">{p}</p>
     ))}
@@ -27,7 +27,7 @@ const { overview, acquisition, buyUrl } = Astro.props;
 
   <Card>
     <CardHeader>
-      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Acquisition</p>
+      <p class="text-xs font-medium text-muted-foreground">Acquisition</p>
       <CardTitle class="normal-case">{acquisition.title}</CardTitle>
     </CardHeader>
     <CardContent class="space-y-6">

@@ -7,15 +7,27 @@ import { MAIN_PRODUCT_CHECKOUT, mainProductOffers } from '../data/productCatalog
 import { PRODUCT_ID, ogImageForPath } from '../data/site';
 import { PLACEHOLDER_COPY } from '../data/placeholders';
 import { PRIMARY_SHOWCASE_IMAGE } from '../data/showcaseImages';
-import { faqPageSchemaFromPairs, productSchema } from '../utils/schema';
+import { collectionPageSchema, faqPageSchemaFromPairs, itemListSchema, productSchema } from '../utils/schema';
 import { faqItemsFromMarkdown } from '../utils/markdownFaq';
 import { HERO_SECTION_LCP_PRELOAD } from '../data/showcaseImages';
 
-const homeEntry = await loadContentPage('index');
+const homeEntry = await loadContentPage('home');
 const home = homeEntry.data as { title: string; description: string; slug: string };
 const homeFaqs = faqItemsFromMarkdown(homeEntry.body);
 
 const jsonLd = [
+  collectionPageSchema({
+    name: home.title,
+    description: home.description,
+    url: '/',
+  }),
+  itemListSchema([
+    { name: 'FragPunk cheat pricing', url: '/fragpunk-cheats-pricing/' },
+    { name: 'FragPunk cheat features', url: '/features/' },
+    { name: 'FragPunk Cloud DMA', url: '/cloud-dma/' },
+    { name: 'FragPunk cheat requirements', url: '/system-requirements/' },
+    { name: 'FragPunk cheat updates', url: '/faq/' },
+  ]),
   productSchema({
     name: PLACEHOLDER_COPY.productName,
     description: home.description,

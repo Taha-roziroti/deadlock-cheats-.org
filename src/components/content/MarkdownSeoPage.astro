@@ -11,9 +11,10 @@ import { loadContentPage } from '../../utils/loadContentPage';
 import { injectAffiliateLinks, checkoutPanelProductId, checkoutProductForSlug } from '../../utils/affiliateLinks';
 import { breadcrumbSchema, faqPageSchemaFromPairs, webPageSchema } from '../../utils/schema';
 import { SITE_NAME, ogImageForPath } from '../../data/site';
-import { faqItemsFromMarkdown } from '../../utils/markdownFaq';
+import { faqItemsFromMarkdown, faqItemsFromNumberedHeadings } from '../../utils/markdownFaq';
 import { productJsonLdForRoute } from '../../utils/productPageJsonLd';
 import { ABI_PAGE_PREVIEW } from '../../data/abiImages';
+import { checkoutChooserIntroForSlug } from '../../data/checkoutChooserIntro';
 import { SHOWCASE_SHOTS } from '../../data/showcaseImages';
 import ContentHeroImage from './ContentHeroImage.astro';
 
@@ -24,6 +25,7 @@ interface Props {
   showAdditionalCosts?: boolean;
   noindex?: boolean;
   useProductShell?: boolean;
+  extraJsonLd?: Record<string, unknown>[];
 }
 
 const {
@@ -33,6 +35,7 @@ const {
   showAdditionalCosts = false,
   noindex = false,
   useProductShell = true,
+  extraJsonLd = [],
 } = Astro.props;
 
 const entry = await loadContentPage(id);
@@ -55,7 +58,8 @@ const patchedEntry = {
 
 const { Content } = await render(patchedEntry);
 
-const pageFaqs = faqItemsFromMarkdown(entry.body);
+const numberedFaqs = faqItemsFromNumberedHeadings(entry.body);
+const pageFaqs = numberedFaqs.length ? numberedFaqs : faqItemsFromMarkdown(entry.body);
 const productName =
   slug === '/arena-breakout-infinite-cheats-pricing/'
     ? 'Pricing plans (placeholder)'
@@ -66,10 +70,12 @@ const jsonLd = [
   breadcrumbSchema(breadcrumbs),
   ...(productLd ? [productLd] : []),
   ...(pageFaqs.length >= 2 ? [faqPageSchemaFromPairs(pageFaqs)] : []),
+  ...extraJsonLd,
 ];
 const routeOg = ogImageForPath(slug);
 const previewSrc = ABI_PAGE_PREVIEW[slug];
 const previewShot = previewSrc ? SHOWCASE_SHOTS.find((s) => s.src === previewSrc) : undefined;
+const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(slug) : undefined;
 ---
 
 <BaseLayout
@@ -100,7 +106,10 @@ const previewShot = previewSrc ? SHOWCASE_SHOTS.find((s) => s.src === previewSrc
             {showAdditionalCosts ? <AdditionalCostsCallout class="not-prose mt-8" /> : null}
             <div class="not-prose mt-8 lg:hidden">
               {useCheckoutChooser ? (
-                <CheckoutProductChooser defaultProduct="main-product" />
+                <CheckoutProductChooser
+                  defaultProduct="main-product"
+                  intro={checkoutChooserIntro}
+                />
               ) : (
                 <CheckoutDirectPanel product={checkoutProduct} />
               )}
@@ -108,7 +117,10 @@ const previewShot = previewSrc ? SHOWCASE_SHOTS.find((s) => s.src === previewSrc
           </article>
           <div class="hidden lg:block">
             {useCheckoutChooser ? (
-              <CheckoutProductChooser defaultProduct="main-product" />
+              <CheckoutProductChooser
+                defaultProduct="main-product"
+                intro={checkoutChooserIntro}
+              />
             ) : (
               <CheckoutDirectPanel product={checkoutProduct} />
             )}

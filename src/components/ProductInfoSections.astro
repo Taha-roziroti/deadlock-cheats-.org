@@ -57,14 +57,14 @@ const isProductPage = Boolean(overview);
     <Card>
       <CardContent class="grid gap-6 pt-6 md:grid-cols-2">
         <div>
-          <div class="mb-2 flex items-center gap-2 text-xs font-semibold uppercase">
+          <div class="mb-2 flex items-center gap-2 text-xs font-medium text-muted-foreground">
             <Icon name="alert" size={16} />
             Good to know
           </div>
           <p class="text-sm text-muted-foreground">{product.goodToKnow}</p>
         </div>
         <div>
-          <div class="mb-2 flex items-center gap-2 text-xs font-semibold uppercase">
+          <div class="mb-2 flex items-center gap-2 text-xs font-medium text-muted-foreground">
             <Icon name="shield" size={16} />
             Important limitations
           </div>
@@ -120,7 +120,7 @@ const isProductPage = Boolean(overview);
       <Card>
         <CardHeader class="flex-row items-center justify-between space-y-0">
           <div>
-            <p class="text-xs font-semibold uppercase">Included capabilities</p>
+            <p class="text-xs font-medium text-muted-foreground">Included capabilities</p>
             <CardTitle class="text-lg normal-case">Complete feature list</CardTitle>
           </div>
           <Badge>{totalFeatures} total</Badge>

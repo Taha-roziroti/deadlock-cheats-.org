@@ -34,59 +34,101 @@ function link(text: string, href: string): string {
 
 export const siteFaqs: SiteFaqItem[] = [
   {
-    id: 'what-is-site',
-    topic: 'setup',
+    id: 'updates',
+    topic: 'products',
     icon: 'faqStatus',
-    q: `What is ${PLACEHOLDER_COPY.siteName}?`,
-    a: a(`${SITE_DOMAIN} publishes independent ARC Raiders guides, screenshots, and affiliate checkout paths.`),
+    q: 'Where are FragPunk cheat updates published?',
+    a: a(
+      'Update notes come from the vendor changelog, not from this domain. After a FragPunk patch, treat feature descriptions here as stale until the vendor listing matches them. This site does not promise same-day updates.',
+    ),
   },
   {
-    id: 'checkout-flow',
-    topic: 'plans',
-    icon: 'faqAfterBuy',
-    q: 'How does checkout work?',
+    id: 'compatibility',
+    topic: 'setup',
+    icon: 'faqDiscordHelp',
+    q: 'Which Windows versions are listed for FragPunk cheat compatibility?',
     a: a(
-      `Choose ARC Raiders, Cloud DMA, or HWID utilities in the ${link('ARC product picker', PRIMARY_CHECKOUT_PATH)}, then continue to the vendor bridge.`,
+      `Windows 10 and Windows 11 are the listed clients. Details, including virtualization for Cloud DMA, are on the ${link('requirements page', '/system-requirements/')}.`,
     ),
   },
   {
     id: 'pricing-listed',
     topic: 'plans',
     icon: 'faqComparePlans',
-    q: 'What do the listed prices mean?',
-    a: a('Hero metrics list $35 monthly and $150 lifetime—confirm the live total on the vendor checkout before you pay.'),
+    q: 'How much do FragPunk cheats cost?',
+    a: a(
+      `The main package was listed at $35 for 30 days and $150 for lifetime on December 2, 2026. Cloud DMA was listed at $50 and is not included. See ${link('current access options and pricing', '/fragpunk-cheats-pricing/')}.`,
+    ),
+  },
+  {
+    id: 'cloud-dma-separate',
+    topic: 'products',
+    icon: 'faqProductsPage',
+    q: 'Is Cloud DMA included with the main purchase?',
+    a: a(
+      `No. Cloud DMA is a separate license. GREENWARD, Static Server, and AWS are separate again. Read the ${link('FragPunk Cloud DMA licensing page', '/cloud-dma/')} before you add those costs.`,
+    ),
+  },
+  {
+    id: 'checkout-flow',
+    topic: 'plans',
+    icon: 'faqAfterBuy',
+    q: 'How does purchase checkout work?',
+    a: a(
+      `A general buy button opens a ${link('choice between the main package and Cloud DMA', PRIMARY_CHECKOUT_PATH)}. The Cloud DMA page skips that choice and opens the Cloud DMA offer.`,
+    ),
+  },
+  {
+    id: 'features-together',
+    topic: 'products',
+    icon: 'faqProductsPage',
+    q: 'Where are aimbot, ESP, and radar explained?',
+    a: a(
+      `They are one product, so they share the ${link('features page', '/features/')}. This site does not publish separate aimbot or ESP URLs.`,
+    ),
+  },
+  {
+    id: 'hwid',
+    topic: 'safety',
+    icon: 'faqBanRisk',
+    q: 'Do you sell a FragPunk HWID spoofer?',
+    a: a(
+      'No. The hardware-ID utility reviewed for this site does not name FragPunk, so it is not offered as a FragPunk product.',
+    ),
+  },
+  {
+    id: 'support',
+    topic: 'setup',
+    icon: 'faqStatus',
+    q: 'Where do I get FragPunk cheat support?',
+    a: a(
+      `License delivery and reset questions belong to the vendor that takes payment. This site can only correct its own pages. Email ${SITE_DOMAIN} for a broken link or a wrong price, and use the receipt address for order issues.`,
+    ),
   },
   {
     id: 'risk-disclaimer',
     topic: 'safety',
     icon: 'faqBanRisk',
-    q: 'Where is the risk disclaimer?',
+    q: 'Can you guarantee I will not be banned?',
     a: a(
-      `Risk and publisher context sit on the ${link('Embark Studios ban policy primer', '/arc-raiders-account-vs-hardware-ban/')} and in the legal pages in the footer.`,
+      'No. Cheat software can violate the game terms. FragPunk has publicly reported permanent bans related to cheat use. This site does not promise undetected play, zero bans, or ongoing compatibility.',
     ),
   },
   {
-    id: 'windows-reqs',
-    topic: 'setup',
-    icon: 'faqDiscordHelp',
-    q: 'Where are system requirements documented?',
-    a: a(`Use the ${link('Arc Raiders overlay PC requirements', '/guides/system-requirements/')} before you install overlays.`),
-  },
-  {
-    id: 'feature-pages',
-    topic: 'products',
-    icon: 'faqProductsPage',
-    q: 'Where are features explained?',
+    id: 'affiliate',
+    topic: 'plans',
+    icon: 'faqAfterBuy',
+    q: 'Are the checkout links affiliate links?',
     a: a(
-      `Draft features on ${link('Arc Raiders ESP stills', '/arc-raiders-esp/')}, ${link('aimbot control notes', '/arc-raiders-aimbot/')}, and ${link('Embark ban enforcement primer', '/arc-raiders-account-vs-hardware-ban/')}.`,
+      `${PLACEHOLDER_COPY.siteName} may earn a commission if you buy through the vendor bridge. The listed USD prices are the vendor figures we copied on December 2, 2026. The cart total is the one that matters.`,
     ),
   },
 ];
 
 export const SITE_FAQ_SECTION_COPY = {
   eyebrow: 'FAQ',
-  title: 'Straight answers before checkout',
-  subtitle: 'Plans, Windows build, bridges, and module links in one list.',
+  title: 'FragPunk cheat questions answered',
+  subtitle: 'Updates, Windows clients, Cloud DMA, checkout, and where to get vendor support.',
 } as const;
 
 export const CONTEXTUAL_FAQ_SECTION_COPY = {
@@ -137,6 +179,7 @@ export function getLandingFaqs(): SiteFaqItem[] {
 
 export function getContentPageFaqs(route: string): SiteFaqItem[] {
   if (route.startsWith('/guides/')) return [];
+  if (route === '/cloud-dma-fragpunk/') return [];
   return siteFaqs.slice(0, 4);
 }
 

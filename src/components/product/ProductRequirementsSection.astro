@@ -42,9 +42,11 @@ const reqLabel = (icon: IconName) =>
       title="System requirements"
       desc="Confirm your rig and Steam setup before checkout or loader install."
       titleId="product-requirements-title"
+      titleAs="h2"
+      motionReveal="up"
     />
 
-    <dl class="product-compat-list product-detail__narrow mt-10">
+    <dl class="product-compat-list product-detail__narrow mt-10" data-reveal-stagger>
       {
         requirements.map((req) => (
           <div class="product-compat-list__row">

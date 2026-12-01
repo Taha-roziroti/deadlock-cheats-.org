@@ -4,7 +4,7 @@ import sharp from 'sharp';
 
 const root = process.cwd();
 const ogDir = path.join(root, 'public', 'og');
-const heroSource = path.join(root, 'public', 'images', 'showcase', 'arc-esp-skeleton.webp');
+const heroSource = path.join(root, 'public', 'images', 'placeholder.svg');
 
 const outputs = [
   'default.jpg',

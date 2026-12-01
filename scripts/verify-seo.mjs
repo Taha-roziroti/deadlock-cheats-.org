@@ -121,7 +121,10 @@ function checkPage(route) {
   }
 
   const noProductRoutes = new Set([
-    '/arc-raiders-account-vs-hardware-ban/',
+    '/fragpunk-cheats-pricing/',
+    '/features/',
+    '/system-requirements/',
+    '/faq/',
   ]);
   const requiresProduct =
     route !== '/faq/' &&

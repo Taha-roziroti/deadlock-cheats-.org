@@ -12,10 +12,6 @@ let started = false;
 
 const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/** Lenis + heavy scroll FX are desktop-only; mobile keeps native scroll for less main-thread work. */
-const prefersLightMotion = () =>
-  window.matchMedia('(max-width: 1023px)').matches || window.matchMedia('(pointer: coarse)').matches;
-
 /** Elements already on screen at load are left alone (protects LCP and avoids flicker). */
 const isInitiallyVisible = (el: Element) => el.getBoundingClientRect().top < window.innerHeight * 0.9;
 
@@ -122,7 +118,7 @@ function setupAnchorNavigation() {
 }
 
 function startMotion() {
-  if (started || prefersReducedMotion() || prefersLightMotion()) return;
+  if (started || prefersReducedMotion()) return;
   started = true;
 
   const useLenis = true;

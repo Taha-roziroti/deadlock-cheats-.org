@@ -102,3 +102,30 @@
   color: var(--foreground);
   font-weight: 600;
 }
+
+.content-markdown :where(img) {
+  display: block;
+  width: 100%;
+  max-width: 56rem;
+  margin: 1.5rem auto 0.5rem;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--muted) 25%, transparent);
+}
+
+.content-markdown :where(p:has(+ img)) {
+  margin-bottom: 0.65rem;
+}
+
+.content-markdown :where(img + em) {
+  display: block;
+  max-width: 56rem;
+  margin: 0  auto 1.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--muted-foreground);
+  font-style: normal;
+  text-align: center;
+}

@@ -1,17 +1,15 @@
-/** Site-wide marketing defaults — swap before launch. */
+/** Site-wide marketing defaults. */
 
-import { PRIMARY_SHOWCASE_IMAGE } from './showcaseImages';
-
-export const PLACEHOLDER_IMAGE = PRIMARY_SHOWCASE_IMAGE;
-export const PLACEHOLDER_IMAGE_ALT = 'ARC Raiders product interface screenshot';
+export const PLACEHOLDER_IMAGE = '/images/placeholder.svg';
+export const PLACEHOLDER_IMAGE_ALT = 'Placeholder for an original FragPunk product screenshot';
 
 export const PLACEHOLDER_COPY = {
-  title: 'Arc Raiders Cheats',
-  eyebrow: 'ARC Cheats · Windows PC',
+  title: 'FragPunk Cheats for PC | Features & Access',
+  eyebrow: 'FragPunk cheats · Windows PC',
   subtitle:
-    'Review player ESP, loot radar, and menu screenshots for ARC Raiders on PC before you open checkout or pick an add-on.',
-  feature: 'ARC Raiders ESP, loot markers, and loadout UI shown in live product screenshots.',
-  cta: 'View plans and checkout',
-  productName: 'ARC Raiders Cheats',
-  siteName: 'ARC Cheats',
+    'Review the listed FragPunk feature set, Windows requirements, and current access options before you open checkout.',
+  feature: 'Soft aim, player ESP, 2D radar, recoil controls, and a stream-proof overlay are listed as one package.',
+  cta: 'View the FragPunk offer',
+  productName: 'FragPunk Cheats',
+  siteName: 'FragPunk Cheat',
 } as const;

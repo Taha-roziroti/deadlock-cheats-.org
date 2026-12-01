@@ -1,0 +1,24 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'FragPunk Cheat Features: Aimbot, ESP, and Radar',
+    description:
+      'See how the FragPunk aimbot, player ESP, 2D radar, recoil settings, and overlay options are presented.',
+    url: '/features/',
+    datePublished: '2026-12-02',
+    articleType: 'TechArticle',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="features"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Features', path: '/features/' },
+  ]}
+  extraJsonLd={extraJsonLd}
+/>

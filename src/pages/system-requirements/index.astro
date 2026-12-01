@@ -1,0 +1,24 @@
+---
+import MarkdownSeoPage from '../../components/content/MarkdownSeoPage.astro';
+import { guideArticleSchema } from '../../utils/schema';
+
+const extraJsonLd = [
+  guideArticleSchema({
+    name: 'FragPunk Cheat Requirements for Windows 10 and 11',
+    description:
+      'Check the listed Windows 10/11, security, virtualization, and memory requirements for the FragPunk product before purchase.',
+    url: '/system-requirements/',
+    datePublished: '2026-12-02',
+    articleType: 'TechArticle',
+  }),
+];
+---
+
+<MarkdownSeoPage
+  id="system-requirements"
+  breadcrumbs={[
+    { name: 'Home', path: '/' },
+    { name: 'Requirements', path: '/system-requirements/' },
+  ]}
+  extraJsonLd={extraJsonLd}
+/>

@@ -50,22 +50,64 @@ export function breadcrumbsForRoute(route: string): BreadcrumbItem[] {
       { name: 'System requirements', path: '/guides/system-requirements/' },
     ];
   }
-  if (route === '/arc-raiders-esp/') {
+  if (route === '/fragpunk-cheats-pricing/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Arc Raiders ESP', path: '/arc-raiders-esp/' },
+      { name: 'Pricing', path: '/fragpunk-cheats-pricing/' },
     ];
   }
-  if (route === '/arc-raiders-aimbot/') {
+  if (route === '/features/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Arc Raiders Aimbot', path: '/arc-raiders-aimbot/' },
+      { name: 'Features', path: '/features/' },
     ];
   }
-  if (route === '/arc-raiders-account-vs-hardware-ban/') {
+  if (route === '/cloud-dma/') {
     return [
       { name: 'Home', path: '/' },
-      { name: 'Account vs hardware ban', path: '/arc-raiders-account-vs-hardware-ban/' },
+      { name: 'Cloud DMA', path: '/cloud-dma/' },
+    ];
+  }
+  if (route === '/system-requirements/') {
+    return [
+      { name: 'Home', path: '/' },
+      { name: 'Requirements', path: '/system-requirements/' },
+    ];
+  }
+  if (route === '/fragpunk-esp/') {
+    return [
+      { name: 'Home', path: '/' },
+      { name: 'Fragpunk ESP', path: '/fragpunk-esp/' },
+    ];
+  }
+  if (route === '/fragpunk-aimbot/') {
+    return [
+      { name: 'Home', path: '/' },
+      { name: 'Fragpunk Aimbot', path: '/fragpunk-aimbot/' },
+    ];
+  }
+  if (route === '/fragpunk-triggerbot/') {
+    return [
+      { name: 'Home', path: '/' },
+      { name: 'Fragpunk Triggerbot', path: '/fragpunk-triggerbot/' },
+    ];
+  }
+  if (route === '/fragpunk-competitive/') {
+    return [
+      { name: 'Home', path: '/' },
+      { name: 'Competitive variant', path: '/fragpunk-competitive/' },
+    ];
+  }
+  if (route === '/best-fragpunk-cheats/') {
+    return [
+      { name: 'Home', path: '/' },
+      { name: 'Compare listings', path: '/best-fragpunk-cheats/' },
+    ];
+  }
+  if (route === '/cloud-dma-fragpunk/') {
+    return [
+      { name: 'Home', path: '/' },
+      { name: 'Cloud DMA', path: '/cloud-dma-fragpunk/' },
     ];
   }
   return [{ name: 'Home', path: '/' }];
@@ -95,15 +137,16 @@ export function jsonLdForContentPage(input: {
           offers: [...mainProductOffers],
         }),
       );
-    } else if (input.route === '/cloud-dma/') {
+    } else if (input.route === '/cloud-dma/' || input.route === '/cloud-dma-fragpunk/') {
+      const productUrl = input.route;
       blocks.push(
         productSchema({
-          name: 'Cloud DMA',
+          name: 'FragPunk Cloud DMA',
           description: input.metaDescription,
-          url: '/cloud-dma/',
+          url: productUrl,
           offerUrl: CLOUD_DMA_CHECKOUT,
-          sku: 'cloud-dma-license',
-          productId: `${SITE_URL}/cloud-dma/#product`,
+          sku: 'cloud-dma-fragpunk',
+          productId: `${SITE_URL}${productUrl}#product`,
           offers: [
             {
               name: cloudDmaOffer.name,

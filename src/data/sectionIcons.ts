@@ -1,7 +1,14 @@
 import type { IconName } from '../components/icons/types';
 
 export const featureIcons: Record<string, IconName> = {
+  'Soft aim settings': 'featureAimbot',
   'Player ESP': 'featureEsp',
+  'Site awareness': 'featureRadar',
+  'Squad timing': 'featureEsp',
+  'Close-range ESP': 'featureEsp',
+  'Recoil & overlay': 'toolkitWeapons',
+  'Cloud DMA notice': 'compareCloudBackup',
+  'Windows compatibility': 'reqSettings',
   'Loot radar': 'lootEsp',
   'Loadout menu': 'featureUtilitySuite',
   'Enemy ESP': 'featureEsp',

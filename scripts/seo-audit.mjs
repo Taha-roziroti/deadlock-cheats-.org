@@ -13,8 +13,6 @@ const dist = path.join(projectRoot, 'dist');
 
 const AUDIT_HTML_ROUTES = new Set([
   ...INDEXABLE_MONEY_ROUTES,
-  '/guides/system-requirements/',
-  '/guides/cloud-dma-setup/',
   '/about/',
   '/support/',
   '/privacy/',
@@ -81,7 +79,6 @@ function resolveInternalHref(href) {
 
 const REDIRECT_ONLY = new Set([
   '/pricing/',
-  '/cloud-dma/',
   '/hwid-spoofer/',
   '/cheats/',
   '/dota-2-maphack/',
@@ -100,7 +97,7 @@ const TITLE_MAX = 72;
 const DESC_MIN = 110;
 const DESC_MAX = 165;
 
-/** Legacy / wrong-domain copy — not product keywords on dotacheat.com. */
+/** Legacy / wrong-domain or wrong-game copy on fragpunk-cheat.com. */
 const LEAK_PATTERNS = [
   /dotacheats\.com/i,
   /isle-hack/i,
@@ -256,11 +253,17 @@ function runSubcommand(cmd, args, label) {
 function runCspell() {
   const globs = [
     'content/pages/index.md',
-    'content/pages/dota-2-*.md',
+    'content/pages/home.md',
+    'content/pages/features.md',
+    'content/pages/faq.md',
+    'content/pages/fragpunk-cheats-pricing.md',
+    'content/pages/cloud-dma.md',
+    'content/pages/system-requirements.md',
     'src/data/faq.ts',
+    'src/i18n/en.ts',
     'src/pages/404.astro',
   ];
-  const r = spawnSync('npx', ['cspell', 'lint', ...globs, '--no-progress'], {
+  const r = spawnSync('npx', ['cspell', 'lint', '-c', 'cspell.json', ...globs, '--no-progress'], {
     cwd: projectRoot,
     encoding: 'utf8',
     shell: true,

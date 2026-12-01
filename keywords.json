@@ -1,80 +1,87 @@
 {
-  "website": "arc-cheats.net",
+  "website": "fragpunk-cheat.com",
   "language": "en-US",
   "market": "United States",
-  "seo_strategy": "Commercial and transactional search intent",
+  "seo_strategy": "Commercial and transactional intent for listed FragPunk PC access",
   "pages": [
     {
       "path": "/",
-      "page_type": "Homepage / Main Product Landing Page",
-      "primary_keyword": "Arc Raiders cheats",
+      "page_type": "Homepage",
+      "primary_keyword": "fragpunk cheats",
       "secondary_keywords": [
-        "buy Arc Raiders cheats",
-        "Arc Raiders cheat menu",
-        "Arc Raiders cheat price",
-        "Arc Raiders private cheats"
+        "fragpunk cheats for pc",
+        "fragpunk aimbot",
+        "fragpunk esp"
       ],
-      "title_tag": "Arc Raiders Cheats | ESP, Aimbot & Feature Details",
-      "meta_description": "Compare Arc Raiders ESP, aimbot options, system requirements, and current plans. Review the full feature list before choosing an access option.",
-      "h1": "Arc Raiders Cheats",
+      "title_tag": "FragPunk Cheats for PC | Features & Access",
+      "meta_description": "Explore the FragPunk cheat feature set, PC requirements, and current access options. Review the details and view the available offer.",
+      "h1": "FragPunk Cheats for Windows PC",
       "intent": "commercial"
     },
     {
-      "path": "/arc-raiders-esp/",
-      "page_type": "Feature Landing Page",
-      "primary_keyword": "Arc Raiders ESP",
+      "path": "/fragpunk-cheats-pricing/",
+      "page_type": "Pricing",
+      "primary_keyword": "fragpunk cheats price",
       "secondary_keywords": [
-        "Arc Raiders player ESP",
-        "Arc Raiders loot ESP",
-        "Arc Raiders container ESP",
-        "Arc Raiders wallhack"
+        "fragpunk cheat monthly",
+        "fragpunk lifetime cheat"
       ],
-      "title_tag": "Arc Raiders ESP Guide | Player, Loot & Container Markers",
-      "meta_description": "See Arc Raiders ESP: player overlays, loot filters, containers, ARC markers and extraction points. Compare features before checkout.",
-      "h1": "Arc Raiders ESP",
-      "intent": "commercial"
+      "title_tag": "FragPunk Cheats Price | Monthly & Lifetime",
+      "meta_description": "Compare the 30-day and lifetime FragPunk cheat options, plus the separate Cloud DMA cost. Check current pricing before you buy.",
+      "h1": "FragPunk cheat pricing",
+      "intent": "transactional"
     },
     {
-      "path": "/arc-raiders-aimbot/",
-      "page_type": "Feature Landing Page",
-      "primary_keyword": "Arc Raiders aimbot",
+      "path": "/features/",
+      "page_type": "Feature hub",
+      "primary_keyword": "fragpunk cheat features",
       "secondary_keywords": [
-        "Arc Raiders aimbot settings",
-        "Arc Raiders aimbot FOV",
-        "Arc Raiders aimbot smoothing"
+        "fragpunk radar",
+        "fragpunk recoil control"
       ],
-      "title_tag": "Arc Raiders Aimbot Guide | FOV, Features & Plan Facts",
-      "meta_description": "Review Arc Raiders aimbot controls, including FOV, smoothing, speed, stickiness and visibility checks. See the feature list and current plan details.",
-      "h1": "Arc Raiders Aimbot",
+      "title_tag": "FragPunk Cheat Features | Aimbot, ESP & Radar",
+      "meta_description": "See how the FragPunk aimbot, player ESP, 2D radar, recoil settings, and overlay options are presented. Review the full feature list.",
+      "h1": "FragPunk cheat features",
       "intent": "commercial"
-    },
-    {
-      "path": "/arc-raiders-account-vs-hardware-ban/",
-      "page_type": "Informational Supporting Article",
-      "primary_keyword": "Arc Raiders account ban vs hardware ban",
-      "secondary_keywords": [
-        "Arc Raiders HWID ban",
-        "Arc Raiders hardware ban",
-        "Arc Raiders hardware ban error code",
-        "Arc Raiders anti-cheat ban policy"
-      ],
-      "title_tag": "Arc Raiders Hardware Ban Guide | Account vs Device Ban",
-      "meta_description": "Learn how Arc Raiders account and hardware bans differ, review official enforcement details, and check the facts before contacting support.",
-      "h1": "Arc Raiders Account Ban vs. Hardware Ban",
-      "intent": "informational"
-    }
-  ],
-  "additional_pages": [
-    { "path": "/contact/", "type": "Contact and support" }
-  ],
-  "excluded_pages_pending_verification": [
-    {
-      "path": "/arc-raiders-hwid-spoofer/",
-      "reason": "Require explicit confirmation that the supplied HWID spoofer supports ARC Raiders."
     },
     {
       "path": "/cloud-dma/",
-      "reason": "Require clarification of Hyper-V compatibility with Embark's virtual-machine restriction."
+      "page_type": "Product add-on",
+      "primary_keyword": "fragpunk cloud dma",
+      "secondary_keywords": [
+        "hyper-v fragpunk",
+        "cloud dma setup"
+      ],
+      "title_tag": "FragPunk Cloud DMA | Setup & Requirements",
+      "meta_description": "See what Cloud DMA does for FragPunk, its single-PC Hyper-V setup, required components, and current listed price. Check compatibility first.",
+      "h1": "FragPunk Cloud DMA",
+      "intent": "commercial"
+    },
+    {
+      "path": "/system-requirements/",
+      "page_type": "Requirements guide",
+      "primary_keyword": "fragpunk cheat requirements",
+      "secondary_keywords": [
+        "fragpunk windows 11",
+        "fragpunk pc requirements"
+      ],
+      "title_tag": "FragPunk Cheat Requirements | Windows 10 & 11",
+      "meta_description": "Check the listed Windows 10/11, security, virtualization, and memory requirements for the FragPunk product before purchase.",
+      "h1": "FragPunk system requirements",
+      "intent": "informational"
+    },
+    {
+      "path": "/faq/",
+      "page_type": "FAQ",
+      "primary_keyword": "fragpunk cheat faq",
+      "secondary_keywords": [
+        "fragpunk cheat updates",
+        "fragpunk support"
+      ],
+      "title_tag": "FragPunk Cheat Updates & FAQ | Support",
+      "meta_description": "Find answers about FragPunk cheat updates, supported clients, setup questions, requirements, and where to get product support.",
+      "h1": "FragPunk cheat FAQ",
+      "intent": "informational"
     }
   ]
 }

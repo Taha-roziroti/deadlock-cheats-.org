@@ -2,11 +2,7 @@
 import Icon from '../icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
 import { RadioGroup, RadioGroupItem } from '@/components/starwind/radio-group';
-import {
-  CLOUD_DMA_CHECKOUT,
-  HWID_SPOOFER_CHECKOUT,
-  MAIN_PRODUCT_CHECKOUT,
-} from '../../data/productCatalog';
+import { CLOUD_DMA_CHECKOUT, MAIN_PRODUCT_CHECKOUT } from '../../data/productCatalog';
 import { formatPlanPrice, getProductPlans } from '../../data/productPricing';
 import { PLACEHOLDER_COPY } from '../../data/placeholders';
 
@@ -21,7 +17,6 @@ const { defaultProduct = 'main-product', class: className } = Astro.props;
 
 const mainFrom = getProductPlans('main-product')[0]!.priceUsd;
 const cloudPrice = getProductPlans('cloud-dma')[0]!.priceUsd;
-const hwidPrice = getProductPlans('hwid-spoofer')[0]!.priceUsd;
 
 const products: {
   id: CheckoutProductId;
@@ -33,21 +28,14 @@ const products: {
   {
     id: 'main-product',
     label: PLACEHOLDER_COPY.productName,
-    detail: 'ARC Raiders — main license (ESP, loot radar, and listed modules)',
+    detail: '30-day access at $35 or lifetime access at $150. Cloud DMA is not included.',
     price: `From ${formatPlanPrice(mainFrom)}`,
     href: MAIN_PRODUCT_CHECKOUT,
   },
   {
-    id: 'hwid-spoofer',
-    label: 'HWID Spoofer',
-    detail: 'Hardware ID reset utility',
-    price: formatPlanPrice(hwidPrice),
-    href: HWID_SPOOFER_CHECKOUT,
-  },
-  {
     id: 'cloud-dma',
-    label: 'Cloud DMA license',
-    detail: 'Hyper-V cloud DMA license for supported setups',
+    label: 'Cloud DMA',
+    detail: '$50 lifetime license for the single-PC Hyper-V path. Other components are billed separately.',
     price: formatPlanPrice(cloudPrice),
     href: CLOUD_DMA_CHECKOUT,
   },

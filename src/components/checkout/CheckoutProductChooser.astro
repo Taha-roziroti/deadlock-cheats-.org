@@ -3,14 +3,19 @@ import CheckoutProductPicker, { type CheckoutProductId } from './CheckoutProduct
 
 interface Props {
   defaultProduct?: CheckoutProductId;
+  intro?: string;
 }
 
-const { defaultProduct } = Astro.props;
+const { defaultProduct, intro } = Astro.props;
 ---
 
 <div class="mx-auto max-w-lg">
-  <p class="mb-4 text-sm text-muted-foreground">
-    Pick the license you need, then continue. You will leave this site for secure vendor checkout when URLs are configured.
-  </p>
+  {
+    intro ? (
+      <p class="mb-4 text-sm text-muted-foreground">
+        {intro}
+      </p>
+    ) : null
+  }
   <CheckoutProductPicker defaultProduct={defaultProduct} class="lg:static lg:top-auto" />
 </div>

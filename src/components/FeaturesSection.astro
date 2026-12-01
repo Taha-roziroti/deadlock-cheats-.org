@@ -10,14 +10,16 @@ import { CARD_IMAGE_SIZES, CARD_IMAGE_WIDTHS } from '../utils/responsiveImage';
 
 const s = t.features;
 
-const featurePreviewByTitle: Record<string, string> = {
-  'Player ESP': SHOWCASE_SHOTS[0]!.src,
-  'Loot radar': SHOWCASE_SHOTS[1]!.src,
-  'Loadout menu': SHOWCASE_SHOTS[4]!.src,
+/** Bento cards 1–4 use showcase indices 8–11 (not used in slider or gallery). */
+const BENTO_PREVIEW_INDEX: Record<number, number> = {
+  1: 8,
+  2: 9,
+  3: 10,
+  4: 11,
 };
 
 function isScriptsHero(title: string) {
-  return title === 'Enemy ESP';
+  return title === 'Soft aim settings';
 }
 ---
 
@@ -37,11 +39,14 @@ function isScriptsHero(title: string) {
       data-reveal-stagger
     >
       {
-        s.items.map((item) => {
+        s.items.map((item, index) => {
           const scriptsHero = isScriptsHero(item.title);
-          const previewSrc = featurePreviewByTitle[item.title];
-          const previewAlt =
-            SHOWCASE_SHOTS.find((shot) => shot.src === previewSrc)?.alt ?? `${item.title} preview`;
+          const previewShot =
+            BENTO_PREVIEW_INDEX[index] !== undefined
+              ? SHOWCASE_SHOTS[BENTO_PREVIEW_INDEX[index]!]
+              : undefined;
+          const previewSrc = previewShot?.src;
+          const previewAlt = previewShot?.alt ?? `${item.title} preview`;
           return (
             <article
               class:list={[
@@ -59,7 +64,7 @@ function isScriptsHero(title: string) {
                           <Icon name={featureIcons[item.title] ?? 'crosshair'} size={20} />
                         </span>
                         <div class="min-w-0 space-y-1.5">
-                          <p class="m-0 font-[family-name:var(--font-heading)] text-lg font-bold leading-tight text-foreground md:text-xl">
+                          <p class="m-0 font-[family-name:var(--font-heading)] text-lg font-semibold leading-tight text-foreground md:text-xl">
                             {item.title}
                           </p>
                           <p class="text-sm font-medium leading-snug text-neutral-600 dark:text-neutral-300">
@@ -102,7 +107,7 @@ function isScriptsHero(title: string) {
                           <Icon name={featureIcons[item.title] ?? 'crosshair'} size={18} />
                         </span>
                         <div class="min-w-0 space-y-1">
-                          <p class="m-0 font-[family-name:var(--font-heading)] text-base font-bold leading-tight text-foreground md:text-lg">
+                          <p class="m-0 font-[family-name:var(--font-heading)] text-base font-semibold leading-tight text-foreground md:text-lg">
                             {item.title}
                           </p>
                           <p class="text-sm font-medium leading-snug text-neutral-600 dark:text-neutral-300">

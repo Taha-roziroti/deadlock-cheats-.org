@@ -1,7 +1,7 @@
 {
-  "name": "ARC Raiders",
-  "short_name": "ARC Raiders",
-  "description": "Product guides and checkout paths.",
+  "name": "Fragpunk Cheat",
+  "short_name": "Fragpunk",
+  "description": "Fragpunk product guides and checkout paths (placeholder shell).",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f0f14",

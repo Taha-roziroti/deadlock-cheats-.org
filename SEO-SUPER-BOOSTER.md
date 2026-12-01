@@ -6,7 +6,9 @@
 
 **Money routes:** listed in `INDEXABLE_MONEY_ROUTES`; after `npm run build`, `scripts/verify-seo.mjs` checks canonicals, OG, JSON-LD, h1 count, sitemap images, and `public/robots.txt`.
 
-**System requirements:** `/guides/system-requirements/` — legacy `/guides/borderlands-3-cheat-system-requirements/` redirects here (Astro, `public/_redirects`, `scripts/redirects.mjs`).
+**System requirements:** canonical `/system-requirements/` (indexable). Legacy `/guides/system-requirements/` and `/guides/borderlands-3-cheat-system-requirements/` → `/system-requirements/` (Astro, `public/_redirects`, `scripts/redirects.mjs`).
+
+**Cloud DMA:** canonical `/cloud-dma/` (indexable). Legacy `/guides/cloud-dma-setup/`, `/cloud-dma-setup/`, and `/cloud-dma-fragpunk/` → `/cloud-dma/`.
 
 **Full audit:** `npm run audit` (build + `seo-audit.mjs` + project verifiers).
 
