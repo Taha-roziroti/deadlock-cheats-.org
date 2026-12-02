@@ -6,36 +6,36 @@ slug: "/system-requirements/"
 
 # Deadlock Cheat Setup and System Requirements
 
-Before you spend money on Deadlock cheat software, do yourself a favor and check your PC.
+Before you spend money on Deadlock cheat software, do your PC a favor and check it.
 
-The Deadlock cheat setup listed by Zadeyo has specific Windows security and Cloud DMA requirements. A machine that runs Deadlock perfectly well isn't automatically a machine that meets every requirement for the listed setup.
+The Deadlock cheat setup from Zadeyo has specific Windows security rules and Cloud DMA requirements. A machine that runs Deadlock just fine is not automatically a machine that qualifies.
 
-And since Cloud DMA is required for full functionality, the setup details deserve more than a quick glance.
+Cloud DMA is required for full functionality, so the setup is not a footnote.
 
-Here's what the supplied product pages actually say.
+Here's what the product pages actually say.
 
 ![The overlay a working setup shows: a boxed hero and a live health bar](/images/product/indoor-player-box.webp)
 *What a working setup puts on screen: a hero box and a live health bar.*
 
 ## Deadlock cheat Windows 10 and Windows 11 requirements
 
-The main Deadlock product listing identifies Windows 10 and Windows 11 as supported operating systems.
+The main Deadlock listing says Windows 10 and Windows 11 are supported.
 
-The Cloud DMA page gives a more specific requirement:
+The Cloud DMA page is pickier:
 
 **Windows 10/11, 64-bit.**
 
-That distinction is worth checking. Don't assume that seeing Windows 10 or Windows 11 in your system information is enough without confirming the 64-bit requirement.
+Seeing "Windows 11" in your settings is not the whole check. Confirm it's 64-bit.
 
-The Cloud DMA product also recommends Windows Pro, Enterprise or Education for enabling the Hyper-V role. It says to follow the installer's notes for your edition.
+They also recommend Windows Pro, Enterprise, or Education for the Hyper-V role, and they say to follow the installer notes for your edition.
 
-If you're using a different edition, check with the supplier before paying.
+On a different edition? Ask them before you pay.
 
 [NEEDS INFO: Confirm the exact Windows edition compatibility for your installed version.]
 
 ## HVCI, Core Isolation, TPM and Secure Boot
 
-The Deadlock product listing names four system settings.
+The Deadlock listing names four settings.
 
 | Setting | Listed requirement |
 |---|---|
@@ -44,44 +44,44 @@ The Deadlock product listing names four system settings.
 | TPM | ON |
 | Secure Boot | ON |
 
-These are stated as requirements on the supplied Deadlock product page.
+Those are requirements on the supplied Deadlock page.
 
-Don't turn random Windows security settings on or off based on a forum comment or a guide intended for another product.
+Don't flip random Windows security switches because a forum comment told you to. That comment was probably about a different product.
 
-Use the provider's current setup instructions and confirm your system meets the listed requirements.
+Use the provider's current instructions, and confirm your PC already meets the list.
 
 ## CPU virtualization and Hyper-V
 
-Cloud DMA uses a Hyper-V-based single-PC setup.
+Cloud DMA is a Hyper-V setup on one PC.
 
-The provider lists CPU virtualization as a requirement and specifies Intel VT-x or AMD-V enabled in firmware.
+They want CPU virtualization on: Intel VT-x or AMD-V, enabled in firmware.
 
-The Hyper-V role must also be available for the guided setup.
+The Hyper-V role has to be available for the guided setup.
 
-If you're unsure whether virtualization is enabled, check the relevant information for your motherboard and Windows configuration, then confirm any installation questions with the provider.
+If you don't know whether virtualization is on, check your motherboard and Windows info, then ask the provider before you start clicking through an installer.
 
-The Cloud DMA listing recommends Windows Pro, Enterprise or Education for the Hyper-V role.
+They recommend Windows Pro, Enterprise, or Education for that Hyper-V role.
 
-It's better to verify this in advance than guess.
+Verify it. Guessing is how people waste an evening.
 
 ## RAM and internet requirements
 
-The Cloud DMA product lists the following memory requirements:
+The Cloud DMA product lists memory like this:
 
 - Minimum: 8 GB system RAM.
 - Recommended: 16 GB system RAM.
 
-It also requires a stable broadband internet connection for activation and ongoing service connectivity.
+It also wants stable broadband for activation and for staying connected.
 
-These are the supplier's stated requirements. They aren't a guarantee of a particular frame rate or performance level.
+Those are their stated requirements. They are not a frame-rate promise.
 
-The page doesn't publish a detailed benchmark for different processors or graphics cards.
+The page does not publish CPU or GPU benchmarks.
 
 [NEEDS INFO: Additional CPU and GPU compatibility details, if applicable.]
 
 ## What to check before starting installation
 
-Here's a simple checklist based on the published requirements.
+A short list, taken from what they published:
 
 - [ ] Confirm Windows 10 or Windows 11, 64-bit.
 - [ ] Confirm the Windows edition and Hyper-V compatibility.
@@ -93,7 +93,7 @@ Here's a simple checklist based on the published requirements.
 - [ ] Read the provider's current Cloud DMA instructions.
 - [ ] Confirm the separate GREENWARD, Static Server and AWS purchases.
 
-That last item is easy to overlook. The Cloud DMA listing identifies all three as separate required purchases. They're not included in the displayed Cloud DMA price.
+That last box is the easy one to miss. All three are separate required purchases. They are not inside the displayed Cloud DMA price.
 
 ## Where to find the full Deadlock setup details
 
@@ -107,4 +107,4 @@ And if you've already checked the requirements and want to review the advertised
 
 [View the Deadlock product listing](AFFILIATE_LINK_PLACEHOLDER)
 
-There isn't much point guessing your way through system requirements. Check the Windows edition, virtualization support and additional purchase requirements first. Then you'll have a much clearer idea of what you're actually signing up for.
+Don't guess your way through system requirements. Check the Windows edition, virtualization, and the extra purchases first. Then you'll know what you're actually signing up for.

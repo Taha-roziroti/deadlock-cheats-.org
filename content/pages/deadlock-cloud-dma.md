@@ -6,35 +6,35 @@ slug: "/cloud-dma/"
 
 # Deadlock Cloud DMA and How the Setup Works
 
-The phrase Deadlock Cloud DMA might sound like a complicated hardware purchase, especially if you've previously looked into traditional DMA setups.
+Deadlock Cloud DMA sounds like a hardware project, especially if you've read about old-school DMA setups.
 
-But the Cloud DMA product supplied for this Deadlock cheat uses a different arrangement.
+This listing is a different animal.
 
-Zadeyo describes it as a single-PC setup built around a Hyper-V-based virtual environment. The product page specifically says it doesn't require a second computer, an external USB DMA bridge or a PCIe DMA card.
+Zadeyo describes a single-PC setup built around Hyper-V. The page says it does not need a second computer, a USB DMA bridge, or a PCIe DMA card.
 
-That's a pretty important distinction, particularly if you're checking whether your existing computer can handle the setup.
+That's the distinction that matters when you're looking at the PC you already own.
 
-There are some requirements, and there are extra purchases to account for. Let's go through them.
+There are requirements, and there are extra purchases. Let's walk through them without the brochure voice.
 
 ## Why Deadlock requires Cloud DMA
 
-The main Deadlock product listing says Cloud DMA is required for full functionality.
+The main Deadlock listing says Cloud DMA is required for full functionality.
 
-So it's part of the purchase decision, not an optional accessory you can casually ignore.
+So it is part of the buy, not a cute optional add-on.
 
-The provider describes Cloud DMA as the infrastructure layer used for its software catalog. Its product information explains that the installer provisions a Hyper-V-based environment on the same gaming PC and completes activation through its service link.
+The provider describes Cloud DMA as the infrastructure layer for its catalog. The installer sets up a Hyper-V environment on the same gaming PC and finishes activation through their service link.
 
-We won't try to invent additional technical details beyond that description.
+We are not going to invent extra engineering on top of that sentence.
 
-The important thing for anyone considering the Deadlock product is simple: check the Cloud DMA requirements before purchasing the main subscription.
+If you want the Deadlock product, check the Cloud DMA requirements before you buy the main subscription.
 
 You can find the complete [Deadlock cheat product and advertised features](/).
 
 ## How the single-PC Cloud DMA setup works
 
-Traditional DMA discussions often involve more than one computer and additional physical hardware.
+A lot of DMA talk assumes two computers and a box of hardware.
 
-That's not what this particular Cloud DMA listing describes.
+That's not what this listing describes.
 
 The provider advertises:
 
@@ -43,18 +43,18 @@ The provider advertises:
 - CPU virtualization enabled in firmware.
 - Activation through the provider's service link.
 
-It specifically says the listed setup doesn't use a second physical tower or an external DMA box.
+They specifically say the setup does not use a second tower or an external DMA box.
 
 ![Cloud DMA on one screen: highlighted heroes with health and distance](/images/product/highlighted-street-figures.webp)
 *One PC, one screen: hero highlights with health and distance.*
 
-That matters because buying based on the wrong setup assumption could mean ordering something that doesn't suit your current PC.
+Buy the setup you actually have a PC for. Guessing wrong here is an expensive afternoon.
 
-The provider also has a walkthrough and setup material linked from the Cloud DMA product listing. Follow its current instructions rather than relying on random guides written for a different setup.
+The Cloud DMA listing links its own walkthrough. Follow that, not a random guide written for a different product.
 
 ## Deadlock Cloud DMA system requirements
 
-Before purchasing, check the requirements listed by the supplier.
+Check the supplier's list before you pay.
 
 | Requirement | Listed specification |
 |---|---|
@@ -69,47 +69,45 @@ Before purchasing, check the requirements listed by the supplier.
 | TPM | ON |
 | Secure Boot | ON |
 
-There's also a Windows edition detail worth paying attention to.
+Windows edition is part of this.
 
-The provider recommends Windows Pro, Enterprise or Education for enabling the Hyper-V role, and says to follow the installer's notes for your particular edition.
+They recommend Windows Pro, Enterprise, or Education for the Hyper-V role, and they say to follow the installer notes for your edition.
 
-Don't assume every Windows installation has identical Hyper-V support.
+Not every Windows install treats Hyper-V the same way.
 
-And if you're not sure whether your PC meets the requirements, ask the supplier before buying.
+If you're not sure your PC qualifies, ask them before you buy.
 
 ## The extra services you'll need
 
-Here's the detail that deserves its own section.
+This section is the one people wish they'd read.
 
-The Cloud DMA listing says the following are separate purchases:
+The Cloud DMA listing says these are separate purchases:
 
 **GREENWARD**
 
-Listed as a required additional purchase.
+Required. Bought separately.
 
 **Static Server**
 
-Also listed separately as required.
+Also required. Also separate.
 
 **AWS**
 
-Another separate required purchase.
+Another required purchase. Also not included.
 
-The supplier specifically states that Static Server and AWS are two different products and that both are needed.
+Static Server and AWS are two different products. You need both.
 
-None of those three purchases is included in the Cloud DMA checkout price.
+None of the three is inside the Cloud DMA checkout price.
 
-That last point matters when calculating your total.
-
-The current Cloud DMA listing displays $50 for lifetime access. That's the price of the Cloud DMA product, not a complete total for every item the provider says is required.
+The listing shows $50 for lifetime access. That is the Cloud DMA product, not a bundle of everything they say you still have to buy.
 
 [View the current Cloud DMA offer](AFFILIATE_LINK_PLACEHOLDER)
 
 ## Cloud DMA versus traditional external DMA hardware
 
-If you've been reading about traditional DMA setups, it's easy to assume that the same hardware arrangement applies here.
+If you've been reading about traditional DMA, it's easy to assume the same pile of hardware applies here.
 
-It doesn't, according to the supplied product page.
+The supplied page says it doesn't.
 
 | Detail | Zadeyo Cloud DMA listing |
 |---|---|
@@ -121,15 +119,15 @@ It doesn't, according to the supplied product page.
 | CPU virtualization | Required |
 | Additional services | GREENWARD, Static Server and AWS |
 
-This table describes the provider's listed setup, not every product or service sold under the DMA name.
+This table is this provider's listing, not every product that uses the letters DMA.
 
-If you're comparing different providers, check the actual requirements of each product. The term DMA alone doesn't tell you which hardware or software arrangement you'll need.
+If you compare sellers, read each product's actual requirements. The word DMA by itself tells you almost nothing.
 
 ## What does Cloud DMA cost?
 
-The supplied Cloud DMA page currently displays a lifetime option at $50.
+The supplied page shows a lifetime option at $50.
 
-That doesn't include the three separately required purchases.
+That does not include the three extra required purchases.
 
 For the Deadlock monthly and lifetime subscription prices, visit the [Deadlock cheats pricing page](/deadlock-cheats-price/).
 
@@ -137,10 +135,10 @@ If you're still checking the computer requirements, the [Windows and virtualizat
 
 ## Before buying, check these details
 
-Cloud DMA is a fairly specific part of the Deadlock setup, so don't rush through the product information.
+Cloud DMA is a specific part of this setup. Don't speed-run it.
 
-Confirm your Windows edition, check CPU virtualization, make sure the RAM requirement is covered and ask about the additional services if their prices aren't visible.
+Confirm your Windows edition, check CPU virtualization, make sure you have the RAM, and ask about the extra services if their prices are hidden.
 
-The provider's current instructions should be the final reference for installation and activation.
+The provider's current instructions are the install guide. Not a forum post from last year.
 
-It's much easier to check all of that before checkout than to discover that one missing requirement has turned a simple purchase into an afternoon of troubleshooting.
+It is much easier to catch a missing requirement now than to spend the evening troubleshooting a purchase you already made.

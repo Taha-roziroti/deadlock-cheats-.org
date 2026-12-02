@@ -59,31 +59,31 @@ export const landingProducts: LandingCatalogProduct[] = [
 export const guideCards = [
   {
     title: 'Deadlock aimbot',
-    desc: 'What the listing actually says about aimbot, last-hit prediction, and auto-dodge, without invented keybinds.',
+    desc: 'Aimbot, last-hit prediction, and auto-dodge, in the words the listing uses. No made-up keybinds.',
     href: '/deadlock-aimbot/',
     readLabel: 'Deadlock aimbot features',
   },
   {
     title: 'Deadlock ESP',
-    desc: 'Hero, lane, jungle, soul, and shop reads, plus how wallhack is used as a related phrase.',
+    desc: 'Hero, lane, jungle, soul, and shop reads, and why wallhack is a related word, not a twin feature.',
     href: '/deadlock-esp/',
     readLabel: 'Deadlock ESP features',
   },
   {
     title: 'Deadlock cheat pricing',
-    desc: '31-day and lifetime figures, kept separate from the Cloud DMA license and unnamed extra services.',
+    desc: '31 days versus lifetime, kept separate from Cloud DMA and the extra services nobody priced for you.',
     href: '/deadlock-cheats-price/',
     readLabel: 'Deadlock cheat pricing',
   },
   {
     title: 'Cloud DMA',
-    desc: 'Why the listing requires a single-PC Hyper-V layer instead of a second computer and a DMA card.',
+    desc: 'One PC and Hyper-V. Not a second computer and a DMA card, no matter what the old guides say.',
     href: '/cloud-dma/',
     readLabel: 'Cloud DMA requirements',
   },
   {
     title: 'Setup and requirements',
-    desc: 'Windows, security features, memory, and virtualization checks before you follow the supplier installer.',
+    desc: 'Windows, security settings, memory, and virtualization. Check them before you follow their installer.',
     href: '/system-requirements/',
     readLabel: 'Deadlock cheat setup requirements',
   },

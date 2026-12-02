@@ -5,9 +5,9 @@ const DEFAULT =
 
 export const CHECKOUT_CHOOSER_INTRO: Record<string, string> = {
   '/deadlock-cheats-price/':
-    'Prices above are the listed Deadlock license and the separate Cloud DMA license. Pick which checkout to open. Access length is chosen on the vendor site, not here.',
+    'The prices above are the Deadlock license and the separate Cloud DMA license. Pick which cart to open. You choose 31 days or lifetime on their site, not here.',
   '/system-requirements/':
-    'After the Windows and Hyper-V checklist, choose the Deadlock license or the Cloud DMA license. The spoofer listing does not name Deadlock, so confirm that product on its own checkout page.',
+    'You checked Windows and Hyper-V. Now pick the Deadlock license or the Cloud DMA license. The spoofer listing does not name Deadlock, so confirm that one on its own checkout page.',
   '/features/':
     'Placeholder chooser copy for the features route. Replace with guidance that matches your SKU list.',
   '/fragpunk-cheats-pricing/':

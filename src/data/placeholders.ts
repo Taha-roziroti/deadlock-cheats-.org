@@ -7,7 +7,7 @@ export const PLACEHOLDER_COPY = {
   title: 'Deadlock Cheats | Aimbot, ESP & Current Plans',
   eyebrow: 'deadlock-cheats.org',
   subtitle:
-    'Review the listed Deadlock feature set, the separate Cloud DMA requirement, and current access prices before you open checkout.',
+    'A straight read of the Deadlock feature list, the Cloud DMA catch, and what the plans actually cost before checkout.',
   feature: 'Hero ESP, lane information, and aim-related tools are listed together. Cloud DMA is required for full functionality.',
   cta: 'View the Deadlock offer',
   productName: 'Deadlock cheats',
