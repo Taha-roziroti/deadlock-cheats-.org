@@ -295,6 +295,13 @@ html.dark a.nav-link[data-nav-link]:hover .icon-app {
 
 .site-breadcrumbs [data-slot='breadcrumb-list'] {
   flex-wrap: wrap;
+  align-items: center;
+}
+
+.site-breadcrumbs [data-slot='breadcrumb-link'],
+.site-breadcrumbs [data-slot='breadcrumb-page'] {
+  font-size: 1rem;
+  line-height: 1.35;
 }
 
 .site-breadcrumbs [data-slot='breadcrumb-link']:focus-visible {

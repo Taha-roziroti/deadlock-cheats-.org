@@ -84,6 +84,14 @@ const purchaseUrl = PRIMARY_CHECKOUT_PATH;
           </SheetHeader>
           <div class="flex min-h-0 flex-1 flex-col overflow-y-auto px-2 py-2">
             <nav class="flex flex-col gap-0.5" aria-label="Mobile">
+              <a
+                href="/"
+                class="nav-link mb-1 flex items-center gap-2 rounded-lg border border-border bg-muted/50 px-3 py-2.5 text-sm font-semibold text-foreground transition-colors hover:bg-muted"
+                data-nav-link
+              >
+                Home
+                <span class="sr-only"> mobile menu</span>
+              </a>
               {t.nav.map((link) => (
                 <a
                   href={link.href}

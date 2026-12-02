@@ -22,25 +22,31 @@ const showTrail = items.length > 1;
 
 {
   showTrail ? (
-    <Breadcrumb class:list={['site-breadcrumbs', className]} aria-label="Breadcrumb">
-      <BreadcrumbList class="gap-1.5 text-sm sm:gap-2">
+    <Breadcrumb
+      class:list={[
+        'site-breadcrumbs inline-flex max-w-full rounded-xl border border-primary/45 bg-card px-4 py-3 shadow-sm',
+        className,
+      ]}
+      aria-label="Breadcrumb"
+    >
+      <BreadcrumbList class="gap-2 text-base sm:gap-3">
         {items.map((item, index) => {
           const isLast = index === items.length - 1;
           return (
             <>
               <CrumbItem>
                 {isLast ? (
-                  <BreadcrumbPage class="font-medium text-primary">{item.name}</BreadcrumbPage>
+                  <BreadcrumbPage class="text-base font-semibold text-primary">{item.name}</BreadcrumbPage>
                 ) : (
                   <BreadcrumbLink
                     href={item.path}
-                    class="text-muted-foreground transition-colors hover:text-foreground hover:underline hover:underline-offset-4"
+                    class="text-base font-semibold text-foreground underline decoration-primary/50 underline-offset-4 transition-colors hover:text-primary"
                   >
                     {item.name}
                   </BreadcrumbLink>
                 )}
               </CrumbItem>
-              {!isLast && <BreadcrumbSeparator class="text-muted-foreground/45 [&>svg]:size-3.5" />}
+              {!isLast && <BreadcrumbSeparator class="text-primary [&>svg]:size-4" />}
             </>
           );
         })}
