@@ -177,10 +177,9 @@ export function getLandingFaqs(): SiteFaqItem[] {
   return siteFaqs.slice(0, 4);
 }
 
+/** Only FAQs scoped to this exact route. A shared slice repeated the same Q&A on every page. */
 export function getContentPageFaqs(route: string): SiteFaqItem[] {
-  if (route.startsWith('/guides/')) return [];
-  if (route === '/cloud-dma-fragpunk/') return [];
-  return siteFaqs.slice(0, 4);
+  return siteFaqs.filter((item) => item.scopes?.includes(route));
 }
 
 export function getBlogFaqs(_tag: string, _slug: string): SiteFaqItem[] {

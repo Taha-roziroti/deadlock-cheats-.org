@@ -158,8 +158,8 @@ export const en: Translations = {
     titleLead: 'Three steps',
     titleHighlight: 'before install',
     intro: 'Read screenshots and guides, confirm Windows build, then open the checkout bridge that matches your cart.',
-    ctaPrimary: 'View plans',
-    ctaSecondary: 'Open FAQ',
+    ctaPrimary: 'Compare access cards',
+    ctaSecondary: 'Compatibility questions',
     ctaPrimaryHref: '/#products',
     ctaSecondaryHref: '/faq/',
     steps: [
@@ -292,7 +292,7 @@ export const en: Translations = {
     subtitle: 'A typical path from first visit to paid access on this site.',
     ctaLabel: 'View plans',
     ctaHref: '/#products',
-    ctaSecondary: 'FAQ',
+    ctaSecondary: 'Read the update FAQ',
     ctaSecondaryHref: '/faq/',
     items: [
       {
@@ -310,7 +310,7 @@ export const en: Translations = {
       {
         num: '03',
         phase: 'Decide',
-        title: 'Pick a plan',
+        title: 'Choose an access period',
         desc: 'Note monthly, lifetime, and add-on paths in the products row.',
       },
       {

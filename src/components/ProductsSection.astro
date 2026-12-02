@@ -59,8 +59,8 @@ function cardLabel(product: (typeof landingProducts)[number]) {
                       icon={cardIcon(product)}
                       badge={product.badge}
                       variant={product.variant}
-                      buyLabel="Buy now"
-                      viewLabel="View details"
+                      buyLabel={`Checkout: ${product.title}`}
+                      viewLabel={`${product.title} details`}
                       maxFeatures={5}
                     />
                   </CarouselItem>

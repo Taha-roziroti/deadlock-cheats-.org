@@ -19,7 +19,7 @@ const { title, html, href } = Astro.props;
     <h3 class="blog-post-cta__title">{title}</h3>
     <div class="blog-post-cta__text" set:html={html} />
     <Button as="a" href={href} variant="primary" size="sm" class="blog-post-cta__btn justify-start">
-      Buy now
+      Open this article's checkout
       <Icon name="arrowRight" size={16} />
     </Button>
   </div>

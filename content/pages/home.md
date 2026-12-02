@@ -4,7 +4,7 @@ description: "Compare FragPunk cheat features, access options, and PC requiremen
 slug: "/"
 ---
 
-## FragPunk Cheats for Windows PC
+## What this listing actually covers
 
 So, you're looking at FragPunk cheats. Maybe you've seen the product screenshots, heard about the ESP, or you're simply curious about what's actually included before spending your money. Fair enough. Nobody wants to buy something based on a flashy product banner and then discover half the details were missing.
 
@@ -18,7 +18,7 @@ The current product listing describes a collection of gameplay features for the 
 
 Here's what the listing actually shows.
 
-### Soft aim settings
+### Soft aim controls on the listing
 
 The product includes a soft aim configuration with several adjustable options.
 
@@ -36,7 +36,7 @@ You can find settings for:
 
 The ability to adjust things like FOV and smoothing gives you more settings to look through than a single on/off switch. The available options are listed individually on the vendor page, so check the current configuration before purchasing rather than assuming every screenshot shows every setting.
 
-### Player ESP
+### Player visuals on the listing
 
 The visual feature list is fairly detailed.
 
@@ -48,7 +48,7 @@ One thing I'd pay attention to is the difference between the feature name and th
 
 So when you're looking at screenshots, check what is actually being demonstrated.
 
-### 2D Radar
+### Radar markers on the listing
 
 The radar section includes:
 
