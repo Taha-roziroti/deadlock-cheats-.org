@@ -8,7 +8,7 @@ slug: "/deadlock-cheats-price/"
 
 Let's talk money, because the listed Deadlock cheats price is not the only number that matters.
 
-The main page shows monthly and lifetime access. It also says Cloud DMA is required for full functionality, and that product has its own price plus extra stuff you still buy.
+The main page shows monthly and lifetime access. Cloud DMA is a second product, with its own price, plus extra stuff you still buy.
 
 Staring at $35 or $150 and calling it the total is how people get surprised.
 
@@ -50,7 +50,7 @@ Compare the price to the access length, read the current terms, and make sure th
 
 Don't skip this part.
 
-The Deadlock page says Cloud DMA is required for full functionality.
+Skip Cloud DMA and the Deadlock page says you do not get full use.
 
 The separate Cloud DMA product currently shows:
 

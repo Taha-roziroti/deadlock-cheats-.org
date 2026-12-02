@@ -40,7 +40,7 @@ Don't pay for a screenshot and a vague label, then find out the option you wante
 
 Aimbot is one slice of a much bigger advertised set.
 
-The same product also lists hero ESP, lane creep ESP, jungle camp timers, ultimate ability tracking, item build recommendations, last-hit prediction, auto-dodge skillshots, zipline and guardian ESP, soul orb tracking, and shop ESP.
+The same product also lists hero and lane reads, camp timers, ultimates, shop information, and a handful of Deadlock-specific tools.
 
 That's a lot of different jobs in one box.
 
@@ -70,7 +70,7 @@ Also re-read the live product page. Game updates move the ground under this stuf
 
 ## Does the Deadlock aimbot require Cloud DMA?
 
-The main Deadlock listing says Cloud DMA is required for full functionality.
+The Deadlock page will not give you the whole aimbot setup on the cheat license alone. Cloud DMA is a second purchase.
 
 That's not a tiny footnote. It changes the setup and the real price.
 
@@ -89,7 +89,7 @@ The Deadlock listing currently shows:
 | Monthly, 31 days | $35 |
 | Lifetime | $150 |
 
-Those prices are for the Deadlock product. Cloud DMA and its extra requirements sit beside them, not inside them.
+Those figures cover the Deadlock license only. Cloud DMA and its extra requirements sit beside them, not inside them.
 
 You can see the complete breakdown in our [Deadlock pricing guide](/deadlock-cheats-price/).
 

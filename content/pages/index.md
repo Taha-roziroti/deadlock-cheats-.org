@@ -8,7 +8,7 @@ Deadlock cheats are a pretty specific buy. You are not shopping for some mystery
 
 Start with the feature list. The price makes more sense after that.
 
-Zadeyo's listing names player ESP, aimbot, separate recoil layers, hero information, lane creep ESP, jungle camp timers, ultimate tracking, and more. Full use also needs Cloud DMA. So no, it is not just "pick a plan and you're done."
+Zadeyo's listing is longer than a three-word menu, and the bill is more than one license. So no, it is not just "pick a plan and you're done."
 
 Here's what's actually on the page.
 
@@ -71,14 +71,14 @@ The current Deadlock listing shows two access options:
 
 | Plan | Listed access | Listed price |
 |---|---|---:|
-| Monthly | 31 days | $35 |
-| Lifetime | Unlimited access | $150 |
+| Monthly | 31-day plan | $35 |
+| Lifetime | No set end date | $150 |
 
 Those are the prices on the main listing when this page was written. They move. Check the provider's checkout before you decide.
 
 There's another bill.
 
-The listing says Cloud DMA is required for full functionality. That product is shown at $50 for lifetime access. It also lists GREENWARD, Static Server, and AWS as separate purchases you still have to make.
+The listing says you need Cloud DMA before the feature set fully works. That product is shown at $50 for lifetime access. It also lists GREENWARD, Static Server, and AWS as separate purchases you still have to make.
 
 Don't stare at the Deadlock price and call it the whole tab.
 
@@ -94,7 +94,7 @@ That difference matters when you are staring at your own machine wondering if th
 
 The listed requirements: Windows 10 or 11, 64-bit, CPU virtualization, Hyper-V, at least 8 GB of RAM, and stable broadband. They recommend 16 GB.
 
-GREENWARD, Static Server, and AWS are extra required purchases on top of that.
+Those three add-ons sit on top of the license.
 
 Before buying, read the Deadlock Cloud DMA explanation. It covers the setup model and the additional requirements in more detail.
 
@@ -111,7 +111,7 @@ The Deadlock listing wants these security features on:
 
 The Cloud DMA page adds the virtualization and memory requirements.
 
-Windows edition matters too. They recommend Pro, Enterprise, or Education for Hyper-V, and they tell you to follow the installer notes for your edition.
+Windows edition matters too. Pro, Enterprise, and Education are the ones they point at for Hyper-V, and the notes for your edition are the part to follow.
 
 Check this before you pay. Finding out afterward is a bad evening.
 
@@ -123,7 +123,7 @@ Depends what you actually want.
 
 The advertised set is wide: hero and map ESP, aimbot, recoil-related stuff, tracking tools, and a few Deadlock-only extras.
 
-The less fun part is the setup. Cloud DMA is required for full use, and the extra purchases mean the sticker price is not the whole story.
+The less fun part is the setup. The extra purchases mean the sticker price is not the whole story.
 
 Look at two things first: the features you will actually use, and whether your PC matches the list.
 

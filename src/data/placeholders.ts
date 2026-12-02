@@ -8,7 +8,7 @@ export const PLACEHOLDER_COPY = {
   eyebrow: 'deadlock-cheats.org',
   subtitle:
     'A straight read of the Deadlock feature list, the Cloud DMA catch, and what the plans actually cost before checkout.',
-  feature: 'Hero ESP, lane information, and aim-related tools are listed together. Cloud DMA is required for full functionality.',
+  feature: 'Hero ESP, lane information, and aim-related tools are listed together. Cloud DMA is a separate license.',
   cta: 'View the Deadlock offer',
   productName: 'Deadlock cheats',
   siteName: 'deadlock-cheats.org',

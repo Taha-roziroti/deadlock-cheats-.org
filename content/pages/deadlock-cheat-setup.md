@@ -10,7 +10,7 @@ Before you spend money on Deadlock cheat software, do your PC a favor and check 
 
 The Deadlock cheat setup from Zadeyo has specific Windows security rules and Cloud DMA requirements. A machine that runs Deadlock just fine is not automatically a machine that qualifies.
 
-Cloud DMA is required for full functionality, so the setup is not a footnote.
+The Deadlock license expects the Cloud DMA setup, so this page is not a footnote.
 
 Here's what the product pages actually say.
 
@@ -27,7 +27,7 @@ The Cloud DMA page is pickier:
 
 Seeing "Windows 11" in your settings is not the whole check. Confirm it's 64-bit.
 
-They also recommend Windows Pro, Enterprise, or Education for the Hyper-V role, and they say to follow the installer notes for your edition.
+They also steer the Hyper-V role toward Windows Pro, Enterprise, or Education, and they want you on the installer notes for the edition you actually have.
 
 On a different edition? Ask them before you pay.
 
@@ -60,7 +60,7 @@ The Hyper-V role has to be available for the guided setup.
 
 If you don't know whether virtualization is on, check your motherboard and Windows info, then ask the provider before you start clicking through an installer.
 
-They recommend Windows Pro, Enterprise, or Education for that Hyper-V role.
+Windows Pro, Enterprise, and Education are the editions they name for that Hyper-V role.
 
 Verify it. Guessing is how people waste an evening.
 

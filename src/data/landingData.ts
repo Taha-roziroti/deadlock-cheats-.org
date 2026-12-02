@@ -30,7 +30,7 @@ export const landingProducts: LandingCatalogProduct[] = [
     icon: 'coreProduct',
     badge: '$35 / 31 days',
     features: [
-      'Hero ESP, lane creep ESP, and jungle camp timers',
+      'Hero, lane, and jungle reads on the Deadlock license',
       'Aimbot, last-hit prediction, and auto-dodge',
       '31 days $35 or lifetime $150',
       'Cloud DMA is required and billed separately',
@@ -50,7 +50,7 @@ export const landingProducts: LandingCatalogProduct[] = [
       'Single-PC Hyper-V setup',
       'Not a second PC or DMA card in this listing',
       'Lifetime $50, separate from the cheat license',
-      'GREENWARD, Static Server, and AWS are extra',
+      'Three more services are billed outside this license',
     ],
     more: 0,
   },

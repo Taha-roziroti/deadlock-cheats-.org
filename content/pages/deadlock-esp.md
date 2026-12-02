@@ -68,7 +68,7 @@ A screenshot shows one moment. It does not hand you the settings menu.
 *Using ESP to label allied and enemy guardians so you know which objective is yours.*
 
 ![Using ESP to see a player through a street sign and track distance on the others](/images/product/outline-behind-sign.webp)
-*Using ESP to see a player through cover and track distance on the rest of the fight.*
+*A player outlined through the sign, with distance still marked on the rest of the fight.*
 
 ## Soul orb tracking and shop ESP
 
@@ -121,10 +121,10 @@ Two Deadlock access options are listed right now:
 
 | Plan | Access period | Price |
 |---|---|---:|
-| Monthly | 31 days | $35 |
-| Lifetime | Unlimited access | $150 |
+| Monthly | 31-day term | $35 |
+| Lifetime | Open-ended access | $150 |
 
-The listing says Cloud DMA is required for full functionality. Its price and the extra purchases are not inside those two numbers.
+Those two numbers leave out Cloud DMA and the extra purchases. The ESP tools are part of the same Deadlock license, and that license expects the Cloud DMA piece too.
 
 We've explained the amounts and additional costs in the [Deadlock cheats pricing guide](/deadlock-cheats-price/).
 
