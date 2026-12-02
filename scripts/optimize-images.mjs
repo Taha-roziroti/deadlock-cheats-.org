@@ -3,7 +3,8 @@ import path from 'node:path';
 import sharp from 'sharp';
 
 const root = process.cwd();
-const widths = [320, 400, 512, 640, 960];
+/** Only native master widths. Do not emit 320–960 crops (they look soft when scaled up). */
+const widths = [1920, 2560, 3840];
 const dirs = ['public/images/showcase', 'public/images/hero'];
 
 /** Cloudflare Pages sets CF_PAGES=1; skip heavy sharp pass when variants are already committed. */
@@ -30,7 +31,10 @@ async function optimizeDir(relativeDir, { pngOnly = true } = {}) {
     const input = path.join(dir, file);
     const base = file.replace(/\.(png|webp)$/i, '');
 
-    if (skipOnCi && variantsExist(dir, base)) {
+    if (variantsExist(dir, base)) {
+      continue;
+    }
+    if (skipOnCi) {
       continue;
     }
 

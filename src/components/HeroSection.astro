@@ -5,6 +5,7 @@ import { heroSlides } from '../data/landingData';
 import { compatibilityIcons, heroStatIcons, heroStatusPills } from '../data/sectionIcons';
 import ImageSlider from './ImageSlider.astro';
 import { HERO_SECTION_BACKGROUND } from '../data/showcaseImages';
+import { HERO_IMAGE_WIDTHS, responsiveSrcSet } from '../utils/responsiveImage';
 import { HERO_BACKGROUND_ALT } from '../utils/imageAlt';
 import Icon from './icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
@@ -29,9 +30,11 @@ const heroMarqueePills = [
   <div class="pointer-events-none absolute inset-0" aria-hidden="true">
     <img
       src={HERO_SECTION_BACKGROUND}
+      srcset={responsiveSrcSet('/images/hero/fragpunk-hero.webp', HERO_IMAGE_WIDTHS)}
+      sizes="100vw"
       alt={HERO_BACKGROUND_ALT}
-      width={3840}
-      height={2160}
+      width={1920}
+      height={1080}
       loading="eager"
       decoding="async"
       fetchpriority="high"
