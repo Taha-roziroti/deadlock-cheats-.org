@@ -132,5 +132,3 @@ An advertised feature is not a promise about how it feels in your match. The sup
 **Want to check the current product listing?**
 
 [View the Deadlock cheat offer](AFFILIATE_LINK_PLACEHOLDER)
-
-*Affiliate disclosure: This website may earn a commission when you purchase through an affiliate link. It doesn't change the price you pay.*

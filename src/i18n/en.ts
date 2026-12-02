@@ -423,13 +423,13 @@ export const en: Translations = {
   legalPages: {
     about: {
       title: `About ${PLACEHOLDER_COPY.siteName}`,
-      description: `Who publishes ${SITE_DOMAIN}, how we test screenshots, and how affiliate checkout works.`,
+      description: `Who publishes ${SITE_DOMAIN} and how we test screenshots.`,
       sections: [
         {
           heading: 'Publisher',
           paragraphs: [
-            `${PLACEHOLDER_COPY.siteName} is an independent affiliate site for the listed Deadlock product. It is not deadlockcheats.org, and it is not the game publisher or the seller.`,
-            'We are not endorsed by the game publisher or any anti-cheat vendor. Vendor licenses ship only after you finish payment on the affiliate checkout bridge.',
+            `${PLACEHOLDER_COPY.siteName} is an independent site for the listed Deadlock product. It is not deadlockcheats.org, and it is not the game publisher or the seller.`,
+            'We are not endorsed by the game publisher or any anti-cheat vendor. Vendor licenses ship only after you finish payment on the checkout bridge.',
           ],
         },
         {
@@ -437,13 +437,6 @@ export const en: Translations = {
           paragraphs: [
             'The six public guides cover the Deadlock feature set, aimbot, ESP, listed prices, Cloud DMA, and Windows setup. They do not add features the supplier page does not name.',
             'Support articles explain Windows builds, DMA add-ons when verified, and the difference between account and hardware enforcement.',
-          ],
-        },
-        {
-          heading: 'How we earn',
-          paragraphs: [
-            'Some checkout links are partner URLs. Commissions do not change list prices on the vendor page.',
-            'Checkout bridges under /go/ are excluded from search indexing so crawlers focus on guides, not interim redirect HTML.',
           ],
         },
         {
@@ -480,7 +473,7 @@ export const en: Translations = {
         {
           heading: 'Publisher identity',
           paragraphs: [
-            `About ${PLACEHOLDER_COPY.siteName} documents who publishes ${SITE_DOMAIN}, how we earn from affiliate checkout, and which modules we screenshot on test rigs.`,
+            `About ${PLACEHOLDER_COPY.siteName} documents who publishes ${SITE_DOMAIN} and which modules we screenshot on test rigs.`,
             'We are a publisher of independent product guides—not a game studio, anti-cheat vendor, or license reseller.',
           ],
         },
@@ -499,10 +492,10 @@ export const en: Translations = {
           ],
         },
         {
-          heading: 'Cookies and affiliate bridges',
+          heading: 'Cookies and checkout bridges',
           paragraphs: [
             'Cookie and analytics behavior is described in the on-page notice linked from the footer.',
-            'Clicking checkout bridges may set third-party cookies on the vendor or affiliate domain; those partners publish their own retention schedules.',
+            'Clicking checkout bridges may set third-party cookies on the vendor domain; those partners publish their own retention schedules.',
             'We do not sell mailing lists built from support tickets or comment forms.',
           ],
         },
@@ -523,7 +516,7 @@ export const en: Translations = {
         {
           heading: 'Your choices',
           paragraphs: [
-            'Use a direct vendor URL instead of affiliate links if you prefer not to attribute the sale.',
+            'You can open the vendor cart directly if you already have their product URL.',
             'Browser extensions and DNS filters can block analytics scripts; core guide pages remain readable without them.',
             `Email support@${SITE_DOMAIN} to request deletion of a message you sent by mistake, subject to backup retention limits.`,
           ],
@@ -588,7 +581,7 @@ export const en: Translations = {
         {
           heading: 'Warranty disclaimer',
           paragraphs: [
-            'We provide guides “as is” without uptime guarantees for affiliate links or screenshot freshness.',
+            'We provide guides “as is” without uptime guarantees for checkout links or screenshot freshness.',
             'Detection risk remains with the vendor and your gameplay choices; we do not guarantee undetected play.',
           ],
         },

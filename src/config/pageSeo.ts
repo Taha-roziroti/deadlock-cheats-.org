@@ -70,7 +70,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/best-fragpunk-cheats/': {
     title: 'Compare plans placeholder | Ranking shell page',
     description:
-      'Placeholder comparison page for shoppers who want a table before checkout. Add real rows, screenshots, and affiliate disclosure before you rank this URL in search.',
+      'Placeholder comparison page for shoppers who want a table before checkout. Add real rows and screenshots before you rank this URL in search.',
   },
   '/cloud-dma-fragpunk/': money.cloudDma,
   '/faq/': money.faq,
@@ -82,7 +82,7 @@ export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/about/': {
     title: 'About placeholder | Publisher disclosure shell',
     description:
-      'Placeholder about page describing who publishes the domain and how affiliate bridges work. Add identity and commission notes before you accept traffic.',
+      'Placeholder about page describing who publishes the domain. Add identity notes before you accept traffic.',
   },
   '/guides/system-requirements/': money.requirements,
   '/guides/cloud-dma-setup/': {

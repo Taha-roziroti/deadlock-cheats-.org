@@ -1,7 +1,6 @@
 import type { IconName } from '../components/icons/types';
 import { PRIMARY_CHECKOUT_PATH } from '../config/checkout';
 import { SITE_DOMAIN } from '../config/site';
-import { PLACEHOLDER_COPY } from './placeholders';
 import { normalizeInternalPath } from '../utils/path';
 
 export type FaqTopic =
@@ -112,15 +111,6 @@ export const siteFaqs: SiteFaqItem[] = [
     q: 'Can this site guarantee undetected play?',
     a: a(
       'Placeholder answer. Third-party tools may violate game terms. Replace with your risk disclaimer before taking traffic.',
-    ),
-  },
-  {
-    id: 'affiliate',
-    topic: 'plans',
-    icon: 'faqAfterBuy',
-    q: 'Are checkout links affiliate links?',
-    a: a(
-      `${PLACEHOLDER_COPY.siteName} may earn a commission when you configure partner URLs. Cart totals on the vendor site are authoritative.`,
     ),
   },
 ];

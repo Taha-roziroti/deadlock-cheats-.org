@@ -1,6 +1,6 @@
 ---
 title: "Compare plans placeholder | Ranking shell page"
-description: "Placeholder comparison page for shoppers who want a table before checkout. Add real rows, screenshots, and affiliate disclosure before you rank this URL in search."
+description: "Placeholder comparison page for shoppers who want a table before checkout. Add real rows and screenshots before you rank this URL in search."
 slug: "/best-fragpunk-cheats/"
 ---
 

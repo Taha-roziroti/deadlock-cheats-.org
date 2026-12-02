@@ -3,7 +3,7 @@ import { MONTHLY_ACCESS_DAYS } from './productPricing';
 import { PLACEHOLDER_COPY } from './placeholders';
 
 export const PUBLISHER_DISCLAIMER =
-  'Placeholder disclaimer — replace with your affiliate disclosure, publisher independence, and risk language before taking traffic.';
+  'Placeholder disclaimer — replace with publisher independence and risk language before taking traffic.';
 
 export const FEATURE_TOOL_DISCLAIMER =
   'Placeholder disclaimer — confirm feature names and prices on the vendor listing before checkout.';
