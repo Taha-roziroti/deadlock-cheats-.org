@@ -1,10 +1,8 @@
 ---
-title: "Deadlock Cheats | Features, Pricing & Setup"
-description: "Compare the listed Deadlock cheats, access plans, and Cloud DMA requirements. Check the current offer before buying."
+title: "Deadlock Cheats | Features, Pricing, and Setup Guide"
+description: "Compare the listed Deadlock cheats, monthly and lifetime plans, and Cloud DMA requirements. Check the current offer and extra costs before you buy."
 slug: "/"
 ---
-
-# Deadlock Cheats for Competitive Deadlock Gameplay
 
 Deadlock cheats are a pretty specific buy. You are not shopping for some mystery tool that swears it does every game on your desktop. This one is built around Deadlock: hero info, the map, abilities, aim help, and a bunch of smaller reads that change how a fight feels.
 
@@ -20,12 +18,16 @@ The interesting part is how much of the list is tied to how Deadlock is actually
 
 It is not a three-word bumper sticker that says ESP, wallhack, aimbot, and calls it a day. The product page names real tools.
 
+### Hero, lane, and camp reads
+
 Here's what the current listing includes:
 
 - **Hero ESP:** Information about heroes, including their roles and abilities.
 - **Lane creep ESP:** Additional information relating to lane creeps.
 - **Jungle camp timers:** Timers covering jungle camps.
 - **Ultimate ability tracker:** Information relating to ultimate abilities.
+### Aim, shop, and objective reads
+
 - **Item build recommendations:** Recommendations connected to item builds.
 - **Last-hit prediction:** A feature focused on predicting last-hit opportunities.
 - **Auto-dodge skillshots:** A listed feature for skillshot dodging.

@@ -94,4 +94,4 @@ export const HERO_SHOWCASE_SLIDES = SHOWCASE_SHOTS.slice(0, 4).map((s) => ({
 export const PRIMARY_SHOWCASE_IMAGE = SHOWCASE_SHOTS[0]!.src;
 
 export const HERO_SECTION_BACKGROUND = '/images/hero/deadlock-hall.webp';
-export const HERO_SECTION_LCP_PRELOAD = HERO_SECTION_BACKGROUND;
+export const HERO_SECTION_LCP_PRELOAD = '/images/hero/deadlock-hall-1920.webp';

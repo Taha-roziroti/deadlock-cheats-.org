@@ -13,11 +13,8 @@ import { Badge } from '@/components/starwind/badge';
 
 const h = t.hero;
 
-const heroBg = HERO_SECTION_BACKGROUND;
-const heroSrcSet =
-  heroBg.endsWith('.svg') || heroBg.includes('/images/product/') || heroBg.includes('/images/hero/')
-    ? undefined
-    : responsiveSrcSet(heroBg.replace(/-\d+\.webp$/, '').replace(/\.webp$/, ''), HERO_IMAGE_WIDTHS);
+const heroBg = '/images/hero/deadlock-hall-1920.webp';
+const heroSrcSet = responsiveSrcSet(HERO_SECTION_BACKGROUND, HERO_IMAGE_WIDTHS);
 
 const heroMarqueePills = [
   ...heroStatusPills,
@@ -57,6 +54,11 @@ const heroMarqueePills = [
     <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
       <div class="w-full max-w-xl space-y-6 text-left md:space-y-7 lg:max-w-2xl">
         <Badge variant="secondary" class="normal-case tracking-normal">{h.eyebrow}</Badge>
+
+        <h1 class="max-w-xl font-[family-name:var(--font-heading)] text-4xl font-semibold leading-[0.95] tracking-tight text-foreground sm:text-5xl">
+          {h.titleLine1}
+          <span class="mt-1 block">{h.titleLine2}</span>
+        </h1>
 
         <p class="max-w-xl text-sm leading-relaxed text-neutral-500 dark:text-neutral-400 md:text-base">
           {h.subtitle}

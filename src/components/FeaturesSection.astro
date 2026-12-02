@@ -64,9 +64,9 @@ function isScriptsHero(title: string) {
                           <Icon name={featureIcons[item.title] ?? 'crosshair'} size={20} />
                         </span>
                         <div class="min-w-0 space-y-1.5">
-                          <p class="m-0 font-[family-name:var(--font-heading)] text-lg font-semibold leading-tight text-foreground md:text-xl">
+                          <h3 class="m-0 font-[family-name:var(--font-heading)] text-lg font-semibold leading-tight text-foreground md:text-xl">
                             {item.title}
-                          </p>
+                          </h3>
                           <p class="text-sm font-medium leading-snug text-neutral-600 dark:text-neutral-300">
                             {item.subtitle}
                           </p>
@@ -93,7 +93,7 @@ function isScriptsHero(title: string) {
 
                     <div class="card-footer-band mt-auto flex flex-wrap items-center gap-2 px-5 py-3 sm:px-6 sm:py-3.5">
                       {item.tags.map((tag) => (
-                        <Badge variant="secondary" class="text-[11px]">
+                        <Badge variant="secondary" class="text-xs">
                           {tag}
                         </Badge>
                       ))}
@@ -107,9 +107,9 @@ function isScriptsHero(title: string) {
                           <Icon name={featureIcons[item.title] ?? 'crosshair'} size={18} />
                         </span>
                         <div class="min-w-0 space-y-1">
-                          <p class="m-0 font-[family-name:var(--font-heading)] text-base font-semibold leading-tight text-foreground md:text-lg">
+                          <h3 class="m-0 font-[family-name:var(--font-heading)] text-base font-semibold leading-tight text-foreground md:text-lg">
                             {item.title}
-                          </p>
+                          </h3>
                           <p class="text-sm font-medium leading-snug text-neutral-600 dark:text-neutral-300">
                             {item.subtitle}
                           </p>
@@ -160,7 +160,7 @@ function isScriptsHero(title: string) {
 
                     <div class="card-footer-band mt-auto flex flex-wrap gap-1.5 px-5 py-3 sm:px-6">
                       {item.tags.map((tag) => (
-                        <Badge variant="secondary" class="text-[11px]">
+                        <Badge variant="secondary" class="text-xs">
                           {tag}
                         </Badge>
                       ))}
