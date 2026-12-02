@@ -1,4 +1,4 @@
-/* Site-specific globals (Tailwind + Starwind live in starwind.css).
+/* Site-specific globals (Tailwind + Starwind live in starwind.css). Cache bust after the CSS content-type fix.
    Page CSS is imported only where used to keep inlined HTML smaller. */
 
 /* Centered page sections — max width matches Tailwind max-w-6xl */
