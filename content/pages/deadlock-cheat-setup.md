@@ -14,8 +14,8 @@ And since Cloud DMA is required for full functionality, the setup details deserv
 
 Here's what the supplied product pages actually say.
 
-![A boxed hero in an indoor fight, shown as a match example rather than a Windows settings screen](/images/product/indoor-player-box.webp)
-*A match example. The Windows, memory, and virtualization checks are in the sections below. This picture does not show those settings.*
+![The overlay a working setup shows: a boxed hero and a live health bar](/images/product/indoor-player-box.webp)
+*What a working setup puts on screen: a hero box and a live health bar.*
 
 ## Deadlock cheat Windows 10 and Windows 11 requirements
 

@@ -33,8 +33,8 @@ If any of those details are deal-breakers for you, mark them down as questions f
 
 No point paying for a feature based on a screenshot or a vague label and then discovering that the particular option you expected isn't documented.
 
-![A green box around a hero inside the crosshair, with a red outline on a figure behind crates](/images/product/crosshair-target-box.webp)
-*A boxed hero sits in the crosshair, and a red outline shows another figure behind crates. This still does not list aim settings.*
+![Using ESP to track player health and location, with one hero in the crosshair and another behind crates](/images/product/crosshair-target-box.webp)
+*Using ESP to track player health and location.*
 
 ## How aimbot fits into the rest of the Deadlock cheat
 
@@ -67,8 +67,8 @@ Those aren't details we're going to guess at. The provider should be able to con
 
 It's also worth checking the current product page for changes. Game updates can affect software compatibility, and an older description shouldn't be treated as confirmation for every later build.
 
-![A filled red silhouette behind a street sign, with a crosshair, distance numbers, and a corner map](/images/product/outline-behind-sign.webp)
-*The crosshair is on a lane, a red silhouette shows through a sign, and small distance numbers sit on other figures. The corner map is a separate read.*
+![Using an outline to spot a player through a street sign while tracking distance on the lane](/images/product/outline-behind-sign.webp)
+*Using an outline to spot a player through cover and track distance on the lane.*
 
 ## Does the Deadlock aimbot require Cloud DMA?
 

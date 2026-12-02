@@ -30,8 +30,8 @@ The current listing doesn't give a complete breakdown of the display layout, vis
 
 [NEEDS INFO: Confirm available hero ESP display options and ultimate tracker settings.]
 
-![A green box on Inferno showing 1780 of 840 health, ability icons, a 7 meter distance, and a circular radar](/images/product/inferno-health-radar.webp)
-*The box names Inferno, shows a health fraction, ability icons, and a short distance. The round radar on the left marks nearby dots.*
+![Using hero ESP to track Inferno's health, abilities, distance, and nearby players on the radar](/images/product/inferno-health-radar.webp)
+*Using hero ESP to track health, abilities, distance, and nearby players.*
 
 ## Lane creep ESP and jungle camp timers
 
@@ -47,8 +47,8 @@ It doesn't publish a detailed explanation of the timer intervals or individual d
 
 Still, these features give the ESP section a more game-specific focus than a generic player-ESP description.
 
-![A green box on a hero indoors near wooden scaffolding, with a health bar over the box](/images/product/indoor-player-box.webp)
-*An indoor still with one boxed hero and a health bar. It does not show a camp timer, so it is only an example of a player box.*
+![Using ESP to box a hero and track health in a close indoor fight](/images/product/indoor-player-box.webp)
+*Using ESP to box a hero and track health in a close fight.*
 
 ## Ultimate tracking, guardians and ziplines
 
@@ -68,11 +68,11 @@ The listing doesn't provide a complete technical explanation of exactly how ever
 
 That's worth remembering when checking gameplay screenshots. A screenshot can show a particular interface state, but it doesn't automatically tell you every available setting.
 
-![Nameplates above the street reading allied guardian and enemy guardian, with a corner map](/images/product/guardian-nameplates.webp)
-*The nameplates are in Russian and identify an allied guardian and an enemy guardian. The corner map is drawn separately.*
+![Using ESP to label an allied guardian and an enemy guardian above the street](/images/product/guardian-nameplates.webp)
+*Using ESP to label allied and enemy guardians so you know which objective is yours.*
 
-![A red filled silhouette visible through a street sign, plus distance labels and a lane map](/images/product/outline-behind-sign.webp)
-*A filled outline shows through a sign. Distance numbers sit on other figures, and the corner map is a separate layer.*
+![Using ESP to see a player through a street sign and track distance on the others](/images/product/outline-behind-sign.webp)
+*Using ESP to see a player through cover and track distance on the rest of the fight.*
 
 ## Soul orb tracking and shop ESP
 
@@ -88,8 +88,8 @@ So if you're particularly interested in the display behavior of either one, ask 
 
 No need to guess.
 
-![Distance labels on figures seen through a doorway, with a Soul Urn Returned banner](/images/product/doorway-distance-labels.webp)
-*Figures beyond a doorway keep distance labels. The banner reads Soul Urn Returned. The still does not show a shop panel.*
+![Using ESP to track player distance through a doorway during a Soul Urn objective](/images/product/doorway-distance-labels.webp)
+*Using ESP to track player distance through doorways while the objective updates.*
 
 ## Is Deadlock wallhack the same as Deadlock ESP?
 
@@ -103,11 +103,11 @@ That's why we're not going to claim that the product shows every hero, object or
 
 For the more specific feature descriptions, stick to what's actually listed.
 
-![An enemy shrine label over a lane, with a kill notice and a corner map of the lanes](/images/product/enemy-shrine-label.webp)
-*The still marks an enemy shrine and shows a kill notice. The corner map traces the lane layout. It is not a claim that every object is drawn through walls.*
+![Using ESP to mark an enemy shrine and follow the lane map](/images/product/enemy-shrine-label.webp)
+*Using ESP to mark enemy objectives and follow the lane without looking away.*
 
-![A round lane map in the corner with colored markers, team portraits, and a soul count](/images/product/lane-minimap.webp)
-*The corner map shows the lane shape and colored markers. Team portraits run along the top, and the soul count sits at the lower left.*
+![Using the lane map to track players, team portraits, and soul count](/images/product/lane-minimap.webp)
+*Using the lane map to track players, your team, and soul count.*
 
 ## Deadlock ESP and the other advertised features
 

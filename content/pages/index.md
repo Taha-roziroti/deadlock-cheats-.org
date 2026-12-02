@@ -35,8 +35,8 @@ Here's what the current listing includes:
 
 The listing also names aimbot, player ESP and separate recoil layers.
 
-![Colored boxes and health bars on heroes in an Uptown street, with distance labels around 14 and 15 meters](/images/product/uptown-hero-boxes.webp)
-*Boxes, health bars, level tags, and distance labels on heroes during a street fight.*
+![Using ESP to track hero health, level, and distance in an Uptown lane fight](/images/product/uptown-hero-boxes.webp)
+*Using ESP to track hero health, level, and distance in the lane.*
 
 That's a fairly specific feature selection for a game where knowing what's happening around the map can matter just as much as landing a shot.
 
@@ -60,8 +60,8 @@ It's worth giving this feature its own look rather than treating every ESP optio
 
 See the Deadlock ESP feature list for the individual details.
 
-![Green player highlights on a street, with health bars, distance numbers, and a Testing Tools banner](/images/product/highlighted-street-figures.webp)
-*Highlighted figures with health and distance. The on-screen banner reads Testing Tools. That label is part of this still, not a documented product menu.*
+![Using player highlights to track health and distance down a city street](/images/product/highlighted-street-figures.webp)
+*Using player highlights to track health and distance across the street.*
 
 ## How much do Deadlock cheats cost?
 

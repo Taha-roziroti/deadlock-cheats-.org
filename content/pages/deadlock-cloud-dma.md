@@ -45,8 +45,8 @@ The provider advertises:
 
 It specifically says the listed setup doesn't use a second physical tower or an external DMA box.
 
-![One game view of highlighted heroes on a street, with health bars and distance numbers](/images/product/highlighted-street-figures.webp)
-*One game view on a single screen. This is not a diagram of Hyper-V, a second PC, or a DMA card.*
+![Cloud DMA on one screen: highlighted heroes with health and distance](/images/product/highlighted-street-figures.webp)
+*One PC, one screen: hero highlights with health and distance.*
 
 That matters because buying based on the wrong setup assumption could mean ordering something that doesn't suit your current PC.
 

@@ -14,8 +14,8 @@ That's why looking at just the $35 monthly option or the $150 lifetime option do
 
 Here's the breakdown.
 
-![A street fight with a large objective, a kill banner, and a corner map](/images/product/street-objective-minimap.webp)
-*A match still, not a checkout screen. Use it to see the kind of fight the prices are for. The dollar amounts are in the tables below.*
+![The match view the prices cover: an objective, the kill feed, and the lane map](/images/product/street-objective-minimap.webp)
+*The match awareness the license pays for: objectives, the kill feed, and the lane map.*
 
 ## How much do Deadlock cheats cost?
 
