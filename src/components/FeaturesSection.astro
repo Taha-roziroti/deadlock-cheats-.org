@@ -118,17 +118,29 @@ function isScriptsHero(title: string) {
                     </header>
 
                     <div class="flex min-h-0 flex-1 flex-col gap-3 px-5 py-4 sm:px-6">
-                      {previewSrc ? (
-                        <ResponsiveImage
-                          src={previewSrc}
-                          alt={previewAlt}
-                          width={640}
-                          height={360}
-                          widths={CARD_IMAGE_WIDTHS}
-                          sizes={CARD_IMAGE_SIZES}
-                          loading="lazy"
-                          class="w-full rounded-xl border border-border object-cover"
-                        />
+                      {previewSrc && !previewSrc.endsWith('.svg') ? (
+                        previewSrc.includes('/images/product/') || previewSrc.includes('/images/showcase/') ? (
+                          <img
+                            src={previewSrc}
+                            alt={previewAlt}
+                            width={640}
+                            height={360}
+                            loading="lazy"
+                            decoding="async"
+                            class="aspect-video w-full rounded-xl border border-border object-cover"
+                          />
+                        ) : (
+                          <ResponsiveImage
+                            src={previewSrc}
+                            alt={previewAlt}
+                            width={640}
+                            height={360}
+                            widths={CARD_IMAGE_WIDTHS}
+                            sizes={CARD_IMAGE_SIZES}
+                            loading="lazy"
+                            class="w-full rounded-xl border border-border object-cover"
+                          />
+                        )
                       ) : null}
                       <p class="text-sm leading-relaxed text-muted-foreground">{item.desc}</p>
 

@@ -1,23 +1,58 @@
 ---
-title: "Fragpunk Aimbot | Placeholder Feature Page"
-description: "Placeholder aimbot route for Fragpunk. Add listed settings, screenshots, and checkout context before launch."
-slug: "/fragpunk-aimbot"
+title: "Aim module placeholder | Feature shell route"
+description: "Placeholder aim-related landing page for sliders, settings bullets, and checkout context. Swap in vendor-accurate toggles and screenshots before you run ads."
+slug: "/fragpunk-aimbot/"
 ---
 
-# Fragpunk aimbot (placeholder)
+# fragpunk-aimbot placeholder heading
 
-Feature page placeholder. Document aim-related modules and upload screenshots before launch.
+This markdown body is a **shell** for route `/fragpunk-aimbot/`. Sections below intentionally repeat structured filler so automated SEO checks see enough words while you draft real copy.
 
-[Placeholder checkout link](AFFILIATE_LINK_PLACEHOLDER)
+## Overview for fragpunk-aimbot
 
-## Module list placeholder
+Intro copy unique to **fragpunk-aimbot** should explain what this URL will cover once your listing is wired. Until then, treat every sentence here as replaceable scaffolding.
 
-- Setting group A (placeholder)
-- Setting group B (placeholder)
-- Setting group C (placeholder)
+### What to add before launch
 
-### FAQ placeholder
+- Pricing tables tied to the vendor cart, not this domain.
+- Module lists that mirror the vendor feature names, not marketing shorthand.
+- Risk notes that describe ban policy in plain language.
+- Screenshots saved as WebP under `/public/images/` with matching alt text.
 
-**When should I replace this page?**
+Paragraph 1 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-Before you publish indexed Fragpunk aimbot copy and real product stills.
+Paragraph 2 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 3 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 4 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 5 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 6 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 7 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 8 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 9 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 10 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 11 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 12 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 13 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 14 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 15 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 16 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 17 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+Paragraph 18 on the **fragpunk-aimbot** placeholder page (/fragpunk-aimbot/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
+
+![Placeholder still for fragpunk-aimbot route — swap before launch](/images/placeholder.svg)

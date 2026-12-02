@@ -28,6 +28,7 @@ const BY_CATEGORY = {
   hygiene: [],
   spells: [],
   redirects: [],
+  keywords: [],
 };
 
 function fail(category, message) {
@@ -138,7 +139,7 @@ function auditPage(route, html, file) {
   const noindex = /noindex/i.test(html);
   const indexable =
     INDEXABLE_MONEY_ROUTES.includes(route) ||
-    ['/about/', '/support/', '/privacy/', '/terms/', '/faq/'].includes(route);
+    ['/about/', '/support/', '/privacy/', '/terms/'].includes(route);
 
   const title = html.match(/<title>([^<]*)<\/title>/i)?.[1] ?? '';
   const desc = html.match(/name="description" content="([^"]*)"/i)?.[1] ?? '';
@@ -253,12 +254,11 @@ function runSubcommand(cmd, args, label) {
 function runCspell() {
   const globs = [
     'content/pages/index.md',
-    'content/pages/home.md',
-    'content/pages/features.md',
-    'content/pages/faq.md',
-    'content/pages/fragpunk-cheats-pricing.md',
-    'content/pages/cloud-dma.md',
-    'content/pages/system-requirements.md',
+    'content/pages/deadlock-aimbot.md',
+    'content/pages/deadlock-esp.md',
+    'content/pages/deadlock-cheats-price.md',
+    'content/pages/deadlock-cloud-dma.md',
+    'content/pages/deadlock-cheat-setup.md',
     'src/data/faq.ts',
     'src/i18n/en.ts',
     'src/pages/404.astro',
@@ -271,6 +271,134 @@ function runCspell() {
   if (r.status !== 0) {
     const out = `${r.stdout}\n${r.stderr}`.trim();
     fail('spells', `cspell failed:\n${out.slice(0, 4000)}`);
+  }
+}
+
+function textField(html, pattern) {
+  return html.match(pattern)?.[1]?.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() ?? '';
+}
+
+function auditKeywords() {
+  const file = path.join(projectRoot, 'keywords.json');
+  if (!fs.existsSync(file)) {
+    fail('keywords', 'keywords.json missing');
+    return;
+  }
+  const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const pages = Array.isArray(data.pages) ? data.pages : [];
+  const seen = new Map();
+  const covered = new Set();
+
+  for (const page of pages) {
+    const route = page.path;
+    const primary = String(page.primary_keyword ?? '').trim();
+    const key = primary.toLowerCase();
+    if (!key) {
+      fail('keywords', `${route}: missing primary keyword`);
+      continue;
+    }
+    if (seen.has(key)) {
+      fail('keywords', `duplicate primary "${primary}" on ${seen.get(key)} and ${route}`);
+    } else {
+      seen.set(key, route);
+    }
+    if (!INDEXABLE_MONEY_ROUTES.includes(route)) {
+      fail('keywords', `${route}: keywords.json page is not an indexable money route`);
+      continue;
+    }
+    covered.add(route);
+    const htmlFile =
+      route === '/' ? path.join(dist, 'index.html') : path.join(dist, route.slice(1), 'index.html');
+    if (!fs.existsSync(htmlFile)) {
+      fail('keywords', `${route}: built page missing`);
+      continue;
+    }
+    const html = fs.readFileSync(htmlFile, 'utf8');
+    const title = textField(html, /<title>([^<]*)<\/title>/i);
+    const h1 = textField(html, /<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
+    const desc = textField(html, /name="description" content="([^"]*)"/i);
+    for (const [label, value] of [
+      ['title', title],
+      ['h1', h1],
+      ['description', desc],
+    ]) {
+      if (!value.toLowerCase().includes(key)) {
+        fail('keywords', `${route}: primary "${primary}" missing from ${label}`);
+      }
+    }
+    if (title && h1 && title === h1) {
+      fail('keywords', `${route}: title and h1 are identical`);
+    }
+  }
+
+  for (const route of INDEXABLE_MONEY_ROUTES) {
+    if (!covered.has(route)) fail('keywords', `${route}: missing from keywords.json`);
+  }
+}
+
+function bodyAnchors(mainHtml) {
+  const links = [];
+  let i = 0;
+  while ((i = mainHtml.indexOf('<a', i)) !== -1) {
+    const next = mainHtml[i + 2] ?? '';
+    if (!/[\s>/]/.test(next)) {
+      i += 2;
+      continue;
+    }
+    let j = i + 2;
+    let quote = '';
+    for (; j < mainHtml.length; j += 1) {
+      const char = mainHtml[j];
+      if (quote) {
+        if (char === quote) quote = '';
+        continue;
+      }
+      if (char === '"' || char === "'") {
+        quote = char;
+        continue;
+      }
+      if (char === '>') break;
+    }
+    const tag = mainHtml.slice(i, j);
+    const hrefMatch = tag.match(/href="([^"]+)"/);
+    const close = mainHtml.indexOf('</a>', j);
+    const text = mainHtml
+      .slice(j + 1, close === -1 ? j + 1 : close)
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    i = (close === -1 ? j : close) + 1;
+    if (!hrefMatch) continue;
+    links.push({ href: hrefMatch[1], text });
+  }
+  return links;
+}
+
+function auditBodyDestinations() {
+  for (const route of INDEXABLE_MONEY_ROUTES) {
+    const file = route === '/' ? path.join(dist, 'index.html') : path.join(dist, route.slice(1), 'index.html');
+    if (!fs.existsSync(file)) continue;
+    let main = fs.readFileSync(file, 'utf8');
+    const start = main.indexOf('<main');
+    const end = main.indexOf('</main>');
+    if (start === -1 || end === -1) continue;
+    main = main.slice(start, end).replace(/<nav[^>]*aria-label="Breadcrumb"[\s\S]*?<\/nav>/i, '');
+    const counts = new Map();
+    for (const link of bodyAnchors(main)) {
+      let href = link.href.split('#')[0];
+      if (!href.startsWith('/') || href.startsWith('/go/')) continue;
+      if (!href.endsWith('/') && !href.includes('.')) href = `${href}/`;
+      const hits = counts.get(href) ?? [];
+      hits.push(link.text || href);
+      counts.set(href, hits);
+    }
+    for (const [href, hits] of counts) {
+      if (href === route) {
+        fail('links', `${route}: body links to itself (${hits.join(' | ')})`);
+      } else if (hits.length > 1) {
+        fail('links', `${route}: ${href} linked ${hits.length} times from the body (${hits.join(' | ')})`);
+      }
+    }
   }
 }
 
@@ -298,6 +426,7 @@ function main() {
     const route = routeFromFile(file);
     if (!route) continue;
     const html = fs.readFileSync(file, 'utf8');
+    if (/http-equiv="refresh"/i.test(html) && /Redirecting to:/i.test(html)) continue;
     auditPage(route, html, file);
   }
 
@@ -311,6 +440,8 @@ function main() {
   }
 
   auditSitemap();
+  auditKeywords();
+  auditBodyDestinations();
   runCspell();
 
   const total = Object.values(BY_CATEGORY).reduce((n, arr) => n + arr.length, 0);

@@ -3,11 +3,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeLanding from '../components/HomeLanding.astro';
 import { loadContentPage } from '../utils/loadContentPage';
 import { jsonLdForContentPage } from '../utils/contentPageJsonLd';
-import { MAIN_PRODUCT_CHECKOUT, mainProductOffers } from '../data/productCatalog';
-import { PRODUCT_ID, ogImageForPath } from '../data/site';
+import { ogImageForPath } from '../data/site';
 import { PLACEHOLDER_COPY } from '../data/placeholders';
-import { PRIMARY_SHOWCASE_IMAGE } from '../data/showcaseImages';
-import { collectionPageSchema, faqPageSchemaFromPairs, itemListSchema, productSchema } from '../utils/schema';
+import { faqPageSchemaFromPairs, itemListSchema, webPageSchema } from '../utils/schema';
 import { faqItemsFromMarkdown } from '../utils/markdownFaq';
 import { HERO_SECTION_LCP_PRELOAD } from '../data/showcaseImages';
 
@@ -16,32 +14,18 @@ const home = homeEntry.data as { title: string; description: string; slug: strin
 const homeFaqs = faqItemsFromMarkdown(homeEntry.body);
 
 const jsonLd = [
-  collectionPageSchema({
+  webPageSchema({
     name: home.title,
     description: home.description,
     url: '/',
   }),
   itemListSchema([
-    { name: 'FragPunk cheat pricing', url: '/fragpunk-cheats-pricing/' },
-    { name: 'FragPunk cheat features', url: '/features/' },
-    { name: 'FragPunk Cloud DMA', url: '/cloud-dma/' },
-    { name: 'FragPunk cheat requirements', url: '/system-requirements/' },
-    { name: 'FragPunk cheat updates', url: '/faq/' },
+    { name: 'Deadlock aimbot features', url: '/deadlock-aimbot/' },
+    { name: 'Deadlock ESP features', url: '/deadlock-esp/' },
+    { name: 'Deadlock cheat pricing', url: '/deadlock-cheats-price/' },
+    { name: 'Cloud DMA requirements', url: '/cloud-dma/' },
+    { name: 'Deadlock cheat setup requirements', url: '/system-requirements/' },
   ]),
-  productSchema({
-    name: PLACEHOLDER_COPY.productName,
-    description: home.description,
-    url: '/',
-    offerUrl: MAIN_PRODUCT_CHECKOUT,
-    sku: 'main-product',
-    image: PRIMARY_SHOWCASE_IMAGE,
-    productId: PRODUCT_ID,
-    offers: mainProductOffers.map((o) => ({
-      name: o.name,
-      priceUsd: o.priceUsd,
-      url: o.url,
-    })),
-  }),
   ...jsonLdForContentPage({
     route: '/',
     seoTitle: home.title,

@@ -84,10 +84,14 @@
 }
 
 .content-markdown :where(table) {
-  width: 100%;
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow-x: auto;
   border-collapse: collapse;
   margin: 1rem 0 1.5rem;
   font-size: 0.9375rem;
+  -webkit-overflow-scrolling: touch;
 }
 
 .content-markdown :where(th, td) {

@@ -1,86 +1,67 @@
 {
-  "website": "fragpunk-cheat.com",
+  "website": "deadlock-cheats.org",
   "language": "en-US",
   "market": "United States",
-  "seo_strategy": "Commercial and transactional intent for listed FragPunk PC access",
+  "seo_strategy": "One primary keyword per live Deadlock money URL, taken from the page title already on the site.",
   "pages": [
     {
       "path": "/",
       "page_type": "Homepage",
-      "primary_keyword": "fragpunk cheats",
-      "secondary_keywords": [
-        "fragpunk cheats for pc",
-        "fragpunk aimbot",
-        "fragpunk esp"
-      ],
-      "title_tag": "FragPunk Cheats for PC | Features & Access",
-      "meta_description": "Explore the FragPunk cheat feature set, PC requirements, and current access options. Review the details and view the available offer.",
-      "h1": "FragPunk Cheats for Windows PC",
+      "primary_keyword": "Deadlock cheats",
+      "secondary_keywords": ["Cloud DMA", "access plans"],
+      "title_tag": "Deadlock Cheats | Features, Pricing & Setup",
+      "meta_description": "Compare the listed Deadlock cheats, access plans, and Cloud DMA requirements. Check the current offer before buying.",
+      "h1": "Deadlock Cheats for Competitive Deadlock Gameplay",
       "intent": "commercial"
     },
     {
-      "path": "/fragpunk-cheats-pricing/",
+      "path": "/deadlock-aimbot/",
+      "page_type": "Feature spoke",
+      "primary_keyword": "Deadlock aimbot",
+      "secondary_keywords": ["last-hit prediction", "auto-dodge"],
+      "title_tag": "Deadlock Aimbot | Features & Product Details",
+      "meta_description": "See what the Deadlock aimbot listing includes, what details are missing, and where to check the current product offer.",
+      "h1": "Deadlock Aimbot and Its Available Features",
+      "intent": "commercial"
+    },
+    {
+      "path": "/deadlock-esp/",
+      "page_type": "Feature spoke",
+      "primary_keyword": "Deadlock ESP",
+      "secondary_keywords": ["lane creep ESP", "wallhack"],
+      "title_tag": "Deadlock ESP | Hero, Lane & Map Features",
+      "meta_description": "Review Deadlock ESP features for heroes, lanes, camps, objectives, and souls. Check the listed details before visiting the offer.",
+      "h1": "Deadlock ESP and Hero Information Features",
+      "intent": "commercial"
+    },
+    {
+      "path": "/deadlock-cheats-price/",
       "page_type": "Pricing",
-      "primary_keyword": "fragpunk cheats price",
-      "secondary_keywords": [
-        "fragpunk cheat monthly",
-        "fragpunk lifetime cheat"
-      ],
-      "title_tag": "FragPunk Cheats Price | Monthly & Lifetime",
-      "meta_description": "Compare the 30-day and lifetime FragPunk cheat options, plus the separate Cloud DMA cost. Check current pricing before you buy.",
-      "h1": "FragPunk cheat pricing",
+      "primary_keyword": "Deadlock cheats price",
+      "secondary_keywords": ["Cloud DMA", "lifetime"],
+      "title_tag": "Deadlock Cheats Price | Plans & Costs",
+      "meta_description": "Compare the Deadlock cheats price, Cloud DMA, and the other required purchases. Check the supplier checkout for the current total.",
+      "h1": "Deadlock Cheats Price and Available Plans",
       "intent": "transactional"
-    },
-    {
-      "path": "/features/",
-      "page_type": "Feature hub",
-      "primary_keyword": "fragpunk cheat features",
-      "secondary_keywords": [
-        "fragpunk radar",
-        "fragpunk recoil control"
-      ],
-      "title_tag": "FragPunk Cheat Features | Aimbot, ESP & Radar",
-      "meta_description": "See how the FragPunk aimbot, player ESP, 2D radar, recoil settings, and overlay options are presented. Review the full feature list.",
-      "h1": "FragPunk cheat features",
-      "intent": "commercial"
     },
     {
       "path": "/cloud-dma/",
       "page_type": "Product add-on",
-      "primary_keyword": "fragpunk cloud dma",
-      "secondary_keywords": [
-        "hyper-v fragpunk",
-        "cloud dma setup"
-      ],
-      "title_tag": "FragPunk Cloud DMA | Setup & Requirements",
-      "meta_description": "See what Cloud DMA does for FragPunk, its single-PC Hyper-V setup, required components, and current listed price. Check compatibility first.",
-      "h1": "FragPunk Cloud DMA",
+      "primary_keyword": "Deadlock Cloud DMA",
+      "secondary_keywords": ["Hyper-V", "single-PC"],
+      "title_tag": "Deadlock Cloud DMA | Setup & Requirements",
+      "meta_description": "Learn how Deadlock Cloud DMA works on one Windows PC, its Hyper-V requirements, and the additional services listed by the provider.",
+      "h1": "Deadlock Cloud DMA and How the Setup Works",
       "intent": "commercial"
     },
     {
       "path": "/system-requirements/",
       "page_type": "Requirements guide",
-      "primary_keyword": "fragpunk cheat requirements",
-      "secondary_keywords": [
-        "fragpunk windows 11",
-        "fragpunk pc requirements"
-      ],
-      "title_tag": "FragPunk Cheat Requirements | Windows 10 & 11",
-      "meta_description": "Check the listed Windows 10/11, security, virtualization, and memory requirements for the FragPunk product before purchase.",
-      "h1": "FragPunk system requirements",
-      "intent": "informational"
-    },
-    {
-      "path": "/faq/",
-      "page_type": "FAQ",
-      "primary_keyword": "fragpunk cheat faq",
-      "secondary_keywords": [
-        "fragpunk cheat updates",
-        "fragpunk support"
-      ],
-      "title_tag": "FragPunk Cheat Updates & FAQ | Support",
-      "meta_description": "Find answers about FragPunk cheat updates, supported clients, setup questions, requirements, and where to get product support.",
-      "h1": "FragPunk cheat FAQ",
+      "primary_keyword": "Deadlock cheat setup",
+      "secondary_keywords": ["Windows 10", "Hyper-V"],
+      "title_tag": "Deadlock Cheat Setup | Windows & Hyper-V",
+      "meta_description": "Check the Deadlock cheat setup requirements for Windows, security, memory, and virtualization before you buy it.",
+      "h1": "Deadlock Cheat Setup and System Requirements",
       "intent": "informational"
     }
   ]

@@ -5,6 +5,7 @@ import { cheatTierIcons } from '../data/sectionIcons';
 import SectionHeader from './SectionHeader.astro';
 import CatalogCard from './CatalogCard.astro';
 import { cheatPath } from '../utils/path';
+import { PLACEHOLDER_COPY } from '../data/placeholders';
 
 const s = t.cheats;
 ---
@@ -25,7 +26,7 @@ const s = t.cheats;
           icon={cheatTierIcons[cheat.name] ?? 'crosshair'}
           badge={cheat.badge}
           variant={cheat.variant}
-          buyLabel="Open the listed FragPunk offer"
+          buyLabel={PLACEHOLDER_COPY.cta}
           viewLabel="View details"
         />
       ))}

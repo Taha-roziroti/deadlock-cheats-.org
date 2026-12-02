@@ -94,7 +94,7 @@ const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(sl
           <Breadcrumbs items={breadcrumbs} class="mb-6 md:mb-8" />
         </div>
         <div class="mx-auto grid max-w-6xl items-start gap-10 px-5 lg:grid-cols-[1fr_minmax(18rem,22rem)]">
-          <article class="content-markdown min-w-0 max-w-3xl">
+          <article class="content-markdown min-w-0 max-w-3xl" data-content-body>
             {previewShot ? (
               <ContentHeroImage
                 src={previewShot.src}
@@ -103,7 +103,12 @@ const checkoutChooserIntro = useCheckoutChooser ? checkoutChooserIntroForSlug(sl
               />
             ) : null}
             <Content />
-            {showAdditionalCosts ? <AdditionalCostsCallout class="not-prose mt-8" /> : null}
+            {showAdditionalCosts ? (
+              <AdditionalCostsCallout
+                class="not-prose mt-8"
+                linkRequirements={!entry.body.includes('](/system-requirements/)')}
+              />
+            ) : null}
             <div class="not-prose mt-8 lg:hidden">
               {useCheckoutChooser ? (
                 <CheckoutProductChooser

@@ -120,23 +120,11 @@ function checkPage(route) {
     errors.push(`${route}: missing WebSite JSON-LD`);
   }
 
-  const noProductRoutes = new Set([
-    '/fragpunk-cheats-pricing/',
-    '/features/',
-    '/system-requirements/',
-    '/faq/',
-  ]);
-  const requiresProduct =
-    route !== '/faq/' &&
-    !route.startsWith('/guides/') &&
-    INDEXABLE_MONEY_ROUTES.includes(route) &&
-    !noProductRoutes.has(route);
-  if (
-    requiresProduct &&
-    !html.includes('"@type":"Product"') &&
-    !html.includes('"@type": "Product"')
-  ) {
-    errors.push(`${route}: missing Product JSON-LD on money page`);
+  if (html.includes('"@type":"Product"') || html.includes('"@type": "Product"')) {
+    errors.push(`${route}: Product JSON-LD is not used on this affiliate site`);
+  }
+  if (html.includes('"@type":"Offer"') || html.includes('"@type": "Offer"')) {
+    errors.push(`${route}: Offer JSON-LD is not used on this affiliate site`);
   }
 
   const productFaqRoutes = new Set();
@@ -179,6 +167,9 @@ if (!fs.existsSync(sitemapPath)) {
   }
   if (sitemap.includes('dotacheats.com')) {
     errors.push('sitemap.xml must not reference dotacheats.com');
+  }
+  if (sitemap.includes('placeholder.svg')) {
+    errors.push('sitemap.xml must not reference placeholder.svg');
   }
 }
 

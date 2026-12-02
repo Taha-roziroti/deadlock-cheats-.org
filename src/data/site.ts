@@ -16,23 +16,23 @@ export const TITLE_PREFIX = PLACEHOLDER_COPY.title;
 export const PRODUCT_ID = `${SITE_URL}/#product`;
 
 export const SITE_PURPOSE =
-  'Independent FragPunk product guides, in-game showcase screenshots, and affiliate checkout bridges for Windows PC shoppers.';
+  'Independent Deadlock cheat guides for features, prices, Cloud DMA, and Windows setup. Checkout happens on the vendor site.';
 
 export const SITE_ABOUT = ['Product guides', 'Feature pages', 'Checkout paths', 'Support', 'Windows PC'] as const;
 
 export const LISTED_PRICES = {
-  monthlyUsd: 0,
-  lifetimeUsd: 0,
-  cloudDmaLifetimeUsd: 0,
+  monthlyUsd: 35,
+  lifetimeUsd: 150,
+  cloudDmaLifetimeUsd: 50,
 } as const;
 
 export const SEO_ROUTE_INTENTS: Record<string, string> = {
-  '/': 'FragPunk cheats',
-  '/fragpunk-cheats-pricing/': 'FragPunk cheats price',
-  '/features/': 'FragPunk cheat features',
-  '/cloud-dma/': 'FragPunk Cloud DMA',
-  '/system-requirements/': 'FragPunk cheat requirements',
-  '/faq/': 'FragPunk cheat updates',
+  '/': 'Product guides',
+  '/deadlock-cheats-price/': 'Pricing placeholder',
+  '/deadlock-esp/': 'Features placeholder',
+  '/cloud-dma/': 'Cloud DMA requirements',
+  '/system-requirements/': 'Windows and Hyper-V requirements',
+  '/faq/': 'FAQ placeholder',
 };
 
 export { INDEXABLE_MONEY_ROUTES } from '../../config/site.mjs';
@@ -41,8 +41,8 @@ const og = (file: string) => `/og/${file}`;
 
 export const OG_IMAGES: Record<string, string> = {
   '/': og('home.jpg'),
-  '/fragpunk-cheats-pricing/': og('pricing.jpg'),
-  '/features/': og('default.jpg'),
+  '/deadlock-cheats-price/': og('pricing.jpg'),
+  '/deadlock-esp/': og('default.jpg'),
   '/cloud-dma/': og('cloud-dma.jpg'),
   '/system-requirements/': og('requirements.jpg'),
   '/faq/': og('faq.jpg'),
@@ -65,34 +65,36 @@ export function ogImageForPath(pathname: string): string {
 export const SITEMAP_IMAGES = buildSitemapImages(SITE_URL) as Record<string, { loc: string; title: string }[]>;
 
 /**
- * Legacy keyword paths → canonical FragPunk routes (sync with scripts/verify-redirects.mjs).
- * Canonical Cloud DMA guide: /cloud-dma/ (not /cloud-dma-fragpunk/).
+ * Legacy keyword paths (sync with scripts/verify-redirects.mjs).
+ * Canonical Cloud DMA guide: /cloud-dma/. Canonical requirements guide: /system-requirements/.
  */
 export const KEYWORD_REDIRECTS: [string, string][] = [
-  ['/pricing', '/fragpunk-cheats-pricing/'],
-  ['/pricing/', '/fragpunk-cheats-pricing/'],
-  ['/hwid-spoofer', '/'],
-  ['/hwid-spoofer/', '/'],
+  ['/pricing', '/deadlock-cheats-price/'],
+  ['/pricing/', '/deadlock-cheats-price/'],
   ['/guides/borderlands-3-cheat-system-requirements', '/system-requirements/'],
   ['/guides/borderlands-3-cheat-system-requirements/', '/system-requirements/'],
+  ['/guides/system-requirements', '/system-requirements/'],
+  ['/guides/system-requirements/', '/system-requirements/'],
   ['/cloud-dma-setup', '/cloud-dma/'],
   ['/cloud-dma-setup/', '/cloud-dma/'],
   ['/guides/cloud-dma-setup', '/cloud-dma/'],
   ['/guides/cloud-dma-setup/', '/cloud-dma/'],
+  ['/cloud-dma-fragpunk', '/cloud-dma/'],
+  ['/cloud-dma-fragpunk/', '/cloud-dma/'],
   ['/sitemap-index.xml', '/sitemap.xml'],
   ['/sitemap-0.xml', '/sitemap.xml'],
-  ['/dota-2-vac-ban-risk', '/fragpunk-cheats-pricing/'],
-  ['/dota-2-vac-ban-risk/', '/fragpunk-cheats-pricing/'],
-  ['/dota-2-maphack', '/features/'],
-  ['/dota-2-maphack/', '/features/'],
-  ['/dota-2-hero-esp', '/features/'],
-  ['/dota-2-hero-esp/', '/features/'],
-  ['/dota-2-scripts', '/features/'],
-  ['/dota-2-scripts/', '/features/'],
-  ['/dota-2-cheats-review', '/fragpunk-cheats-pricing/'],
-  ['/dota-2-cheats-review/', '/fragpunk-cheats-pricing/'],
-  ['/arena-breakout-infinite-esp/', '/features/'],
-  ['/arena-breakout-infinite-aimbot/', '/features/'],
-  ['/arc-raiders-esp/', '/features/'],
-  ['/arc-raiders-aimbot/', '/features/'],
+  ['/dota-2-vac-ban-risk', '/deadlock-cheats-price/'],
+  ['/dota-2-vac-ban-risk/', '/deadlock-cheats-price/'],
+  ['/dota-2-maphack', '/deadlock-esp/'],
+  ['/dota-2-maphack/', '/deadlock-esp/'],
+  ['/dota-2-hero-esp', '/deadlock-esp/'],
+  ['/dota-2-hero-esp/', '/deadlock-esp/'],
+  ['/dota-2-scripts', '/deadlock-esp/'],
+  ['/dota-2-scripts/', '/deadlock-esp/'],
+  ['/dota-2-cheats-review', '/deadlock-cheats-price/'],
+  ['/dota-2-cheats-review/', '/deadlock-cheats-price/'],
+  ['/arena-breakout-infinite-esp/', '/deadlock-esp/'],
+  ['/arena-breakout-infinite-aimbot/', '/deadlock-aimbot/'],
+  ['/arc-raiders-esp/', '/deadlock-esp/'],
+  ['/arc-raiders-aimbot/', '/deadlock-aimbot/'],
 ];

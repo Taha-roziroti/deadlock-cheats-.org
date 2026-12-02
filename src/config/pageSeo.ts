@@ -8,121 +8,122 @@ export interface PageSeoEntry {
   description: string;
 }
 
+const money = {
+  home: {
+    title: 'Product guides shell | Layout placeholder site',
+    description:
+      'Placeholder homepage for layout, navigation, and checkout bridges. Add verified product copy, pricing, and screenshots before you index or run paid traffic.',
+  },
+  pricing: {
+    title: 'Pricing placeholder page | Plans and access shell',
+    description:
+      'Placeholder pricing route for plan tables, renewal cadence, and add-on fees. Wire checkout bridges and bind figures to the vendor cart before traffic.',
+  },
+  features: {
+    title: 'Feature modules placeholder | Site shell page',
+    description:
+      'Placeholder features route for module cards and image slots. Add settings lists, vendor disclaimers, and unique stills before you treat this URL as money content.',
+  },
+  cloudDma: {
+    title: 'Cloud DMA placeholder guide | Infrastructure shell',
+    description:
+      'Placeholder Cloud DMA guide for setup notes, virtualization requirements, and add-on billing. Add diagrams once SKU terms are confirmed on the vendor cart.',
+  },
+  requirements: {
+    title: 'PC requirements placeholder | Checklist shell',
+    description:
+      'Placeholder Windows and hardware checklist for shoppers comparing specs before checkout. Replace with verified CPU, RAM, GPU, and security notes from the vendor.',
+  },
+  faq: {
+    title: 'FAQ placeholder hub | Pre-purchase answers',
+    description:
+      'Placeholder FAQ shell for updates, compatibility, checkout routing, and support policy. Replace answers with verified text after you confirm the vendor listing.',
+  },
+} as const;
+
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
-  '/': {
-    title: 'FragPunk Cheats for PC | Features & Access',
-    description:
-      'Explore the FragPunk cheat feature set, PC requirements, and current access options. Review the details and view the available offer.',
-  },
-  '/fragpunk-cheats-pricing/': {
-    title: 'FragPunk Cheats Price | Monthly & Lifetime',
-    description:
-      'Compare the 30-day and lifetime FragPunk cheat options, plus the separate Cloud DMA cost. Check current pricing before you buy.',
-  },
-  '/features/': {
-    title: 'FragPunk Cheat Features | Aimbot, ESP & Radar',
-    description:
-      'See how the FragPunk aimbot, player ESP, 2D radar, recoil settings, and overlay options are presented. Review the full feature list.',
-  },
-  '/cloud-dma/': {
-    title: 'FragPunk Cloud DMA | Setup & Requirements',
-    description:
-      'See what Cloud DMA does for FragPunk, its single-PC Hyper-V setup, required components, and current listed price. Check compatibility first.',
-  },
-  '/system-requirements/': {
-    title: 'FragPunk Cheat Requirements | Windows 10 & 11',
-    description:
-      'Check the listed Windows 10/11, security, virtualization, and memory requirements for the FragPunk product before purchase.',
-  },
+  '/': money.home,
+  '/fragpunk-cheats-pricing/': money.pricing,
+  '/features/': money.features,
+  '/cloud-dma/': money.cloudDma,
+  '/system-requirements/': money.requirements,
   '/fragpunk-aimbot/': {
-    title: 'Fragpunk Aimbot | Placeholder Feature Page',
+    title: 'Aim module placeholder | Feature shell route',
     description:
-      'Placeholder aimbot route for Fragpunk. Add listed settings, screenshots, and checkout context before launch.',
+      'Placeholder aim-related landing page for sliders, settings bullets, and checkout context. Swap in vendor-accurate toggles and screenshots before you run ads.',
   },
   '/fragpunk-esp/': {
-    title: 'Fragpunk ESP | Placeholder Feature Page',
+    title: 'ESP module placeholder | Overlay shell route',
     description:
-      'Placeholder ESP route for Fragpunk. Add overlay details, screenshot slots, and requirements before launch.',
+      'Placeholder ESP route for box styles, distance caps, and team filters. Keep copy unique from the features hub and attach stills that match each toggle name.',
   },
   '/fragpunk-triggerbot/': {
-    title: 'Fragpunk Triggerbot | Placeholder Feature Page',
+    title: 'Trigger module placeholder | Feature shell route',
     description:
-      'Placeholder triggerbot route for Fragpunk. Replace with real module copy and imagery when ready.',
+      'Placeholder trigger route for timing modules and safety notes. Replace with vendor-listed keys, delays, and risk language once the build is verified.',
   },
   '/fragpunk-competitive/': {
-    title: 'Fragpunk Competitive | Placeholder Variant Page',
+    title: 'Competitive tier placeholder | Variant shell',
     description:
-      'Placeholder competitive or ranked variant page for Fragpunk listings. Add vendor notes and imagery later.',
+      'Placeholder variant page for higher-pressure lobbies or ranked modes. Document differences from the core SKU and add unique stills before publishing comparisons.',
   },
   '/best-fragpunk-cheats/': {
-    title: 'Best Fragpunk Cheats | Placeholder Compare Page',
+    title: 'Compare plans placeholder | Ranking shell page',
     description:
-      'Placeholder comparison page for Fragpunk plans and modules. Add tables, screenshots, and pricing before launch.',
+      'Placeholder comparison page for shoppers who want a table before checkout. Add real rows, screenshots, and affiliate disclosure before you rank this URL in search.',
   },
-  '/cloud-dma-fragpunk/': {
-    title: 'Cloud DMA for Fragpunk | Placeholder Setup Page',
-    description:
-      'Placeholder Cloud DMA guide for Fragpunk. Document Hyper-V requirements and add diagrams when ready.',
-  },
-  '/faq/': {
-    title: 'FragPunk Cheat Updates & FAQ | Support',
-    description:
-      'Find answers about FragPunk cheat updates, supported clients, setup questions, requirements, and where to get product support.',
-  },
+  '/cloud-dma-fragpunk/': money.cloudDma,
+  '/faq/': money.faq,
   '/support/': {
-    title: 'FragPunk Cheat Support | Orders & Setup Help',
+    title: 'Support placeholder | Orders and setup shell',
     description:
-      'Get help with FragPunk checkout links, Cloud DMA setup context, Windows requirements, and where to contact the vendor after purchase.',
+      'Placeholder support route for checkout links, setup articles, and email routing. Replace with vendor-specific delivery notes before you publish support hours.',
   },
   '/about/': {
-    title: 'About FragPunk Cheat | Guides & Affiliate Disclosure',
+    title: 'About placeholder | Publisher disclosure shell',
     description:
-      'Learn who publishes FragPunk cheat guides on this domain, how showcase screenshots are used, and how affiliate checkout bridges work.',
+      'Placeholder about page describing who publishes the domain and how affiliate bridges work. Add identity and commission notes before you accept traffic.',
   },
-  '/guides/system-requirements/': {
-    title: 'Fragpunk PC Requirements | Placeholder',
-    description:
-      'Placeholder Windows checklist for Fragpunk modules. Add CPU, RAM, and GPU notes before launch.',
-  },
+  '/guides/system-requirements/': money.requirements,
   '/guides/cloud-dma-setup/': {
-    title: 'Cloud DMA Setup Guide | Placeholder',
+    title: 'Cloud DMA setup placeholder | Legacy guide shell',
     description:
-      'Legacy setup route — see Cloud DMA for Fragpunk for current infrastructure placeholders.',
+      'Legacy setup route placeholder that points to your primary Cloud DMA guide when it is live. Keep URLs stable while you draft Hyper-V steps and firmware notes.',
   },
   '/privacy/': {
-    title: 'Privacy Policy | FragPunk Cheat Site Data Use',
+    title: 'Privacy policy placeholder | Site data use shell',
     description:
-      'How fragpunk-cheat.com uses analytics, support email, cookies on affiliate checkout, and static showcase images. Vendor carts have separate policies.',
+      'Placeholder privacy policy for analytics, support email, and affiliate cookies. Replace with counsel-reviewed language before collecting identifiable support mail.',
   },
   '/terms/': {
-    title: 'Terms of Service | FragPunk Cheat Site Guides',
+    title: 'Terms of service placeholder | Site guide rules',
     description:
-      'Terms for using FragPunk product guides and affiliate checkout on this domain. Binding license and refund rules apply on the vendor checkout page.',
+      'Placeholder terms page for visitors using guides and checkout bridges. Vendor license and refund rules still govern payment after you configure partner URLs.',
   },
   '/contact/': {
-    title: 'Contact Fragpunk Cheat Support | Placeholder',
+    title: 'Contact placeholder | Support routing shell',
     description:
-      'Placeholder contact page for Fragpunk order questions and setup help before vendor checkout.',
+      'Placeholder contact page for order questions and accessibility reports. Wire the vendor inbox and SLA copy before you advertise response times.',
   },
   '/blog/': {
-    title: 'Fragpunk Cheat Blog | Placeholder',
+    title: 'Blog placeholder index | Editorial shell',
     description:
-      'Blog shell for Fragpunk editorial notes. Posts appear when you add entries in src/data/blog/posts.ts.',
+      'Blog shell for dated notes and patch summaries. Posts appear when you add entries in src/data/blog/posts.ts and attach unique placeholder stills.',
   },
   '/forum/': {
-    title: 'Fragpunk Cheat Forum | Placeholder',
+    title: 'Forum placeholder index | Community shell',
     description:
-      'Forum shell with placeholder threads. Replace with real Fragpunk community topics when you launch.',
+      'Forum shell with placeholder threads and moderation rules. Replace topics with real community discussion once you launch support or Discord bridges.',
   },
   '/products/fragpunk-cheats/': {
-    title: 'Fragpunk Products | Placeholder Catalog',
+    title: 'Product catalog placeholder | Tier shell index',
     description:
-      'Placeholder catalog for Fragpunk tiers and utilities. Wire SKUs, checkout bridges, and screenshots before launch.',
+      'Placeholder catalog for tier and utility SKUs. Wire checkout bridges, carousel images, and requirement blocks before you list products in search.',
   },
   '/products/fragpunk-cheats/utilities/': {
-    title: 'Fragpunk Utilities | Placeholder Compare',
+    title: 'Utilities placeholder | Add-on compare shell',
     description:
-      'Placeholder utility comparison for HWID and add-on SKUs. Add Fragpunk use cases before launch.',
+      'Placeholder utility comparison for HWID and infrastructure SKUs. Document scope, billing, and screenshots before you link utilities from the homepage.',
   },
 };
 

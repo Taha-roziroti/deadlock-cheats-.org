@@ -44,6 +44,40 @@ Judgment from `keywords.json`, built copy, showcase images. Status as of pass 1 
 | `/terms/` | pass | pass | pass | pass | pass | pass | pass | |
 | `/contact/` | pass | pass | pass | pass | pass | pass | pass | |
 
+## Decisions (Deadlock site, 2026-12-02)
+
+- `keywords.json` tracks the six live money URLs on deadlock-cheats.org. The earlier FragPunk entries were leftover template data, not the pages that ship.
+- Anchor regions stay `header`, `footer`, `breadcrumb`, `toc`, and `body`, detected by `verify-anchor-text.mjs` and `scripts/build-anchor-inventory.mjs`.
+- `/go/*` bridges are the only internal links allowed to leave this site through a redirect. They stay out of the sitemap. Real vendor URLs were already supplied, so the buttons do not go back to a placeholder.
+- Title and description length stay on the existing verifier ranges (35–72 and 110–165) so the two gates do not fight.
+
+## Closed (2026-12-02)
+
+Stopped after two green audit passes. A later confirmation run of `npm run audit` also exited 0 with no further code changes. Single Lighthouse samples, not a median of three:
+
+| Page | Form | Performance | Accessibility | Best practices | SEO |
+|---|---|---:|---:|---:|---:|
+| Home | mobile | 87 | 96 | 100 | 100 |
+| Home | desktop | 97 | 93 | 100 | 100 |
+| Pricing | mobile | 90 | 93 | 100 | 100 |
+
+Floor of 95 is missed on mobile performance and on desktop/pricing accessibility. No further pass was started.
+
+## Pass 1 (Deadlock — 2026-12-02)
+
+- **Evidence:** `npm run audit` exited 0 after the keyword map, image recompress, and body-link cleanup.
+- **Keyword map:** `keywords.json` now lists the six live money URLs. Each primary phrase is in that page's title, H1, and meta description. The three descriptions that did not already contain the primary were edited only enough to include it and stay inside 110–165 characters.
+- **Images:** `enemy-shrine-label.webp` and `street-objective-minimap.webp` were recompressed to 69 KB and 55 KB in both `public/images/product` and `public/images/showcase`.
+- **Links:** the homepage body linked the same spoke more than once (article, hero, setup buttons, workflow buttons, and product cards). Each spoke now has one body link, from the guide cards. The homepage article keeps the sentences and drops the extra anchors. The Cloud DMA page keeps its setup-guide link and the extra-cost note no longer repeats it.
+- **Perf templates:** `audit:perf` now measures `/`, `/deadlock-aimbot/`, `/deadlock-esp/`, `/deadlock-cheats-price/`, `/cloud-dma/`, `/system-requirements/`, and `/404.html`.
+- **Not in this pass:** Lighthouse median, Playwright click-through, and the resource-budget script. Those stay for the next pass. Do not treat the old FragPunk review table as the current site.
+
+## Pass 0 (Deadlock baseline — 2026-12-02)
+
+- **Stack:** Astro 7 static build, `config/site.mjs`, Astro redirects, `public/_redirects`, `scripts/redirects.mjs`.
+- **Evidence:** `npm run audit` exited 0 on the current Deadlock pages before the keyword-map refresh.
+- **Remaining:** `keywords.json` and `audit:perf` templates still named FragPunk routes. Image files `enemy-shrine-label.webp` (170 KB) and `street-objective-minimap.webp` (145 KB) were over the 120 KB content-image budget.
+
 ## Pass 0 (baseline — 2026-12-02)
 
 - **Stack:** Astro 7, static `dist/`, `config/site.mjs`, `public/_redirects`, verifiers in `npm run build`.

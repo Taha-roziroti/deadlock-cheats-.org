@@ -37,98 +37,98 @@ export const siteFaqs: SiteFaqItem[] = [
     id: 'updates',
     topic: 'products',
     icon: 'faqStatus',
-    q: 'Where are FragPunk cheat updates published?',
+    q: 'Where will product updates be documented?',
     a: a(
-      'Update notes come from the vendor changelog, not from this domain. After a FragPunk patch, treat feature descriptions here as stale until the vendor listing matches them. This site does not promise same-day updates.',
+      'Placeholder answer. Point shoppers to your vendor changelog or status page once the listing is live.',
     ),
   },
   {
     id: 'compatibility',
     topic: 'setup',
     icon: 'faqDiscordHelp',
-    q: 'Which Windows versions are listed for FragPunk cheat compatibility?',
+    q: 'Which operating systems will you list?',
     a: a(
-      `Windows 10 and Windows 11 are the listed clients. Details, including virtualization for Cloud DMA, are on the ${link('requirements page', '/system-requirements/')}.`,
+      `Placeholder answer. Replace with verified OS notes on the ${link('requirements page', '/system-requirements/')}.`,
     ),
   },
   {
     id: 'pricing-listed',
     topic: 'plans',
     icon: 'faqComparePlans',
-    q: 'How much do FragPunk cheats cost?',
+    q: 'How should shoppers read prices on this shell?',
     a: a(
-      `The main package was listed at $35 for 30 days and $150 for lifetime on December 2, 2026. Cloud DMA was listed at $50 and is not included. See ${link('current access options and pricing', '/fragpunk-cheats-pricing/')}.`,
+      `Placeholder answer. Hero metrics and cards show TBD until you publish figures on the ${link('plan placeholder page', '/fragpunk-cheats-pricing/')}.`,
     ),
   },
   {
     id: 'cloud-dma-separate',
     topic: 'products',
     icon: 'faqProductsPage',
-    q: 'Is Cloud DMA included with the main purchase?',
+    q: 'Is Cloud DMA bundled with the core SKU?',
     a: a(
-      `No. Cloud DMA is a separate license. GREENWARD, Static Server, and AWS are separate again. Read the ${link('FragPunk Cloud DMA licensing page', '/cloud-dma/')} before you add those costs.`,
+      `Placeholder answer. Document add-on SKUs on the ${link('Cloud DMA page', '/cloud-dma/')} when terms are confirmed.`,
     ),
   },
   {
     id: 'checkout-flow',
     topic: 'plans',
     icon: 'faqAfterBuy',
-    q: 'How does purchase checkout work?',
+    q: 'How does checkout work on this template?',
     a: a(
-      `A general buy button opens a ${link('choice between the main package and Cloud DMA', PRIMARY_CHECKOUT_PATH)}. The Cloud DMA page skips that choice and opens the Cloud DMA offer.`,
+      `Placeholder answer. The ${link('checkout hub', PRIMARY_CHECKOUT_PATH)} hands off to vendor URLs you configure under /go/.`,
     ),
   },
   {
     id: 'features-together',
     topic: 'products',
     icon: 'faqProductsPage',
-    q: 'Where are aimbot, ESP, and radar explained?',
+    q: 'Where will module groups be explained?',
     a: a(
-      `They are one product, so they share the ${link('features page', '/features/')}. This site does not publish separate aimbot or ESP URLs.`,
+      `Placeholder answer. Use the ${link('features page', '/features/')} until you split aim, ESP, or radar into dedicated URLs.`,
     ),
   },
   {
     id: 'hwid',
     topic: 'safety',
     icon: 'faqBanRisk',
-    q: 'Do you sell a FragPunk HWID spoofer?',
+    q: 'Will you list HWID utilities here?',
     a: a(
-      'No. The hardware-ID utility reviewed for this site does not name FragPunk, so it is not offered as a FragPunk product.',
+      'Placeholder answer. Add HWID SKUs only when the vendor listing names them and you have screenshots ready.',
     ),
   },
   {
     id: 'support',
     topic: 'setup',
     icon: 'faqStatus',
-    q: 'Where do I get FragPunk cheat support?',
+    q: 'Who handles order support?',
     a: a(
-      `License delivery and reset questions belong to the vendor that takes payment. This site can only correct its own pages. Email ${SITE_DOMAIN} for a broken link or a wrong price, and use the receipt address for order issues.`,
+      `Placeholder answer. License delivery stays with the payment vendor. Email ${SITE_DOMAIN} only for broken links on this site.`,
     ),
   },
   {
     id: 'risk-disclaimer',
     topic: 'safety',
     icon: 'faqBanRisk',
-    q: 'Can you guarantee I will not be banned?',
+    q: 'Can this site guarantee undetected play?',
     a: a(
-      'No. Cheat software can violate the game terms. FragPunk has publicly reported permanent bans related to cheat use. This site does not promise undetected play, zero bans, or ongoing compatibility.',
+      'Placeholder answer. Third-party tools may violate game terms. Replace with your risk disclaimer before taking traffic.',
     ),
   },
   {
     id: 'affiliate',
     topic: 'plans',
     icon: 'faqAfterBuy',
-    q: 'Are the checkout links affiliate links?',
+    q: 'Are checkout links affiliate links?',
     a: a(
-      `${PLACEHOLDER_COPY.siteName} may earn a commission if you buy through the vendor bridge. The listed USD prices are the vendor figures we copied on December 2, 2026. The cart total is the one that matters.`,
+      `${PLACEHOLDER_COPY.siteName} may earn a commission when you configure partner URLs. Cart totals on the vendor site are authoritative.`,
     ),
   },
 ];
 
 export const SITE_FAQ_SECTION_COPY = {
   eyebrow: 'FAQ',
-  title: 'FragPunk cheat questions answered',
-  subtitle: 'Updates, Windows clients, Cloud DMA, checkout, and where to get vendor support.',
+  title: 'Placeholder questions',
+  subtitle: 'Replace with verified answers about updates, compatibility, checkout, and support.',
 } as const;
 
 export const CONTEXTUAL_FAQ_SECTION_COPY = {

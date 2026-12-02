@@ -12,11 +12,7 @@ import { PRODUCT_ID, SITE_URL } from '../data/site';
 import { PLACEHOLDER_COPY } from '../data/placeholders';
 import { productSchema } from './schema';
 
-import { ABI_PAGE_PREVIEW } from '../data/abiImages';
-
-const ROUTE_PRODUCT_IMAGE: Record<string, string> = {
-  '/cloud-dma/': ABI_PAGE_PREVIEW['/cloud-dma/']!,
-};
+const ROUTE_PRODUCT_IMAGE: Record<string, string> = {};
 
 export function productJsonLdForRoute(
   route: string,
@@ -46,7 +42,7 @@ export function productJsonLdForRoute(
 
   if (checkout === 'cloud-dma') {
     return productSchema({
-      name: 'FragPunk Cloud DMA',
+      name: 'Cloud DMA (placeholder)',
       description,
       url: route,
       offerUrl: CLOUD_DMA_CHECKOUT,

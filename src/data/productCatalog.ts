@@ -3,23 +3,23 @@ import { MONTHLY_ACCESS_DAYS } from './productPricing';
 import { PLACEHOLDER_COPY } from './placeholders';
 
 export const PUBLISHER_DISCLAIMER =
-  'This site is an independent affiliate publisher. It is not operated or endorsed by FragPunk. Cheat software can violate the game terms, and the publisher has reported permanent bans for cheat use. Nothing here promises undetected play.';
+  'Placeholder disclaimer — replace with your affiliate disclosure, publisher independence, and risk language before taking traffic.';
 
 export const FEATURE_TOOL_DISCLAIMER =
-  'Feature names follow the vendor list. Confirm the current build on checkout. Prices were listed on December 2, 2026 and can change.';
+  'Placeholder disclaimer — confirm feature names and prices on the vendor listing before checkout.';
 
 export const CLOUD_DMA_ADDITIONAL_SERVICES = [
   {
-    name: 'GREENWARD',
-    summary: 'Listed as a separate purchase. It is not included in the $50 Cloud DMA price.',
+    name: 'Add-on A (placeholder)',
+    summary: 'Placeholder note for a separately billed component.',
   },
   {
-    name: 'Static Server',
-    summary: 'Listed as a required separate purchase alongside Cloud DMA.',
+    name: 'Add-on B (placeholder)',
+    summary: 'Placeholder note for another separately billed component.',
   },
   {
-    name: 'AWS',
-    summary: 'Listed as a required separate purchase. Budget it with the provider, not inside the $50 line.',
+    name: 'Add-on C (placeholder)',
+    summary: 'Placeholder note for infrastructure you must budget outside core checkout.',
   },
 ] as const;
 
@@ -28,21 +28,21 @@ export const CLOUD_DMA_CHECKOUT = checkoutPath('cloudDma');
 export const HWID_SPOOFER_CHECKOUT = checkoutPath('hwidSpoofer');
 
 export const mainProductOffers = [
-  { name: `${PLACEHOLDER_COPY.productName} — 30 days`, priceUsd: 35, url: MAIN_PRODUCT_CHECKOUT },
+  { name: `${PLACEHOLDER_COPY.productName} — 31 days`, priceUsd: 35, url: MAIN_PRODUCT_CHECKOUT },
   { name: `${PLACEHOLDER_COPY.productName} — Lifetime`, priceUsd: 150, url: MAIN_PRODUCT_CHECKOUT },
 ] as const;
 
 export const faceitVersionOffers = mainProductOffers;
 
 export const cloudDmaOffer = {
-  name: 'FragPunk Cloud DMA — Lifetime',
+  name: 'Cloud DMA — Lifetime',
   priceUsd: 50,
   url: CLOUD_DMA_CHECKOUT,
 } as const;
 
 export const hwidSpooferOffer = {
   name: 'Utility license (placeholder)',
-  priceUsd: 0,
+  priceUsd: 50,
   url: HWID_SPOOFER_CHECKOUT,
 } as const;
 
@@ -51,34 +51,25 @@ export const mainProductFeatures = [
   'Placeholder feature bullet two',
   'Placeholder feature bullet three',
   'Placeholder feature bullet four',
-  'Placeholder feature bullet five',
+] as const;
+
+export const PRODUCT_REQUIREMENTS = [
   'Windows 10 and Windows 11 64-bit (placeholder)',
 ] as const;
 
-export const mainProductRequirements = [
-  'Client: placeholder launcher notes',
-  'OS: Windows 10 or Windows 11 64-bit (placeholder)',
-  'Hardware: placeholder RAM and CPU notes',
-  'Security: placeholder virtualization notes',
-  'Network: stable internet for activation (placeholder)',
-] as const;
+export const PRODUCT_REQUIREMENTS_NOTES = {
+  client: 'Client: placeholder launcher notes',
+  os: 'OS: Windows 10 or Windows 11 64-bit (placeholder)',
+  hardware: 'Hardware: placeholder RAM and CPU notes',
+  security: 'Security: placeholder virtualization notes',
+  network: 'Network: stable internet for activation (placeholder)',
+} as const;
 
-export const cloudDmaRequirements = [
+export const CLOUD_DMA_REQUIREMENTS = [
   'Windows 10 or Windows 11 64-bit with Hyper-V capable edition (placeholder)',
   'CPU virtualization enabled (placeholder)',
   'Hyper-V and firmware checklist (placeholder)',
   'Minimum RAM placeholder',
-  'Separate vendor purchases placeholder',
 ] as const;
 
-export const monthlyPlanCopy = {
-  priceUsd: 0,
-  durationLabel: `${MONTHLY_ACCESS_DAYS}-day access (TBD)`,
-  renewal: 'Monthly preview placeholder — confirm on vendor checkout.',
-} as const;
-
-export const lifetimePlanCopy = {
-  priceUsd: 0,
-  durationLabel: 'Lifetime access (TBD)',
-  renewal: 'Lifetime preview placeholder — confirm patch support on vendor SKU.',
-} as const;
+export { MONTHLY_ACCESS_DAYS };

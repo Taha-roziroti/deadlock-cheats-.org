@@ -59,6 +59,7 @@ export function checkoutForSlug(slug: string): string {
     case 'pro':
     case 'elite':
     case 'unlock-all':
+      return checkoutPath('mainProduct');
     case 'ugc':
     case 'account-recovery':
     default:
@@ -110,6 +111,8 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('ugc');
   }
   if (
+    href.includes('%2Fproducts%2Fdeadlock') ||
+    href.includes('/products/deadlock') ||
     href.includes('%2Fproducts%2Ffragpunk') ||
     href.includes('/products/fragpunk') ||
     href.includes('fragpunk-novaxware') ||

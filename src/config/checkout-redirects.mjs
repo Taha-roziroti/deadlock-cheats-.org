@@ -5,12 +5,12 @@ const zadeyoProduct = (path, query = '') =>
   `${ZADEYO_BASE}?to=${encodeURIComponent(path)}${query ? `&${query}` : ''}`;
 
 export const CHECKOUT_URLS = {
-  mainProduct: zadeyoProduct('/products/fragpunk-novaxware', 'sf=zadeyo'),
+  mainProduct: zadeyoProduct('/products/deadlock', 'sf=zadeyo'),
   cloudDma: zadeyoProduct('/products/cloud-dma'),
   hwidSpoofer: zadeyoProduct('/products/hwid-spoofer'),
-  fragpunk: zadeyoProduct('/products/fragpunk-novaxware', 'sf=zadeyo'),
-  skinChanger: zadeyoProduct('/products/fragpunk-novaxware', 'sf=zadeyo'),
-  ugc: zadeyoProduct('/products/fragpunk-novaxware', 'sf=zadeyo'),
+  fragpunk: zadeyoProduct('/products/deadlock', 'sf=zadeyo'),
+  skinChanger: zadeyoProduct('/products/deadlock', 'sf=zadeyo'),
+  ugc: zadeyoProduct('/products/deadlock', 'sf=zadeyo'),
 };
 
 /** Slugs served by `src/pages/go/[slug].astro` (instant client redirect — no edge 302). */

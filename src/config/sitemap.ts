@@ -1,4 +1,5 @@
 import type { SitemapItem } from '@astrojs/sitemap';
+import { INDEXABLE_MONEY_ROUTES } from '../../config/site.mjs';
 import { blogPosts } from '../data/blog';
 import { parseBlogDate } from '../utils/schema';
 import sitemapLastmod from '../data/sitemap-lastmod.json';
@@ -26,14 +27,7 @@ function pathnameFromUrl(url: string): string {
 export function sitemapSerialize(item: SitemapItem): SitemapItem | undefined {
   const path = pathnameFromUrl(item.url);
 
-  const indexable = new Set([
-    '/',
-    '/fragpunk-cheats-pricing/',
-    '/features/',
-    '/cloud-dma/',
-    '/system-requirements/',
-    '/faq/',
-  ]);
+  const indexable = new Set(INDEXABLE_MONEY_ROUTES);
   if (!indexable.has(path)) return undefined;
 
   if (path.includes('/404') || path.startsWith('/go/') || path.includes('/rss.xml')) {

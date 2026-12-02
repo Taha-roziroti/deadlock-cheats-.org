@@ -9,7 +9,7 @@ const iconSource = source;
 
 /** Matches logo plate and site.webmanifest theme_color. */
 const ICON_BG = { r: 0, g: 0, b: 0, alpha: 1 };
-const BRAND_LABEL = 'FragPunk';
+const BRAND_LABEL = 'Deadlock';
 
 if (!fs.existsSync(iconSource)) {
   console.error('generate-brand-icons: missing source at', iconSource);
@@ -18,10 +18,13 @@ if (!fs.existsSync(iconSource)) {
 
 function resizeToSquare(size) {
   return sharp(iconSource)
-    .resize(size, size, {
+    .resize(size * 4, size * 4, {
       fit: 'contain',
       background: ICON_BG,
+      kernel: 'lanczos3',
     })
+    .sharpen({ sigma: 0.8 })
+    .resize(size, size, { kernel: 'lanczos3' })
     .png();
 }
 

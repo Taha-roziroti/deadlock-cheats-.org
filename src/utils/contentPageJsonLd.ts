@@ -141,7 +141,7 @@ export function jsonLdForContentPage(input: {
       const productUrl = input.route;
       blocks.push(
         productSchema({
-          name: 'FragPunk Cloud DMA',
+          name: 'Cloud DMA (placeholder)',
           description: input.metaDescription,
           url: productUrl,
           offerUrl: CLOUD_DMA_CHECKOUT,

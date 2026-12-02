@@ -4,14 +4,16 @@ const DEFAULT =
   'Pick a license below. Affiliate checkout opens on the next step after you confirm the product.';
 
 export const CHECKOUT_CHOOSER_INTRO: Record<string, string> = {
-  '/features/':
-    'Use this chooser when you already know which FragPunk tier fits your playstyle. Compare aim and ESP sections above, then start checkout for the main package or Cloud DMA.',
-  '/fragpunk-cheats-pricing/':
-    'Pricing on this page is informational until you select a SKU. Choose the main FragPunk build or Cloud DMA here; the HWID utility is not linked to this game on the vendor listing.',
+  '/deadlock-cheats-price/':
+    'Prices above are the listed Deadlock license and the separate Cloud DMA license. Pick which checkout to open. Access length is chosen on the vendor site, not here.',
   '/system-requirements/':
-    'Requirements cover Windows build and hardware only. Once your PC matches the checklist, pick the same product line you intend to run so the checkout panel matches your cart.',
+    'After the Windows and Hyper-V checklist, choose the Deadlock license or the Cloud DMA license. The spoofer listing does not name Deadlock, so confirm that product on its own checkout page.',
+  '/features/':
+    'Placeholder chooser copy for the features route. Replace with guidance that matches your SKU list.',
+  '/fragpunk-cheats-pricing/':
+    'Placeholder chooser copy for the pricing route. Confirm figures on the vendor cart before launch.',
   '/faq/':
-    'Answers above explain compatibility and billing. When you are ready to buy, select the main product or Cloud DMA below—support topics stay separate from the affiliate checkout flow.',
+    'Placeholder chooser copy for the FAQ route. Keep support answers separate from checkout buttons.',
 };
 
 export function checkoutChooserIntroForSlug(slug: string): string {
@@ -19,4 +21,4 @@ export function checkoutChooserIntroForSlug(slug: string): string {
 }
 
 export const GO_CHECKOUT_INTRO =
-  'This hub is for deep links and support hand-offs. Choose the main FragPunk package, Cloud DMA, or other listed SKU, then continue to the vendor checkout.';
+  'Placeholder checkout hub copy. Wire deep links per SKU and explain the vendor hand-off.';

@@ -1,6 +1,6 @@
 ---
 import { t } from '../i18n';
-import { PRIMARY_CHECKOUT_PATH } from '../config/checkout';
+import { checkoutPath } from '../config/checkout';
 import { heroSlides } from '../data/landingData';
 import { compatibilityIcons, heroStatIcons, heroStatusPills } from '../data/sectionIcons';
 import ImageSlider from './ImageSlider.astro';
@@ -12,6 +12,12 @@ import { Button } from '@/components/starwind/button';
 import { Badge } from '@/components/starwind/badge';
 
 const h = t.hero;
+
+const heroBg = HERO_SECTION_BACKGROUND;
+const heroSrcSet =
+  heroBg.endsWith('.svg') || heroBg.includes('/images/product/') || heroBg.includes('/images/hero/')
+    ? undefined
+    : responsiveSrcSet(heroBg.replace(/-\d+\.webp$/, '').replace(/\.webp$/, ''), HERO_IMAGE_WIDTHS);
 
 const heroMarqueePills = [
   ...heroStatusPills,
@@ -25,12 +31,12 @@ const heroMarqueePills = [
 <section
   id="hero"
   class="relative overflow-hidden border-b border-border"
-  aria-labelledby="hero-title"
+  aria-label="Deadlock cheats"
 >
   <div class="pointer-events-none absolute inset-0" aria-hidden="true">
     <img
-      src={HERO_SECTION_BACKGROUND}
-      srcset={responsiveSrcSet('/images/hero/fragpunk-hero.webp', HERO_IMAGE_WIDTHS)}
+      src={heroBg}
+      srcset={heroSrcSet}
       sizes="100vw"
       alt={HERO_BACKGROUND_ALT}
       width={1920}
@@ -38,7 +44,7 @@ const heroMarqueePills = [
       loading="eager"
       decoding="async"
       fetchpriority="high"
-      class="absolute inset-0 h-full w-full object-cover object-[center_18%] brightness-[0.92] saturate-[1.12]"
+      class="absolute inset-0 h-full w-full object-cover object-center brightness-[0.9] saturate-[1.08]"
     />
     <div class="absolute inset-0 bg-background/40" />
     <div
@@ -52,14 +58,6 @@ const heroMarqueePills = [
       <div class="w-full max-w-xl space-y-6 text-left md:space-y-7 lg:max-w-2xl">
         <Badge variant="secondary" class="normal-case tracking-normal">{h.eyebrow}</Badge>
 
-        <h1
-          id="hero-title"
-          class="text-4xl font-semibold leading-[1.08] tracking-tight md:text-5xl lg:text-[3.25rem]"
-        >
-          <span class="block text-foreground">{h.titleLine1}</span>
-          <span class="mt-1 block text-primary">{h.titleLine2}</span>
-        </h1>
-
         <p class="max-w-xl text-sm leading-relaxed text-neutral-500 dark:text-neutral-400 md:text-base">
           {h.subtitle}
         </p>
@@ -67,7 +65,7 @@ const heroMarqueePills = [
         <div class="flex flex-wrap justify-start gap-3 sm:gap-4">
           <Button
             as="a"
-            href={PRIMARY_CHECKOUT_PATH}
+            href={checkoutPath('mainProduct')}
             variant="primary"
             size="lg"
             class="rounded-xl"
@@ -75,23 +73,18 @@ const heroMarqueePills = [
             {h.ctaPrimary}
             <Icon name="arrowRight" size={18} />
           </Button>
-          <Button
-            as="a"
-            href="/fragpunk-cheats-pricing/"
-            variant="secondary"
-            size="lg"
-            class="rounded-xl"
-          >
-            {h.ctaDiscord}
-          </Button>
         </div>
         <p class="max-w-xl text-xs leading-relaxed text-muted-foreground">
-          Affiliate disclosure: some checkout links are paid referrals. This site is independent and is not operated or endorsed by FragPunk.
+          Affiliate disclosure: some checkout links are paid referrals. This site is independent and is not operated or endorsed by the game publisher.
         </p>
       </div>
 
       <div class="mx-auto flex w-full max-w-xl flex-col items-center gap-5 lg:mx-0 lg:max-w-none lg:items-end">
-        <ImageSlider images={heroSlides} id="hero-slider" variant="hero" desktopOnly />
+        {
+          heroSlides.some((slide) => !slide.src.endsWith('.svg')) ? (
+            <ImageSlider images={heroSlides} id="hero-slider" variant="hero" desktopOnly />
+          ) : null
+        }
         <div class="grid w-full grid-cols-2 gap-2.5 sm:gap-3 md:grid-cols-4 lg:grid-cols-2">
           {h.metrics.map((m, i) => (
             <div class="flex min-w-0 items-center gap-3 rounded-xl border border-border/80 bg-card/70 px-3 py-3 shadow-sm shadow-black/10 transition-colors hover:border-border">

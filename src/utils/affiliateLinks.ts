@@ -10,7 +10,9 @@ function normalizeSlug(slug: string): string {
 export function isDirectCheckoutSlug(slug: string): boolean {
   const normalized = normalizeSlug(slug);
   if (normalized.includes('cloud-dma')) return true;
-  if (normalized.includes('hwid-spoofer')) return true;
+  if (normalized === '/' || normalized.includes('deadlock-aimbot') || normalized.includes('deadlock-esp')) {
+    return true;
+  }
   return false;
 }
 

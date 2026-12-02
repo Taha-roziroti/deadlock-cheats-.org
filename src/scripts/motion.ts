@@ -15,6 +15,12 @@ const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: r
 /** Elements already on screen at load are left alone (protects LCP and avoids flicker). */
 const isInitiallyVisible = (el: Element) => el.getBoundingClientRect().top < window.innerHeight * 0.9;
 
+/** Hero, header, H1, and the likely LCP image never animate. */
+const isProtected = (el: Element) =>
+  el.tagName === 'H1' ||
+  el.closest('h1, #hero, [data-site-header]') !== null ||
+  el.querySelector('h1') !== null;
+
 const tick = (time: number) => lenis?.raf(time * 1000);
 
 const variants: Record<string, gsap.TweenVars> = {
@@ -27,7 +33,7 @@ const variants: Record<string, gsap.TweenVars> = {
 
 function setupReveals() {
   gsap.utils.toArray<HTMLElement>('[data-reveal]').forEach((el) => {
-    if (isInitiallyVisible(el)) return;
+    if (isProtected(el) || isInitiallyVisible(el)) return;
     const key = el.dataset.reveal ?? 'up';
     const v = variants[key] ?? variants.up;
     gsap.from(el, {
@@ -43,7 +49,7 @@ function setupReveals() {
 function setupStagger() {
   gsap.utils.toArray<HTMLElement>('[data-reveal-stagger]').forEach((group) => {
     const items = Array.from(group.children);
-    if (!items.length || isInitiallyVisible(group)) return;
+    if (!items.length || isProtected(group) || isInitiallyVisible(group)) return;
     gsap.from(items, {
       opacity: 0,
       y: 30,
@@ -59,7 +65,7 @@ function setupStagger() {
 function setupMarkdownMotion() {
   const headingSel = '[data-content-body] h2, [data-content-body] h3';
   gsap.utils.toArray<HTMLElement>(headingSel).forEach((el) => {
-    if (isInitiallyVisible(el)) return;
+    if (isProtected(el) || isInitiallyVisible(el)) return;
     gsap.from(el, {
       opacity: 0,
       y: 30,
@@ -70,7 +76,7 @@ function setupMarkdownMotion() {
   });
 
   gsap.utils.toArray<HTMLElement>('[data-content-body] img').forEach((el) => {
-    if (isInitiallyVisible(el)) return;
+    if (isProtected(el) || isInitiallyVisible(el) || el.closest('#hero')) return;
     gsap.from(el, {
       opacity: 0,
       scale: 0.96,
@@ -117,9 +123,16 @@ function setupAnchorNavigation() {
   });
 }
 
+function markNativeScrollers() {
+  document.querySelectorAll<HTMLElement>('.content-markdown table, .content-markdown pre').forEach((el) => {
+    el.setAttribute('data-lenis-prevent', '');
+  });
+}
+
 function startMotion() {
   if (started || prefersReducedMotion()) return;
   started = true;
+  markNativeScrollers();
 
   const useLenis = true;
 

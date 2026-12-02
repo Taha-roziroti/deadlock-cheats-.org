@@ -1,7 +1,30 @@
-/** Single source of truth for monthly access length (FAQ and plan selector). Matches Zadeyo listing. */
-export const MONTHLY_ACCESS_DAYS = 30;
+/**
+ * Listed prices copied from the Zadeyo product pages (duration is chosen there, not here).
+ * Deadlock: 31 days $35, lifetime $150.
+ * Cloud DMA: lifetime $50.
+ * HWID spoofer: 31 days $50, lifetime $150.
+ */
+
+export const MONTHLY_ACCESS_DAYS = 31;
 
 export type ProductPlanId = 'monthly' | 'lifetime' | 'onetime';
+
+export interface ListedPrice {
+  label: string;
+  priceUsd: number;
+}
+
+export const LISTED_PRODUCT_PRICES: Record<string, ListedPrice[]> = {
+  'main-product': [
+    { label: '31 days', priceUsd: 35 },
+    { label: 'Lifetime', priceUsd: 150 },
+  ],
+  'cloud-dma': [{ label: 'Lifetime', priceUsd: 50 }],
+  'hwid-spoofer': [
+    { label: '31 days', priceUsd: 50 },
+    { label: 'Lifetime', priceUsd: 150 },
+  ],
+};
 
 export interface ProductPlan {
   id: ProductPlanId;
@@ -10,53 +33,31 @@ export interface ProductPlan {
   priceNote: string;
 }
 
-const mainProductPlans: ProductPlan[] = [
-  {
-    id: 'monthly',
-    label: 'Monthly',
-    priceUsd: 35,
-    priceNote: `USD · ${MONTHLY_ACCESS_DAYS}-day access`,
-  },
-  { id: 'lifetime', label: 'Lifetime', priceUsd: 150, priceNote: 'USD · one-time' },
-];
+export function listedPrices(productSlug: string): ListedPrice[] {
+  return LISTED_PRODUCT_PRICES[productSlug] ?? LISTED_PRODUCT_PRICES['main-product']!;
+}
 
-const hwidSpooferPlans: ProductPlan[] = [
-  {
-    id: 'onetime',
-    label: 'Lifetime access',
-    priceUsd: 0,
-    priceNote: 'USD · one-time',
-  },
-];
+export function fromPriceUsd(productSlug: string): number {
+  const rows = listedPrices(productSlug);
+  return Math.min(...rows.map((row) => row.priceUsd));
+}
 
-const cloudDmaPlans: ProductPlan[] = [
-  {
-    id: 'lifetime',
-    label: 'Lifetime license',
-    priceUsd: 50,
-    priceNote: 'USD · Cloud DMA license only; GREENWARD, Static Server, and AWS are separate',
-  },
-];
-
-const standardPlans: ProductPlan[] = mainProductPlans;
-
-const ugcPlans: ProductPlan[] = [
-  { id: 'onetime', label: 'One-time access', priceUsd: 50, priceNote: 'USD · one-time' },
-];
-
-export function getProductPlans(productSlug: string): ProductPlan[] {
-  if (productSlug === 'ugc') return ugcPlans;
-  if (productSlug === 'hwid-spoofer') return hwidSpooferPlans;
-  if (productSlug === 'cloud-dma') return cloudDmaPlans;
-  if (productSlug === 'main-product' || productSlug === 'borderlands-3') return mainProductPlans;
-  return standardPlans;
+export function priceSummary(productSlug: string): string {
+  return listedPrices(productSlug)
+    .map((row) => `${row.label} $${row.priceUsd}`)
+    .join(' · ');
 }
 
 export function formatPlanPrice(usd: number): string {
   return `$${usd}`;
 }
 
-export function checkoutUrlWithPlan(baseUrl: string, planId: ProductPlanId): string {
-  const separator = baseUrl.includes('?') ? '&' : '?';
-  return `${baseUrl}${separator}plan=${planId}`;
+/** Display-only. Buy buttons must not append a plan query — Zadeyo owns duration. */
+export function getProductPlans(productSlug: string): ProductPlan[] {
+  return listedPrices(productSlug).map((row) => ({
+    id: row.label.toLowerCase().includes('life') ? 'lifetime' : 'monthly',
+    label: row.label,
+    priceUsd: row.priceUsd,
+    priceNote: 'USD · chosen on checkout',
+  }));
 }

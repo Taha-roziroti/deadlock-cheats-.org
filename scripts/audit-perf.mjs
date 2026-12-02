@@ -15,11 +15,11 @@ const base = `http://127.0.0.1:${port}`;
 
 const TEMPLATES = [
   { name: 'home', path: '/' },
-  { name: 'pricing', path: '/fragpunk-cheats-pricing/' },
-  { name: 'features', path: '/features/' },
+  { name: 'pricing', path: '/deadlock-cheats-price/' },
+  { name: 'aimbot', path: '/deadlock-aimbot/' },
+  { name: 'esp', path: '/deadlock-esp/' },
   { name: 'cloud-dma', path: '/cloud-dma/' },
   { name: 'requirements', path: '/system-requirements/' },
-  { name: 'faq', path: '/faq/' },
   { name: '404', path: '/404.html' },
 ];
 

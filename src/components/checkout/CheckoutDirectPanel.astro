@@ -3,8 +3,7 @@ import Icon from '../icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
 import { checkoutPathForProductId } from '../../config/checkout';
 import type { CheckoutProductId } from './CheckoutProductPicker.astro';
-import { formatPlanPrice, getProductPlans } from '../../data/productPricing';
-import { PLACEHOLDER_COPY } from '../../data/placeholders';
+import { formatPlanPrice, fromPriceUsd, priceSummary } from '../../data/productPricing';
 
 interface Props {
   product: CheckoutProductId;
@@ -13,32 +12,26 @@ interface Props {
 
 const { product, class: className } = Astro.props;
 
-const catalog: Record<
-  CheckoutProductId,
-  { label: string; detail: string; planSlug: CheckoutProductId }
-> = {
+const catalog: Record<CheckoutProductId, { label: string; detail: string }> = {
   'main-product': {
-    label: PLACEHOLDER_COPY.productName,
-    detail: 'Monthly or lifetime access on the listed Windows build',
-    planSlug: 'main-product',
+    label: 'Main plan',
+    detail: priceSummary('main-product'),
   },
   'cloud-dma': {
-    label: 'Cloud DMA license',
-    detail: 'Hyper-V infrastructure layer',
-    planSlug: 'cloud-dma',
+    label: 'Cloud DMA',
+    detail: priceSummary('cloud-dma'),
   },
   'hwid-spoofer': {
     label: 'HWID Spoofer',
-    detail: 'Hardware ID reset utility',
-    planSlug: 'hwid-spoofer',
+    detail: priceSummary('hwid-spoofer'),
   },
 };
 
 const meta = catalog[product];
 const price =
-  product === 'main-product'
-    ? `From ${formatPlanPrice(getProductPlans('main-product')[0]!.priceUsd)}`
-    : formatPlanPrice(getProductPlans(meta.planSlug)[0]!.priceUsd);
+  product === 'cloud-dma'
+    ? formatPlanPrice(fromPriceUsd(product))
+    : `From ${formatPlanPrice(fromPriceUsd(product))}`;
 const href = checkoutPathForProductId(product);
 ---
 

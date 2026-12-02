@@ -2,7 +2,6 @@
 import { t } from "../i18n";
 import { setupStepIcons } from "../data/sectionIcons";
 import Icon from "./icons/Icon.astro";
-import { Button } from "@/components/starwind/button";
 import {
   Card,
   CardContent,
@@ -215,27 +214,5 @@ const lastRowIndex = why.rows.length - 1;
       </ol>
     </div>
 
-    <div
-      class="deployment-footer mt-8 flex flex-col items-stretch gap-3 border-t border-border/80 pt-8 sm:flex-row sm:justify-start sm:gap-4 md:mt-10 lg:justify-center"
-    >
-      <Button
-        as="a"
-        href={t.setup.ctaPrimaryHref}
-        variant="primary"
-        size="lg"
-        class="deployment-cta-primary w-full rounded-xl sm:w-auto"
-      >
-        {t.setup.ctaPrimary}
-      </Button>
-      <Button
-        as="a"
-        href={t.setup.ctaSecondaryHref}
-        variant="secondary"
-        size="lg"
-        class="deployment-cta-secondary w-full rounded-xl sm:w-auto"
-      >
-        {t.setup.ctaSecondary}
-      </Button>
-    </div>
   </div>
 </section>

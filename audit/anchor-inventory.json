@@ -1,21 +1,29 @@
 {
-  "generatedAt": "2026-12-01T20:46:53.953Z",
-  "count": 383,
+  "generatedAt": "2026-12-02T13:21:25.278Z",
+  "count": 344,
   "anchors": [
     {
       "page": "/about/",
       "region": "header",
-      "text": "FragPunk Cheat",
-      "normalized": "fragpunk cheat",
+      "text": "deadlock-cheats.org",
+      "normalized": "deadlock-cheats.org",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/features/",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/about/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -23,7 +31,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -37,25 +45,25 @@
     {
       "page": "/about/",
       "region": "header",
-      "text": "Requirements primary nav",
-      "normalized": "requirements primary nav",
+      "text": "Setup primary nav",
+      "normalized": "setup primary nav",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/features/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -63,7 +71,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -77,17 +85,9 @@
     {
       "page": "/about/",
       "region": "header",
-      "text": "Requirements mobile menu",
-      "normalized": "requirements mobile menu",
+      "text": "Setup mobile menu",
+      "normalized": "setup mobile menu",
       "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/about/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
       "rel": ""
     },
     {
@@ -103,7 +103,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fabout%2F&amp;text=About%20FragPunk%20Cheat%20%7C%20Guides%20%26%20Affiliate%20Disclosure",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fabout%2F&amp;text=About%20placeholder%20%7C%20Publisher%20disclosure%20shell",
       "rel": "noopener noreferrer"
     },
     {
@@ -111,7 +111,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fabout%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fabout%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -119,7 +119,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fabout%2F&amp;text=About%20FragPunk%20Cheat%20%7C%20Guides%20%26%20Affiliate%20Disclosure",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fabout%2F&amp;text=About%20placeholder%20%7C%20Publisher%20disclosure%20shell",
       "rel": "noopener noreferrer"
     },
     {
@@ -127,7 +127,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fabout%2F&amp;title=About%20FragPunk%20Cheat%20%7C%20Guides%20%26%20Affiliate%20Disclosure",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fabout%2F&amp;title=About%20placeholder%20%7C%20Publisher%20disclosure%20shell",
       "rel": "noopener noreferrer"
     },
     {
@@ -135,23 +135,31 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=About%20FragPunk%20Cheat%20%7C%20Guides%20%26%20Affiliate%20Disclosure%20https%3A%2F%2Ffragpunk-cheat.com%2Fabout%2F",
+      "href": "https://wa.me/?text=About%20placeholder%20%7C%20Publisher%20disclosure%20shell%20https%3A%2F%2Fdeadlock-cheats.org%2Fabout%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "FragPunk Cheat site footer",
-      "normalized": "fragpunk cheat site footer",
+      "text": "deadlock-cheats.org site footer",
+      "normalized": "deadlock-cheats.org site footer",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/features/",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/about/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -159,7 +167,7 @@
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -173,49 +181,41 @@
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Requirements",
-      "normalized": "requirements",
+      "text": "Setup",
+      "normalized": "setup",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/about/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
       "href": "/#products",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
       "href": "/go/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/about/",
       "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
+      "text": "Windows checklist",
+      "normalized": "windows checklist",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -253,17 +253,25 @@
     {
       "page": "/cloud-dma/",
       "region": "header",
-      "text": "FragPunk Cheat",
-      "normalized": "fragpunk cheat",
+      "text": "deadlock-cheats.org",
+      "normalized": "deadlock-cheats.org",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/features/",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -271,7 +279,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -285,25 +293,25 @@
     {
       "page": "/cloud-dma/",
       "region": "header",
-      "text": "Requirements primary nav",
-      "normalized": "requirements primary nav",
+      "text": "Setup primary nav",
+      "normalized": "setup primary nav",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/features/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -311,7 +319,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -325,17 +333,9 @@
     {
       "page": "/cloud-dma/",
       "region": "header",
-      "text": "Requirements mobile menu",
-      "normalized": "requirements mobile menu",
+      "text": "Setup mobile menu",
+      "normalized": "setup mobile menu",
       "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/cloud-dma/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
       "rel": ""
     },
     {
@@ -349,25 +349,33 @@
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "FragPunk cheat features page",
-      "normalized": "fragpunk cheat features page",
-      "href": "/features/",
+      "text": "Deadlock cheat product and advertised features",
+      "normalized": "deadlock cheat product and advertised features",
+      "href": "/",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "main FragPunk compatibility checklist",
-      "normalized": "main fragpunk compatibility checklist",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/cloud-dma/",
-      "region": "breadcrumb",
-      "text": "Check the current Cloud DMA listing",
-      "normalized": "check the current cloud dma listing",
+      "text": "View the current Cloud DMA offer",
+      "normalized": "view the current cloud dma offer",
       "href": "/go/main-product/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
+      "region": "breadcrumb",
+      "text": "Deadlock cheats pricing page",
+      "normalized": "deadlock cheats pricing page",
+      "href": "/deadlock-cheats-price/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
+      "region": "breadcrumb",
+      "text": "Windows and virtualization setup guide",
+      "normalized": "windows and virtualization setup guide",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -381,17 +389,9 @@
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "installation and Hyper-V checklist",
-      "normalized": "installation and hyper-v checklist",
-      "href": "/guides/cloud-dma-setup/",
-      "rel": ""
-    },
-    {
-      "page": "/cloud-dma/",
-      "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fcloud-dma%2F&amp;text=FragPunk%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fcloud-dma%2F&amp;text=Deadlock%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
       "rel": "noopener noreferrer"
     },
     {
@@ -399,7 +399,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fcloud-dma%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fcloud-dma%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -407,7 +407,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fcloud-dma%2F&amp;text=FragPunk%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fcloud-dma%2F&amp;text=Deadlock%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
       "rel": "noopener noreferrer"
     },
     {
@@ -415,7 +415,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fcloud-dma%2F&amp;title=FragPunk%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fcloud-dma%2F&amp;title=Deadlock%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements",
       "rel": "noopener noreferrer"
     },
     {
@@ -423,23 +423,31 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=FragPunk%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements%20https%3A%2F%2Ffragpunk-cheat.com%2Fcloud-dma%2F",
+      "href": "https://wa.me/?text=Deadlock%20Cloud%20DMA%20%7C%20Setup%20%26%20Requirements%20https%3A%2F%2Fdeadlock-cheats.org%2Fcloud-dma%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "FragPunk Cheat site footer",
-      "normalized": "fragpunk cheat site footer",
+      "text": "deadlock-cheats.org site footer",
+      "normalized": "deadlock-cheats.org site footer",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/features/",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/cloud-dma/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -447,7 +455,7 @@
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -461,49 +469,41 @@
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Requirements",
-      "normalized": "requirements",
+      "text": "Setup",
+      "normalized": "setup",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/cloud-dma/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
       "href": "/#products",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
       "href": "/go/",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/cloud-dma/",
       "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
+      "text": "Windows checklist",
+      "normalized": "windows checklist",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -540,318 +540,46 @@
     },
     {
       "page": "/contact/",
-      "region": "header",
-      "text": "FragPunk Cheat",
-      "normalized": "fragpunk cheat",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/features/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/fragpunk-cheats-pricing/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "header",
-      "text": "Requirements primary nav",
-      "normalized": "requirements primary nav",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/features/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/fragpunk-cheats-pricing/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "header",
-      "text": "Requirements mobile menu",
-      "normalized": "requirements mobile menu",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "checkout and DMA FAQ",
-      "normalized": "checkout and dma faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "PC requirements guide",
-      "normalized": "pc requirements guide",
-      "href": "/guides/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "loot and player markers",
-      "normalized": "loot and player markers",
-      "href": "/fragpunk-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "aimbot field notes",
-      "normalized": "aimbot field notes",
-      "href": "/arc-raiders-aimbot/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "account strike versus HWID explainer",
-      "normalized": "account strike versus hwid explainer",
-      "href": "/best-fragpunk-cheats/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "passthrough DMA prep walkthrough",
-      "normalized": "passthrough dma prep walkthrough",
-      "href": "/guides/cloud-dma-setup/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "privacy policy for analytics and email",
-      "normalized": "privacy policy for analytics and email",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "independent publisher about page",
-      "normalized": "independent publisher about page",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "loot marker coverage",
-      "normalized": "loot marker coverage",
-      "href": "/fragpunk-esp/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "homepage plan hero",
-      "normalized": "homepage plan hero",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "FragPunk Cheat site footer",
-      "normalized": "fragpunk cheat site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/features/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/fragpunk-cheats-pricing/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "Requirements",
-      "normalized": "requirements",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
+      "region": "body",
+      "text": "Redirecting from /contact/ to /support/",
+      "normalized": "redirecting from /contact/ to /support/",
       "href": "/support/",
       "rel": ""
     },
     {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/contact/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "header",
-      "text": "FragPunk Cheat",
-      "normalized": "fragpunk cheat",
+      "text": "deadlock-cheats.org",
+      "normalized": "deadlock-cheats.org",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/features/",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/deadlock-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-aimbot/",
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "header",
       "text": "Cloud DMA primary nav",
       "normalized": "cloud dma primary nav",
@@ -859,39 +587,39 @@
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "header",
-      "text": "Requirements primary nav",
-      "normalized": "requirements primary nav",
+      "text": "Setup primary nav",
+      "normalized": "setup primary nav",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/features/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "header",
       "text": "Cloud DMA mobile menu",
       "normalized": "cloud dma mobile menu",
@@ -899,23 +627,15 @@
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "header",
-      "text": "Requirements mobile menu",
-      "normalized": "requirements mobile menu",
+      "text": "Setup mobile menu",
+      "normalized": "setup mobile menu",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/faq/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Home",
       "normalized": "home",
@@ -923,375 +643,111 @@
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
-      "text": "full feature breakdown",
-      "normalized": "full feature breakdown",
-      "href": "/features/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "main FragPunk product page",
-      "normalized": "main fragpunk product page",
+      "text": "main Deadlock cheats product page",
+      "normalized": "main deadlock cheats product page",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
-      "text": "monthly and lifetime prices",
-      "normalized": "monthly and lifetime prices",
-      "href": "/fragpunk-cheats-pricing/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA requirements",
-      "normalized": "cloud dma requirements",
+      "text": "Deadlock Cloud DMA requirements",
+      "normalized": "deadlock cloud dma requirements",
       "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
-      "text": "Share on X",
-      "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffaq%2F&amp;text=FragPunk%20Cheat%20Updates%20%7C%20FAQ%20%26%20Support",
-      "rel": "noopener noreferrer"
+      "text": "Deadlock pricing guide",
+      "normalized": "deadlock pricing guide",
+      "href": "/deadlock-cheats-price/",
+      "rel": ""
     },
     {
-      "page": "/faq/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
-      "text": "Share on Facebook",
-      "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Ffaq%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Share on Telegram",
-      "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffaq%2F&amp;text=FragPunk%20Cheat%20Updates%20%7C%20FAQ%20%26%20Support",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Share on Reddit",
-      "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffaq%2F&amp;title=FragPunk%20Cheat%20Updates%20%7C%20FAQ%20%26%20Support",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Share on WhatsApp",
-      "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=FragPunk%20Cheat%20Updates%20%7C%20FAQ%20%26%20Support%20https%3A%2F%2Ffragpunk-cheat.com%2Ffaq%2F",
-      "rel": "noopener noreferrer"
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "FragPunk Cheat site footer",
-      "normalized": "fragpunk cheat site footer",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/features/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/fragpunk-cheats-pricing/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA",
-      "normalized": "cloud dma",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Requirements",
-      "normalized": "requirements",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
-      "href": "/#products",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Support",
-      "normalized": "support",
-      "href": "/support/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Who publishes this site",
-      "normalized": "who publishes this site",
-      "href": "/about/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Analytics and cookie notice",
-      "normalized": "analytics and cookie notice",
-      "href": "/privacy/",
-      "rel": ""
-    },
-    {
-      "page": "/faq/",
-      "region": "breadcrumb",
-      "text": "Purchase and refund rules",
-      "normalized": "purchase and refund rules",
-      "href": "/terms/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "header",
-      "text": "FragPunk Cheat",
-      "normalized": "fragpunk cheat",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/features/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "header",
-      "text": "Pricing primary nav",
-      "normalized": "pricing primary nav",
-      "href": "/fragpunk-cheats-pricing/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "header",
-      "text": "Cloud DMA primary nav",
-      "normalized": "cloud dma primary nav",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "header",
-      "text": "Requirements primary nav",
-      "normalized": "requirements primary nav",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/features/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "header",
-      "text": "Pricing mobile menu",
-      "normalized": "pricing mobile menu",
-      "href": "/fragpunk-cheats-pricing/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "header",
-      "text": "Cloud DMA mobile menu",
-      "normalized": "cloud dma mobile menu",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "header",
-      "text": "Requirements mobile menu",
-      "normalized": "requirements mobile menu",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "breadcrumb",
-      "text": "Home",
-      "normalized": "home",
-      "href": "/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA page",
-      "normalized": "cloud dma page",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "breadcrumb",
-      "text": "listed PC and security requirements",
-      "normalized": "listed pc and security requirements",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "breadcrumb",
-      "text": "View the current FragPunk product and features",
-      "normalized": "view the current fragpunk product and features",
+      "text": "Check the Deadlock aimbot product offer",
+      "normalized": "check the deadlock aimbot product offer",
       "href": "/go/main-product/",
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffeatures%2F&amp;text=FragPunk%20Cheat%20Features%20%7C%20Aimbot%2C%20ESP%20%26%20Radar",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-aimbot%2F&amp;text=Deadlock%20Aimbot%20%7C%20Features%20%26%20Product%20Details",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Ffeatures%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-aimbot%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffeatures%2F&amp;text=FragPunk%20Cheat%20Features%20%7C%20Aimbot%2C%20ESP%20%26%20Radar",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-aimbot%2F&amp;text=Deadlock%20Aimbot%20%7C%20Features%20%26%20Product%20Details",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffeatures%2F&amp;title=FragPunk%20Cheat%20Features%20%7C%20Aimbot%2C%20ESP%20%26%20Radar",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-aimbot%2F&amp;title=Deadlock%20Aimbot%20%7C%20Features%20%26%20Product%20Details",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=FragPunk%20Cheat%20Features%20%7C%20Aimbot%2C%20ESP%20%26%20Radar%20https%3A%2F%2Ffragpunk-cheat.com%2Ffeatures%2F",
+      "href": "https://wa.me/?text=Deadlock%20Aimbot%20%7C%20Features%20%26%20Product%20Details%20https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-aimbot%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
-      "text": "FragPunk Cheat site footer",
-      "normalized": "fragpunk cheat site footer",
+      "text": "deadlock-cheats.org site footer",
+      "normalized": "deadlock-cheats.org site footer",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/features/",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/deadlock-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Cloud DMA",
       "normalized": "cloud dma",
@@ -1299,55 +755,47 @@
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
-      "text": "Requirements",
-      "normalized": "requirements",
+      "text": "Setup",
+      "normalized": "setup",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/features/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
       "href": "/#products",
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
       "href": "/go/",
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
+      "text": "Windows checklist",
+      "normalized": "windows checklist",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Support",
       "normalized": "support",
@@ -1355,7 +803,7 @@
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Who publishes this site",
       "normalized": "who publishes this site",
@@ -1363,7 +811,7 @@
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Analytics and cookie notice",
       "normalized": "analytics and cookie notice",
@@ -1371,7 +819,7 @@
       "rel": ""
     },
     {
-      "page": "/features/",
+      "page": "/deadlock-aimbot/",
       "region": "breadcrumb",
       "text": "Purchase and refund rules",
       "normalized": "purchase and refund rules",
@@ -1379,31 +827,39 @@
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "header",
-      "text": "FragPunk Cheat",
-      "normalized": "fragpunk cheat",
+      "text": "deadlock-cheats.org",
+      "normalized": "deadlock-cheats.org",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/features/",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/deadlock-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-cheats-price/",
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "header",
       "text": "Cloud DMA primary nav",
       "normalized": "cloud dma primary nav",
@@ -1411,39 +867,39 @@
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "header",
-      "text": "Requirements primary nav",
-      "normalized": "requirements primary nav",
+      "text": "Setup primary nav",
+      "normalized": "setup primary nav",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/features/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "header",
       "text": "Cloud DMA mobile menu",
       "normalized": "cloud dma mobile menu",
@@ -1451,23 +907,15 @@
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "header",
-      "text": "Requirements mobile menu",
-      "normalized": "requirements mobile menu",
+      "text": "Setup mobile menu",
+      "normalized": "setup mobile menu",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Home",
       "normalized": "home",
@@ -1475,103 +923,111 @@
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
-      "text": "View the current FragPunk product prices",
-      "normalized": "view the current fragpunk product prices",
+      "text": "Check the current Deadlock product price",
+      "normalized": "check the current deadlock product price",
       "href": "/go/main-product/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
-      "text": "FragPunk feature guide",
-      "normalized": "fragpunk feature guide",
-      "href": "/features/",
-      "rel": ""
-    },
-    {
-      "page": "/fragpunk-cheats-pricing/",
-      "region": "breadcrumb",
-      "text": "Cloud DMA setup and requirements",
-      "normalized": "cloud dma setup and requirements",
+      "text": "Cloud DMA pricing and setup explanation",
+      "normalized": "cloud dma pricing and setup explanation",
       "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
-      "text": "See the current FragPunk pricing and access options",
-      "normalized": "see the current fragpunk pricing and access options",
+      "text": "Deadlock setup requirements",
+      "normalized": "deadlock setup requirements",
+      "href": "/system-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-cheats-price/",
+      "region": "breadcrumb",
+      "text": "View the current Deadlock plans and pricing",
+      "normalized": "view the current deadlock plans and pricing",
       "href": "/go/main-product/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffragpunk-cheats-pricing%2F&amp;text=FragPunk%20Cheats%20Price%20%7C%20Monthly%20%26%20Lifetime",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-cheats-price%2F&amp;text=Deadlock%20Cheats%20Price%20%7C%20Plans%20%26%20Costs",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Ffragpunk-cheats-pricing%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-cheats-price%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffragpunk-cheats-pricing%2F&amp;text=FragPunk%20Cheats%20Price%20%7C%20Monthly%20%26%20Lifetime",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-cheats-price%2F&amp;text=Deadlock%20Cheats%20Price%20%7C%20Plans%20%26%20Costs",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Ffragpunk-cheats-pricing%2F&amp;title=FragPunk%20Cheats%20Price%20%7C%20Monthly%20%26%20Lifetime",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-cheats-price%2F&amp;title=Deadlock%20Cheats%20Price%20%7C%20Plans%20%26%20Costs",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=FragPunk%20Cheats%20Price%20%7C%20Monthly%20%26%20Lifetime%20https%3A%2F%2Ffragpunk-cheat.com%2Ffragpunk-cheats-pricing%2F",
+      "href": "https://wa.me/?text=Deadlock%20Cheats%20Price%20%7C%20Plans%20%26%20Costs%20https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-cheats-price%2F",
       "rel": "noopener noreferrer"
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
-      "text": "FragPunk Cheat site footer",
-      "normalized": "fragpunk cheat site footer",
+      "text": "deadlock-cheats.org site footer",
+      "normalized": "deadlock-cheats.org site footer",
       "href": "/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/features/",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/deadlock-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Cloud DMA",
       "normalized": "cloud dma",
@@ -1579,55 +1035,47 @@
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
-      "text": "Requirements",
-      "normalized": "requirements",
+      "text": "Setup",
+      "normalized": "setup",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/fragpunk-cheats-pricing/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
       "href": "/#products",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
       "href": "/go/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
+      "text": "Windows checklist",
+      "normalized": "windows checklist",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Support",
       "normalized": "support",
@@ -1635,7 +1083,7 @@
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Who publishes this site",
       "normalized": "who publishes this site",
@@ -1643,7 +1091,7 @@
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Analytics and cookie notice",
       "normalized": "analytics and cookie notice",
@@ -1651,11 +1099,299 @@
       "rel": ""
     },
     {
-      "page": "/fragpunk-cheats-pricing/",
+      "page": "/deadlock-cheats-price/",
       "region": "breadcrumb",
       "text": "Purchase and refund rules",
       "normalized": "purchase and refund rules",
       "href": "/terms/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "header",
+      "text": "deadlock-cheats.org",
+      "normalized": "deadlock-cheats.org",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "header",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/deadlock-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "header",
+      "text": "Pricing primary nav",
+      "normalized": "pricing primary nav",
+      "href": "/deadlock-cheats-price/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "header",
+      "text": "Cloud DMA primary nav",
+      "normalized": "cloud dma primary nav",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "header",
+      "text": "Setup primary nav",
+      "normalized": "setup primary nav",
+      "href": "/system-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "header",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "header",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/deadlock-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "header",
+      "text": "Pricing mobile menu",
+      "normalized": "pricing mobile menu",
+      "href": "/deadlock-cheats-price/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "header",
+      "text": "Cloud DMA mobile menu",
+      "normalized": "cloud dma mobile menu",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "header",
+      "text": "Setup mobile menu",
+      "normalized": "setup mobile menu",
+      "href": "/system-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Home",
+      "normalized": "home",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Deadlock aimbot page",
+      "normalized": "deadlock aimbot page",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "main Deadlock cheats page",
+      "normalized": "main deadlock cheats page",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Deadlock cheats pricing guide",
+      "normalized": "deadlock cheats pricing guide",
+      "href": "/deadlock-cheats-price/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "View the current Deadlock ESP product offer",
+      "normalized": "view the current deadlock esp product offer",
+      "href": "/go/main-product/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Share on X",
+      "normalized": "share on x",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-esp%2F&amp;text=Deadlock%20ESP%20%7C%20Hero%2C%20Lane%20%26%20Map%20Features",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Share on Facebook",
+      "normalized": "share on facebook",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-esp%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Share on Telegram",
+      "normalized": "share on telegram",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-esp%2F&amp;text=Deadlock%20ESP%20%7C%20Hero%2C%20Lane%20%26%20Map%20Features",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Share on Reddit",
+      "normalized": "share on reddit",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-esp%2F&amp;title=Deadlock%20ESP%20%7C%20Hero%2C%20Lane%20%26%20Map%20Features",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Share on WhatsApp",
+      "normalized": "share on whatsapp",
+      "href": "https://wa.me/?text=Deadlock%20ESP%20%7C%20Hero%2C%20Lane%20%26%20Map%20Features%20https%3A%2F%2Fdeadlock-cheats.org%2Fdeadlock-esp%2F",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "deadlock-cheats.org site footer",
+      "normalized": "deadlock-cheats.org site footer",
+      "href": "/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/deadlock-esp/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Pricing",
+      "normalized": "pricing",
+      "href": "/deadlock-cheats-price/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA",
+      "normalized": "cloud dma",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Setup",
+      "normalized": "setup",
+      "href": "/system-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
+      "href": "/#products",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
+      "href": "/go/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Windows checklist",
+      "normalized": "windows checklist",
+      "href": "/system-requirements/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Support",
+      "normalized": "support",
+      "href": "/support/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Who publishes this site",
+      "normalized": "who publishes this site",
+      "href": "/about/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Analytics and cookie notice",
+      "normalized": "analytics and cookie notice",
+      "href": "/privacy/",
+      "rel": ""
+    },
+    {
+      "page": "/deadlock-esp/",
+      "region": "breadcrumb",
+      "text": "Purchase and refund rules",
+      "normalized": "purchase and refund rules",
+      "href": "/terms/",
+      "rel": ""
+    },
+    {
+      "page": "/faq/",
+      "region": "body",
+      "text": "Redirecting from /faq/ to /system-requirements/",
+      "normalized": "redirecting from /faq/ to /system-requirements/",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -1677,17 +1413,25 @@
     {
       "page": "/",
       "region": "header",
-      "text": "FragPunk Cheat",
-      "normalized": "fragpunk cheat",
+      "text": "deadlock-cheats.org",
+      "normalized": "deadlock-cheats.org",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/features/",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -1695,7 +1439,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -1709,25 +1453,25 @@
     {
       "page": "/",
       "region": "header",
-      "text": "Requirements primary nav",
-      "normalized": "requirements primary nav",
+      "text": "Setup primary nav",
+      "normalized": "setup primary nav",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/features/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -1735,7 +1479,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -1749,89 +1493,25 @@
     {
       "page": "/",
       "region": "header",
-      "text": "Requirements mobile menu",
-      "normalized": "requirements mobile menu",
+      "text": "Setup mobile menu",
+      "normalized": "setup mobile menu",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "FragPunk Cheats",
-      "normalized": "fragpunk cheats",
-      "href": "/go/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "FragPunk Cloud DMA",
-      "normalized": "fragpunk cloud dma",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Ranked &amp; custom match modules",
-      "normalized": "ranked &amp; custom match modules",
-      "href": "/features/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Cloud DMA information page",
-      "normalized": "cloud dma information page",
-      "href": "/cloud-dma/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "full FragPunk price comparison",
-      "normalized": "full fragpunk price comparison",
-      "href": "/fragpunk-cheats-pricing/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Check the current FragPunk product listing",
-      "normalized": "check the current fragpunk product listing",
+      "region": "body",
+      "text": "View the Deadlock cheat offer",
+      "normalized": "view the deadlock cheat offer",
       "href": "/go/main-product/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "FragPunk system requirements page",
-      "normalized": "fragpunk system requirements page",
-      "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "updates and FAQ page",
-      "normalized": "updates and faq page",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2F&amp;text=FragPunk%20Cheats%20for%20PC%20%7C%20Features%20%26%20Access",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2F&amp;text=Deadlock%20Cheats%20%7C%20Features%2C%20Pricing%20%26%20Setup",
       "rel": "noopener noreferrer"
     },
     {
@@ -1839,7 +1519,7 @@
       "region": "header",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -1847,7 +1527,7 @@
       "region": "header",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2F&amp;text=FragPunk%20Cheats%20for%20PC%20%7C%20Features%20%26%20Access",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2F&amp;text=Deadlock%20Cheats%20%7C%20Features%2C%20Pricing%20%26%20Setup",
       "rel": "noopener noreferrer"
     },
     {
@@ -1855,7 +1535,7 @@
       "region": "header",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2F&amp;title=FragPunk%20Cheats%20for%20PC%20%7C%20Features%20%26%20Access",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2F&amp;title=Deadlock%20Cheats%20%7C%20Features%2C%20Pricing%20%26%20Setup",
       "rel": "noopener noreferrer"
     },
     {
@@ -1863,23 +1543,31 @@
       "region": "header",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=FragPunk%20Cheats%20for%20PC%20%7C%20Features%20%26%20Access%20https%3A%2F%2Ffragpunk-cheat.com%2F",
+      "href": "https://wa.me/?text=Deadlock%20Cheats%20%7C%20Features%2C%20Pricing%20%26%20Setup%20https%3A%2F%2Fdeadlock-cheats.org%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/",
       "region": "header",
-      "text": "FragPunk Cheat site footer",
-      "normalized": "fragpunk cheat site footer",
+      "text": "deadlock-cheats.org site footer",
+      "normalized": "deadlock-cheats.org site footer",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/features/",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/",
+      "region": "header",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -1887,7 +1575,7 @@
       "region": "header",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -1901,49 +1589,41 @@
     {
       "page": "/",
       "region": "header",
-      "text": "Requirements",
-      "normalized": "requirements",
+      "text": "Setup",
+      "normalized": "setup",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/",
-      "region": "header",
-      "text": "Pricing",
-      "normalized": "pricing",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
       "href": "/#products",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "All products",
-      "normalized": "all products",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
       "href": "/go/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/",
       "region": "header",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
+      "text": "Windows checklist",
+      "normalized": "windows checklist",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -1981,17 +1661,25 @@
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "FragPunk Cheat",
-      "normalized": "fragpunk cheat",
+      "text": "deadlock-cheats.org",
+      "normalized": "deadlock-cheats.org",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/features/",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -1999,7 +1687,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2013,25 +1701,25 @@
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "Requirements primary nav",
-      "normalized": "requirements primary nav",
+      "text": "Setup primary nav",
+      "normalized": "setup primary nav",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/features/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -2039,7 +1727,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2053,17 +1741,9 @@
     {
       "page": "/privacy/",
       "region": "header",
-      "text": "Requirements mobile menu",
-      "normalized": "requirements mobile menu",
+      "text": "Setup mobile menu",
+      "normalized": "setup mobile menu",
       "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
       "rel": ""
     },
     {
@@ -2079,7 +1759,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fprivacy%2F&amp;text=Privacy%20Policy%20%7C%20FragPunk%20Cheat%20Site%20Data%20Use",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fprivacy%2F&amp;text=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell",
       "rel": "noopener noreferrer"
     },
     {
@@ -2087,7 +1767,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fprivacy%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fprivacy%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -2095,7 +1775,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fprivacy%2F&amp;text=Privacy%20Policy%20%7C%20FragPunk%20Cheat%20Site%20Data%20Use",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fprivacy%2F&amp;text=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell",
       "rel": "noopener noreferrer"
     },
     {
@@ -2103,7 +1783,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fprivacy%2F&amp;title=Privacy%20Policy%20%7C%20FragPunk%20Cheat%20Site%20Data%20Use",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fprivacy%2F&amp;title=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell",
       "rel": "noopener noreferrer"
     },
     {
@@ -2111,23 +1791,31 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Privacy%20Policy%20%7C%20FragPunk%20Cheat%20Site%20Data%20Use%20https%3A%2F%2Ffragpunk-cheat.com%2Fprivacy%2F",
+      "href": "https://wa.me/?text=Privacy%20policy%20placeholder%20%7C%20Site%20data%20use%20shell%20https%3A%2F%2Fdeadlock-cheats.org%2Fprivacy%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "FragPunk Cheat site footer",
-      "normalized": "fragpunk cheat site footer",
+      "text": "deadlock-cheats.org site footer",
+      "normalized": "deadlock-cheats.org site footer",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/features/",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/privacy/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -2135,7 +1823,7 @@
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2149,49 +1837,41 @@
     {
       "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "Requirements",
-      "normalized": "requirements",
+      "text": "Setup",
+      "normalized": "setup",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/privacy/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
       "href": "/#products",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
       "href": "/go/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/privacy/",
       "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
+      "text": "Windows checklist",
+      "normalized": "windows checklist",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -2229,17 +1909,25 @@
     {
       "page": "/support/",
       "region": "header",
-      "text": "FragPunk Cheat",
-      "normalized": "fragpunk cheat",
+      "text": "deadlock-cheats.org",
+      "normalized": "deadlock-cheats.org",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/features/",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -2247,7 +1935,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2261,25 +1949,25 @@
     {
       "page": "/support/",
       "region": "header",
-      "text": "Requirements primary nav",
-      "normalized": "requirements primary nav",
+      "text": "Setup primary nav",
+      "normalized": "setup primary nav",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/features/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -2287,7 +1975,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2301,17 +1989,9 @@
     {
       "page": "/support/",
       "region": "header",
-      "text": "Requirements mobile menu",
-      "normalized": "requirements mobile menu",
+      "text": "Setup mobile menu",
+      "normalized": "setup mobile menu",
       "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
       "rel": ""
     },
     {
@@ -2325,17 +2005,17 @@
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "pre-purchase question list",
-      "normalized": "pre-purchase question list",
-      "href": "/faq/",
+      "text": "price breakdown",
+      "normalized": "price breakdown",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "hardware requirements walkthrough",
-      "normalized": "hardware requirements walkthrough",
-      "href": "/guides/system-requirements/",
+      "text": "setup and system requirements page",
+      "normalized": "setup and system requirements page",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -2399,7 +2079,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsupport%2F&amp;text=FragPunk%20Cheat%20Support%20%7C%20Orders%20%26%20Setup%20Help",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsupport%2F&amp;text=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell",
       "rel": "noopener noreferrer"
     },
     {
@@ -2407,7 +2087,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fsupport%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fsupport%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -2415,7 +2095,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsupport%2F&amp;text=FragPunk%20Cheat%20Support%20%7C%20Orders%20%26%20Setup%20Help",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsupport%2F&amp;text=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell",
       "rel": "noopener noreferrer"
     },
     {
@@ -2423,7 +2103,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsupport%2F&amp;title=FragPunk%20Cheat%20Support%20%7C%20Orders%20%26%20Setup%20Help",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsupport%2F&amp;title=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell",
       "rel": "noopener noreferrer"
     },
     {
@@ -2431,23 +2111,31 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=FragPunk%20Cheat%20Support%20%7C%20Orders%20%26%20Setup%20Help%20https%3A%2F%2Ffragpunk-cheat.com%2Fsupport%2F",
+      "href": "https://wa.me/?text=Support%20placeholder%20%7C%20Orders%20and%20setup%20shell%20https%3A%2F%2Fdeadlock-cheats.org%2Fsupport%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "FragPunk Cheat site footer",
-      "normalized": "fragpunk cheat site footer",
+      "text": "deadlock-cheats.org site footer",
+      "normalized": "deadlock-cheats.org site footer",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/features/",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/support/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -2455,7 +2143,7 @@
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2469,49 +2157,41 @@
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Requirements",
-      "normalized": "requirements",
+      "text": "Setup",
+      "normalized": "setup",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/support/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
       "href": "/#products",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
       "href": "/go/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/support/",
       "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
+      "text": "Windows checklist",
+      "normalized": "windows checklist",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -2549,17 +2229,25 @@
     {
       "page": "/system-requirements/",
       "region": "header",
-      "text": "FragPunk Cheat",
-      "normalized": "fragpunk cheat",
+      "text": "deadlock-cheats.org",
+      "normalized": "deadlock-cheats.org",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/system-requirements/",
       "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/features/",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -2567,7 +2255,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2581,25 +2269,25 @@
     {
       "page": "/system-requirements/",
       "region": "header",
-      "text": "Requirements primary nav",
-      "normalized": "requirements primary nav",
+      "text": "Setup primary nav",
+      "normalized": "setup primary nav",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/system-requirements/",
       "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
       "page": "/system-requirements/",
       "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/features/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -2607,7 +2295,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2621,17 +2309,9 @@
     {
       "page": "/system-requirements/",
       "region": "header",
-      "text": "Requirements mobile menu",
-      "normalized": "requirements mobile menu",
+      "text": "Setup mobile menu",
+      "normalized": "setup mobile menu",
       "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
       "rel": ""
     },
     {
@@ -2645,25 +2325,33 @@
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "FragPunk Cloud DMA setup information",
-      "normalized": "fragpunk cloud dma setup information",
+      "text": "Deadlock Cloud DMA guide",
+      "normalized": "deadlock cloud dma guide",
       "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "FragPunk product details",
-      "normalized": "fragpunk product details",
+      "text": "Deadlock pricing breakdown",
+      "normalized": "deadlock pricing breakdown",
+      "href": "/deadlock-cheats-price/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "Deadlock cheats homepage",
+      "normalized": "deadlock cheats homepage",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "FAQ page",
-      "normalized": "faq page",
-      "href": "/faq/",
+      "text": "View the Deadlock product listing",
+      "normalized": "view the deadlock product listing",
+      "href": "/go/main-product/",
       "rel": ""
     },
     {
@@ -2671,7 +2359,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsystem-requirements%2F&amp;text=FragPunk%20Cheat%20Requirements%20%7C%20Windows%2010%2F11",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsystem-requirements%2F&amp;text=Deadlock%20Cheat%20Setup%20%7C%20Windows%20%26%20Hyper-V",
       "rel": "noopener noreferrer"
     },
     {
@@ -2679,7 +2367,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fsystem-requirements%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fsystem-requirements%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -2687,7 +2375,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsystem-requirements%2F&amp;text=FragPunk%20Cheat%20Requirements%20%7C%20Windows%2010%2F11",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsystem-requirements%2F&amp;text=Deadlock%20Cheat%20Setup%20%7C%20Windows%20%26%20Hyper-V",
       "rel": "noopener noreferrer"
     },
     {
@@ -2695,7 +2383,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fsystem-requirements%2F&amp;title=FragPunk%20Cheat%20Requirements%20%7C%20Windows%2010%2F11",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fsystem-requirements%2F&amp;title=Deadlock%20Cheat%20Setup%20%7C%20Windows%20%26%20Hyper-V",
       "rel": "noopener noreferrer"
     },
     {
@@ -2703,23 +2391,31 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=FragPunk%20Cheat%20Requirements%20%7C%20Windows%2010%2F11%20https%3A%2F%2Ffragpunk-cheat.com%2Fsystem-requirements%2F",
+      "href": "https://wa.me/?text=Deadlock%20Cheat%20Setup%20%7C%20Windows%20%26%20Hyper-V%20https%3A%2F%2Fdeadlock-cheats.org%2Fsystem-requirements%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "FragPunk Cheat site footer",
-      "normalized": "fragpunk cheat site footer",
+      "text": "deadlock-cheats.org site footer",
+      "normalized": "deadlock-cheats.org site footer",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/features/",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/system-requirements/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -2727,7 +2423,7 @@
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2741,49 +2437,41 @@
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "Requirements",
-      "normalized": "requirements",
+      "text": "Setup",
+      "normalized": "setup",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/system-requirements/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
       "href": "/#products",
       "rel": ""
     },
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
       "href": "/go/",
       "rel": ""
     },
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/system-requirements/",
       "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
+      "text": "Windows checklist",
+      "normalized": "windows checklist",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {
@@ -2821,17 +2509,25 @@
     {
       "page": "/terms/",
       "region": "header",
-      "text": "FragPunk Cheat",
-      "normalized": "fragpunk cheat",
+      "text": "deadlock-cheats.org",
+      "normalized": "deadlock-cheats.org",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Features primary nav",
-      "normalized": "features primary nav",
-      "href": "/features/",
+      "text": "Aimbot primary nav",
+      "normalized": "aimbot primary nav",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/terms/",
+      "region": "header",
+      "text": "ESP primary nav",
+      "normalized": "esp primary nav",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -2839,7 +2535,7 @@
       "region": "header",
       "text": "Pricing primary nav",
       "normalized": "pricing primary nav",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2853,25 +2549,25 @@
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Requirements primary nav",
-      "normalized": "requirements primary nav",
+      "text": "Setup primary nav",
+      "normalized": "setup primary nav",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "FAQ primary nav",
-      "normalized": "faq primary nav",
-      "href": "/faq/",
+      "text": "Aimbot mobile menu",
+      "normalized": "aimbot mobile menu",
+      "href": "/deadlock-aimbot/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Features mobile menu",
-      "normalized": "features mobile menu",
-      "href": "/features/",
+      "text": "ESP mobile menu",
+      "normalized": "esp mobile menu",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -2879,7 +2575,7 @@
       "region": "header",
       "text": "Pricing mobile menu",
       "normalized": "pricing mobile menu",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2893,17 +2589,9 @@
     {
       "page": "/terms/",
       "region": "header",
-      "text": "Requirements mobile menu",
-      "normalized": "requirements mobile menu",
+      "text": "Setup mobile menu",
+      "normalized": "setup mobile menu",
       "href": "/system-requirements/",
-      "rel": ""
-    },
-    {
-      "page": "/terms/",
-      "region": "header",
-      "text": "FAQ mobile menu",
-      "normalized": "faq mobile menu",
-      "href": "/faq/",
       "rel": ""
     },
     {
@@ -2919,7 +2607,7 @@
       "region": "breadcrumb",
       "text": "Share on X",
       "normalized": "share on x",
-      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Ffragpunk-cheat.com%2Fterms%2F&amp;text=Terms%20of%20Service%20%7C%20FragPunk%20Cheat%20Site%20Guides",
+      "href": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fdeadlock-cheats.org%2Fterms%2F&amp;text=Terms%20of%20service%20placeholder%20%7C%20Site%20guide%20rules",
       "rel": "noopener noreferrer"
     },
     {
@@ -2927,7 +2615,7 @@
       "region": "breadcrumb",
       "text": "Share on Facebook",
       "normalized": "share on facebook",
-      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffragpunk-cheat.com%2Fterms%2F",
+      "href": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdeadlock-cheats.org%2Fterms%2F",
       "rel": "noopener noreferrer"
     },
     {
@@ -2935,7 +2623,7 @@
       "region": "breadcrumb",
       "text": "Share on Telegram",
       "normalized": "share on telegram",
-      "href": "https://t.me/share/url?url=https%3A%2F%2Ffragpunk-cheat.com%2Fterms%2F&amp;text=Terms%20of%20Service%20%7C%20FragPunk%20Cheat%20Site%20Guides",
+      "href": "https://t.me/share/url?url=https%3A%2F%2Fdeadlock-cheats.org%2Fterms%2F&amp;text=Terms%20of%20service%20placeholder%20%7C%20Site%20guide%20rules",
       "rel": "noopener noreferrer"
     },
     {
@@ -2943,7 +2631,7 @@
       "region": "breadcrumb",
       "text": "Share on Reddit",
       "normalized": "share on reddit",
-      "href": "https://reddit.com/submit?url=https%3A%2F%2Ffragpunk-cheat.com%2Fterms%2F&amp;title=Terms%20of%20Service%20%7C%20FragPunk%20Cheat%20Site%20Guides",
+      "href": "https://reddit.com/submit?url=https%3A%2F%2Fdeadlock-cheats.org%2Fterms%2F&amp;title=Terms%20of%20service%20placeholder%20%7C%20Site%20guide%20rules",
       "rel": "noopener noreferrer"
     },
     {
@@ -2951,23 +2639,31 @@
       "region": "breadcrumb",
       "text": "Share on WhatsApp",
       "normalized": "share on whatsapp",
-      "href": "https://wa.me/?text=Terms%20of%20Service%20%7C%20FragPunk%20Cheat%20Site%20Guides%20https%3A%2F%2Ffragpunk-cheat.com%2Fterms%2F",
+      "href": "https://wa.me/?text=Terms%20of%20service%20placeholder%20%7C%20Site%20guide%20rules%20https%3A%2F%2Fdeadlock-cheats.org%2Fterms%2F",
       "rel": "noopener noreferrer"
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "FragPunk Cheat site footer",
-      "normalized": "fragpunk cheat site footer",
+      "text": "deadlock-cheats.org site footer",
+      "normalized": "deadlock-cheats.org site footer",
       "href": "/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Features",
-      "normalized": "features",
-      "href": "/features/",
+      "text": "Aimbot",
+      "normalized": "aimbot",
+      "href": "/deadlock-aimbot/",
+      "rel": ""
+    },
+    {
+      "page": "/terms/",
+      "region": "breadcrumb",
+      "text": "ESP",
+      "normalized": "esp",
+      "href": "/deadlock-esp/",
       "rel": ""
     },
     {
@@ -2975,7 +2671,7 @@
       "region": "breadcrumb",
       "text": "Pricing",
       "normalized": "pricing",
-      "href": "/fragpunk-cheats-pricing/",
+      "href": "/deadlock-cheats-price/",
       "rel": ""
     },
     {
@@ -2989,49 +2685,41 @@
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Requirements",
-      "normalized": "requirements",
+      "text": "Setup",
+      "normalized": "setup",
       "href": "/system-requirements/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "FAQ",
-      "normalized": "faq",
-      "href": "/faq/",
-      "rel": ""
-    },
-    {
-      "page": "/terms/",
-      "region": "breadcrumb",
-      "text": "Pricing",
-      "normalized": "pricing",
+      "text": "Plan cards on this page",
+      "normalized": "plan cards on this page",
       "href": "/#products",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "All products",
-      "normalized": "all products",
+      "text": "Choose a checkout",
+      "normalized": "choose a checkout",
       "href": "/go/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "Hyper-V setup guide",
-      "normalized": "hyper-v setup guide",
-      "href": "/guides/cloud-dma-setup/",
+      "text": "Cloud DMA guide",
+      "normalized": "cloud dma guide",
+      "href": "/cloud-dma/",
       "rel": ""
     },
     {
       "page": "/terms/",
       "region": "breadcrumb",
-      "text": "PC requirements",
-      "normalized": "pc requirements",
-      "href": "/guides/system-requirements/",
+      "text": "Windows checklist",
+      "normalized": "windows checklist",
+      "href": "/system-requirements/",
       "rel": ""
     },
     {

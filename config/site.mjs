@@ -2,43 +2,32 @@
  * Canonical site host — imported by Astro, src/data/site.ts, and Node build scripts.
  */
 
-export const SITE_HOST = 'fragpunk-cheat.com';
+export const SITE_HOST = 'deadlock-cheats.org';
 export const SITE_URL = `https://${SITE_HOST}`;
 
 /** Indexable commercial and feature URLs (verify-seo audits these). */
 export const INDEXABLE_MONEY_ROUTES = [
   '/',
-  '/fragpunk-cheats-pricing/',
-  '/features/',
+  '/deadlock-aimbot/',
+  '/deadlock-esp/',
+  '/deadlock-cheats-price/',
   '/cloud-dma/',
   '/system-requirements/',
-  '/faq/',
 ];
 
-function showcaseImage(siteUrl, basename, title) {
-  return { loc: `${siteUrl}/images/showcase/${basename}.webp`, title };
+function showcaseImage(siteUrl, file, title) {
+  return { loc: `${siteUrl}/images/showcase/${file}`, title };
 }
 
-/** Google sitemap image namespace entries (keep in sync with showcased product shots). */
+/** Google sitemap image namespace entries. Files live under /images/showcase/. */
 export function buildSitemapImages(siteUrl = SITE_URL) {
+  const shot = (file, title) => showcaseImage(siteUrl, file, title);
   return {
-    '/': [
-      showcaseImage(siteUrl, 'training-aimbot-scope', 'FragPunk training range aim assist preview'),
-    ],
-    '/fragpunk-cheats-pricing/': [
-      showcaseImage(siteUrl, 'match-aimbot-fov', 'FragPunk live match FOV overlay'),
-    ],
-    '/features/': [
-      showcaseImage(siteUrl, 'match-esp-skeleton', 'FragPunk skeleton ESP through cover'),
-    ],
-    '/cloud-dma/': [
-      showcaseImage(siteUrl, 'match-reloading-corridor', 'FragPunk corridor with squad ESP tags'),
-    ],
-    '/system-requirements/': [
-      showcaseImage(siteUrl, 'match-dark-corridor', 'FragPunk low-light corridor HUD'),
-    ],
-    '/faq/': [
-      showcaseImage(siteUrl, 'training-esp-indicators', 'FragPunk training ESP indicators'),
-    ],
+    '/': [shot('uptown-hero-boxes.webp', 'Hero boxes with health bars and distance labels on an Uptown street')],
+    '/deadlock-aimbot/': [shot('crosshair-target-box.webp', 'Green target box inside the crosshair')],
+    '/deadlock-esp/': [shot('inferno-health-radar.webp', 'Inferno box with health, ability icons, and a circular radar')],
+    '/deadlock-cheats-price/': [shot('street-objective-minimap.webp', 'Street objective with a kill banner and corner map')],
+    '/cloud-dma/': [shot('highlighted-street-figures.webp', 'Highlighted figures with health bars on a test street')],
+    '/system-requirements/': [shot('indoor-player-box.webp', 'Indoor player box used as a match example on the setup page')],
   };
 }

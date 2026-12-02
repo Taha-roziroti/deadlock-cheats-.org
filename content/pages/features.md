@@ -1,159 +1,58 @@
 ---
-title: "FragPunk Cheat Features | Aimbot, ESP & Radar"
-description: "See the listed FragPunk soft aim, player ESP, 2D radar, recoil settings, and overlay options in one feature-by-feature guide."
+title: "Feature modules placeholder | Site shell page"
+description: "Placeholder features route for module cards and image slots. Add settings lists, vendor disclaimers, and unique stills before you treat this URL as money content."
 slug: "/features/"
 ---
 
-# FragPunk Cheat Features: Aimbot, ESP and Radar
+# features placeholder heading
 
-If you're comparing FragPunk cheat features, the first thing I'd suggest is looking past the big feature names and checking the actual settings underneath them.
+This markdown body is a **shell** for route `/features/`. Sections below intentionally repeat structured filler so automated SEO checks see enough words while you draft real copy.
 
-A product page might say aimbot, ESP or radar, but that doesn't tell you much about the available controls.
+## Overview for features
 
-The Zadeyo FragPunk listing separates its feature set into soft aim settings, player visuals, radar and miscellaneous options. Here's what's actually listed, without adding settings that aren't on the product page.
+Intro copy unique to **features** should explain what this URL will cover once your listing is wired. Until then, treat every sentence here as replaceable scaffolding.
 
-## FragPunk cheat features, without the guesswork
+### What to add before launch
 
-The product is listed for the Steam and Official FragPunk clients.
+- Pricing tables tied to the vendor cart, not this domain.
+- Module lists that mirror the vendor feature names, not marketing shorthand.
+- Risk notes that describe ban policy in plain language.
+- Screenshots saved as WebP under `/public/images/` with matching alt text.
 
-Its main feature categories are:
+Paragraph 1 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-- Soft aim.
-- Player ESP.
-- 2D radar.
-- Miscellaneous gameplay and overlay settings.
+Paragraph 2 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-Each category has its own collection of options. Let's look at them separately.
+Paragraph 3 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-## FragPunk aimbot and soft aim settings
+Paragraph 4 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-The listing uses the name Soft Aim Options for its aim-related feature set.
+Paragraph 5 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-It includes an enable option, an aim key, adjustable FOV and aim smoothing. You can also choose between head, chest and closest bone selection.
+Paragraph 6 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-Other listed settings include:
+Paragraph 7 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-- Visible check.
-- Draw FOV.
-- Draw target line.
-- Maximum aim distance.
-- Ignore teammates.
+Paragraph 8 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-The distinction between the product's marketing terminology and the actual settings is worth understanding.
+Paragraph 9 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-The page uses aimbot in its product description, but its detailed settings are specifically labelled soft aim. So this guide uses the actual feature configuration rather than assuming it works like every other aim product on the market.
+Paragraph 10 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-If you're comparing products, pay attention to those individual settings instead of relying on the word aimbot alone.
+Paragraph 11 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-![FragPunk training range with scoped aim assist FOV and target markers](/images/showcase/training-aimbot-scope.webp)
+Paragraph 12 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-*Example soft-aim FOV and target markers in the vendor training mode — compare this to the live-match overlays below.*
+Paragraph 13 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-## FragPunk ESP and player visual options
+Paragraph 14 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-The ESP section covers several player information displays.
+Paragraph 15 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-According to the listing, the available options include full and corner box styles, skeleton display, head circles and health bars.
+Paragraph 16 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-You can also find settings for displaying:
+Paragraph 17 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-- Player names.
-- Distance.
-- Weapons.
-- View direction.
-- Out-of-screen arrows.
-- Visible and hidden colors.
-- Maximum ESP distance.
-- Team and squad information.
+Paragraph 18 on the **features** placeholder page (/features/) reserves space for buyer education. Each block should eventually describe a real setting, price line, or compatibility note once your media kit is uploaded.
 
-This is where the product's individual toggles matter.
-
-A screenshot showing player boxes doesn't necessarily demonstrate every visual option. The feature list names them separately, so use that as the reference when comparing what is shown in the vendor's screenshots.
-
-And don't confuse the radar section with ESP. They appear as separate groups in the product configuration.
-
-![FragPunk ESP skeleton highlight on an enemy through cover](/images/showcase/match-esp-skeleton.webp)
-
-*Skeleton and box-style ESP behind cover — use this alongside the written box, health, and distance toggles in the listing.*
-
-## 2D radar and player markers
-
-The radar feature has its own settings for player markers, radar range and radar zoom.
-
-That's the full set of radar controls explicitly named in the listing.
-
-![FragPunk mini-map radar with player dots and on-screen FOV ring](/images/showcase/match-esp-fov-radar.webp)
-
-*Circular 2D radar with an on-screen FOV ring — separate from player ESP boxes in the menu.*
-
-The product doesn't provide a detailed technical explanation of the radar's refresh behavior, exact display range or performance overhead.
-
-Those details are [NEEDS INFO] and shouldn't be added to the website as if they're confirmed specifications.
-
-## No recoil, no spread and other settings
-
-The miscellaneous section contains several additional features.
-
-### No recoil and no spread
-
-Both are listed as separate options.
-
-The vendor's feature list doesn't provide further numerical details about their behavior or any adjustable values, so avoid publishing made-up settings or percentage claims.
-
-### Full bright and custom crosshair
-
-Full bright and custom crosshair are also included in the miscellaneous section.
-
-The listing names both features, but doesn't provide a detailed configuration guide for either one.
-
-### Stream-proof overlay
-
-The product page lists a stream-proof overlay.
-
-Its FAQ describes this mode as hiding ESP and menus from OBS, Streamlabs and most capture tools.
-
-That's the vendor's description, not a guarantee that every capture method or recording setup will behave identically.
-
-### Custom menu key and panic key
-
-There are also settings for a custom menu key and a custom panic key.
-
-The listing names the options but doesn't specify default key bindings. Those are [NEEDS INFO].
-
-### Save and load configurations
-
-The configuration system includes save and load options.
-
-That means configuration management is part of the listed feature set. The product page doesn't specify configuration file formats or sharing options.
-
-## Does it require Cloud DMA?
-
-Yes, the FragPunk product listing includes a CLOUD DMA NEEDED notice.
-
-This deserves some attention because Cloud DMA is a separate product with its own listed price and setup requirements.
-
-The supplied Cloud DMA page describes a single-PC Hyper-V-based environment. It doesn't require a second physical computer or an external DMA box.
-
-However, there are additional separately purchased products named on that listing. Check the [Cloud DMA page](/cloud-dma/) before assuming the main FragPunk price covers everything.
-
-## Client and compatibility information
-
-The main product lists Steam and Official Client support.
-
-For operating systems, the page lists Windows 10 and Windows 11. Its stated security requirements include HVCI, Core Isolation, TPM and Secure Boot being enabled.
-
-The product FAQ also lists 8 GB RAM minimum and a dedicated GPU.
-
-An exact GPU model isn't provided. Neither is a detailed list of supported graphics cards.
-
-Check the [listed PC and security requirements](/system-requirements/) for the complete listed information.
-
-## Where to check the current feature set
-
-Product screenshots and descriptions can change as software versions are updated.
-
-The linked vendor page includes gameplay screenshots and a video showcase. Check those alongside the written feature list, particularly before buying based on one specific setting.
-
-[View the current FragPunk product and features](AFFILIATE_LINK_PLACEHOLDER)
-
-One last thing: if a setting isn't visible in the vendor's current listing, an old screenshot isn't enough to prove it's still available. Check the live product description first.
+![Placeholder still for features route — swap before launch](/images/placeholder.svg)

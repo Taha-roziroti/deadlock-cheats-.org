@@ -130,6 +130,24 @@ if (fs.existsSync(blogPngDir)) {
   }
 }
 
+for (const route of INDEXABLE_MONEY_ROUTES) {
+  const html = readHtml(route);
+  if (html?.includes('placeholder.svg')) {
+    errors.push(`${route}: placeholder.svg is not allowed on a money page`);
+  }
+}
+
+const showcaseManifest = path.join(root, 'src/data/showcaseImages.ts');
+if (fs.existsSync(showcaseManifest)) {
+  const showcase = fs.readFileSync(showcaseManifest, 'utf8');
+  if (showcase.includes('placeholder.svg')) {
+    errors.push('showcaseImages.ts must not reference placeholder.svg');
+  }
+  if (!showcase.includes('/images/showcase/')) {
+    errors.push('showcaseImages.ts must use /images/showcase/');
+  }
+}
+
 if (errors.length) {
   console.error('verify-images failed:\n' + errors.map((e) => `  - ${e}`).join('\n'));
   process.exit(1);

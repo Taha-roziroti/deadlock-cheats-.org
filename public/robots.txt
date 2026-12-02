@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fragpunk-cheat.com/sitemap.xml
+Sitemap: https://deadlock-cheats.org/sitemap.xml

@@ -138,9 +138,9 @@ function buildTierPages(): ProductPage[] {
       overview: { title: `${cheat.title} overview`, paragraphs: placeholderParagraphs },
       acquisition: acquisitionFor(cheat.title),
       goodToKnow:
-        'Loader access is tied to your order email. Check FragPunk patch notes before a ranked session and join Discord if the build flag flips after an update.',
+        'Placeholder good-to-know — document delivery email, patch-day expectations, and support channels when the SKU is live.',
       limitations:
-        'Third-party tools carry ban and account risk. Use only on accounts you accept losing, and follow the listing’s stated compatibility.',
+        'Placeholder limitations — describe ban risk, compatibility caveats, and refund rules from the vendor listing.',
       fullFeatures: cheat.features,
       systemRequirements: sharedRequirements,
       about: [{ type: 'p', text: 'About section placeholder for tier products.' }],
@@ -176,9 +176,9 @@ function buildUtilityPages(): ProductPage[] {
         overview: { title: `${product.title} overview`, paragraphs: placeholderParagraphs },
         acquisition: acquisitionFor(product.title),
         goodToKnow:
-          'Utility modules follow the same patch-day rules as the main build—confirm the SKU matches your FragPunk client before checkout.',
+          'Placeholder good-to-know for utilities — note how add-ons relate to the core license.',
         limitations:
-          'Cosmetic or convenience utilities do not remove ban risk. Read the SKU notes on pricing before buying.',
+          'Placeholder limitations for utilities — clarify scope, ban risk, and billing separate from core access.',
         fullFeatures: product.features,
         systemRequirements: sharedRequirements,
         body: sharedBody,

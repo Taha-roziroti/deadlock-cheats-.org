@@ -1,8 +1,6 @@
 ---
 import '../styles/workflow-section.css';
 import { t } from '../i18n';
-import { Button } from '@/components/starwind/button';
-
 const w = t.workflow;
 ---
 
@@ -19,26 +17,6 @@ const w = t.workflow;
         <p class="section-header__subtitle">{w.subtitle}</p>
       </header>
       <p class="workflow-section__badge">{w.badge}</p>
-      <div class="workflow-section__cta-row">
-        <Button
-          as="a"
-          href={w.ctaHref}
-          variant="primary"
-          size="lg"
-          class="workflow-section__cta rounded-xl"
-        >
-          {w.ctaLabel}
-        </Button>
-        <Button
-          as="a"
-          href={w.ctaSecondaryHref}
-          variant="secondary"
-          size="lg"
-          class="workflow-section__cta rounded-xl"
-        >
-          {w.ctaSecondary}
-        </Button>
-      </div>
     </div>
 
     <div class="workflow-section__steps-panel">

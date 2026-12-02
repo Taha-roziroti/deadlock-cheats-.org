@@ -1,9 +1,13 @@
 ---
-description: After completing work, commit and push all changes to origin main
+description: Commit finished work locally. Never push unless the user explicitly says to push.
 alwaysApply: true
 ---
 
-# Auto commit and push to main
+# Commit locally. Push only when asked.
+
+Remote for this project:
+
+`origin` = `https://github.com/Taha-roziroti/deadlock-cheats-.org`
 
 When you finish a task that modified the repo (or the user asked for a change):
 
@@ -11,9 +15,8 @@ When you finish a task that modified the repo (or the user asked for a change):
 2. Stage all relevant files for that task (including generated audit artifacts if they are part of the workflow).
 3. Write a concise commit message focused on **why** (1–2 sentences).
 4. Commit on the current branch (expected: `main`). Do not amend unless the user rule for amend applies.
-5. Push to `origin main` with `git push origin main` (use `-u` only if tracking is missing).
-6. Report the commit hash and confirm push succeeded.
+5. Report the commit hash.
 
-Do **not** skip commit/push because of the default “commit only when asked” habit — on this project, pushing to `main` after work is the default unless the user says not to for a specific turn.
+**Do not push.** Do not run `git push`, `git push origin`, or any other publish command unless the user explicitly says to push in that turn. "Set the remote", "this is the repo", or finishing a task is not permission to push.
 
 Never run `git push --force` to `main` unless the user explicitly requests it.
